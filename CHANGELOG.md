@@ -20,6 +20,14 @@ A version with no student bullets (for example a quiet fix) does not pop up "Wha
 
 Versions before 2.1 were numbered afterwards from the project history.
 
+## 2.21.1 (2026-12-28)
+
+### Teacher
+
+- The "A new version of Qadam is ready" message no longer comes back when you switch between SAT, IELTS and English. One update now covers every course, and the message shows at most once per version, never during a lesson.
+- Without a tap, the new version opens by itself next time. A release that keeps the same version number is saved without any message.
+- No change to the Firebase rules.
+
 ## 2.21.0 (2026-12-25)
 
 - **165 new questions on the 2027 SAT verbal topics.** They are in the topics you already know: sentence structure, "however", colons and dashes, "who", "which" and "that", lists, pronouns, possessives, comparisons, agreement, and transitions.

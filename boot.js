@@ -60,16 +60,24 @@
   QADAM_FETCH_OLD();
   const msg = (t, bad) => { const m = $('gMsg'); m.textContent = t || ''; m.className = 'gmsg' + (bad ? ' bad' : ''); };
   // sw.js opens the app from the offline copy straight away and looks for a newer version in the background. When it finds
-  // one it says so here, and a small bar offers to reload (no surprise reload in the middle of a lesson).
+  // one it saves every course and says so here, and a small bar offers to reload: once per version on this device, and never
+  // during a lesson. Without a tap, the new version simply opens next time.
   if ('serviceWorker' in navigator) try {
     navigator.serviceWorker.addEventListener('message', e => {
-      if (!e.data || e.data.type !== 'qadam-updated' || $('updBar')) return;
+      if (e.data && e.data.type === 'qadam-updated' && e.data.v) offer(e.data.v);
+    });
+    const offer = v => {
+      const K = 'qadam-update-told', les = $('lesson');
+      try { if (localStorage.getItem(K) === v) return; } catch (e) {}
+      if (les && !les.hidden) { setTimeout(offer, 3000, v); return; }
+      if ($('updBar')) return;
+      try { localStorage.setItem(K, v); } catch (e) {}
       const b = document.createElement('div'); b.className = 'updbar'; b.id = 'updBar'; b.setAttribute('role', 'status');
       b.innerHTML = '<span>A new version of Qadam is ready.</span><button type="button">Update</button><button type="button" class="x2" aria-label="Later">\u00d7</button>';
       b.children[1].onclick = () => location.reload();
       b.children[2].onclick = () => b.remove();
       document.body.appendChild(b);
-    });
+    };
     navigator.serviceWorker.startMessages();
   } catch (e) {}
   const configured = cfg.firebase && cfg.firebase.apiKey && !/^PASTE/.test(cfg.firebase.apiKey);
