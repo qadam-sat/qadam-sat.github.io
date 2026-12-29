@@ -4676,7 +4676,7 @@ const I = {
 const EXAM=window.QADAM_EXAM==='ielts'?'ielts':'sat', XN=EXAM==='ielts'?'IELTS':'SAT';
 const IE=EXAM==='ielts', MOCK_ON=!IE;
 /* App version and release notes: filled in by build.py from CHANGELOG.md (newest first: [version, date, [bullets]]). */
-const APP_VERSION="2.22.0", CHANGES=[["2.22.0", "2026-12-29", ["**256 new IELTS practice questions**, 16 for each topic, half of them Hard. You will meet them in Mixed practice, Weak spot, Topic practice, level challenges and duels, and in the daily challenge from 1 January.", "Lessons stay the same, so practice uses up fewer of your next lessons' questions."]], ["2.21.2", "2026-12-29", ["Fewer repeats close together: Mixed practice now looks for new questions in all the topics you have started, and Weak spot and Topic practice skip questions you already answered today.", "Weak spot takes turns between your weakest topics when you have just practised one of them.", "The IELTS daily challenge no longer brings a question back the next day. From 1 January it has 3 Medium and 2 Hard questions."]]];
+const APP_VERSION="2.23.0", CHANGES=[["2.23.0", "2026-12-29", ["**256 new IELTS practice questions**, 16 for each topic, half of them Hard. You will meet them in Mixed practice, Weak spot, Topic practice, level challenges and duels, and in the daily challenge from 1 January.", "Lessons stay the same, so practice uses up fewer of your next lessons' questions."]], ["2.22.0", "2026-12-29", ["**IELTS Listening now sounds like real people.** All lesson and practice recordings and both mock tests have new, natural voices with British and Australian accents, the same on every phone and computer.", "Once a recording has played, it also works without internet."]]];
 const vShort=v=>String(v).replace(/\.0$/,'');
 const COURSE_URL={sat:EXAM==='ielts'?'../?sat':'./', ielts:EXAM==='ielts'?'./':'ielts/', english:EXAM==='ielts'?'../english/':'english/'};
 function courseSeg(){ return `<nav class="course" aria-label="Course">${[['sat','SAT'],['ielts','IELTS'],['english','English']].map(([k,l])=>`<a href="${COURSE_URL[k]}"${k===EXAM?' aria-current="page"':''}>${l}</a>`).join('')}</nav>`; }
@@ -4802,7 +4802,11 @@ function gapOk(typed, ans){ const t=gapNorm(typed), tc=t.replace(/[\s,]/g,''); i
 const auWords=it=>(it.au||[]).reduce((n,l)=>n+String(l[1]).split(/\s+/).length,0);
 function limitOf(it){ if(it.au) return Math.round(40+.45*auWords(it)); return it.t==='two'?(it.p&&it.p.length>650?110:90) : it.t==='type'?45 : it.t==='gap'?(it.p&&it.p.length>650?100:80) : it.t==='mean'?30 : it.t==='tap'?40 : it.t==='m'?45 : it.word?40 : (it.p&&it.p.length>650?95:75); }
 
-/* ---------- listening: the device reads the recording aloud (British voice first, a different voice for each speaker) ---------- */
+/* ---------- listening: plays the recording made by source/ielts/record.mjs. Without one (or if it cannot load), the device reads the
+   script aloud instead (British voice first, a different voice for each speaker) ---------- */
+// Recordings that exist, filled in by build.py: script key -> version of the file. The key comes from the words of the script,
+// so after a script is edited its old recording is no longer used.
+const AUREC={"0533ab62028621a3": "5ff5682b", "08660a5f8bee01e6": "47cb0f68", "0d8c05fbae1bd023": "8d8f290b", "1493817af5eb106f": "0d799375", "1f5a1dc31074d396": "5d46715f", "1fa894b1907521eb": "e1f4f142", "224ebd68922c22d5": "a93d3a70", "24c09b415154e99d": "84caaa83", "3020c83f6ee18ed7": "e2a22d80", "30c91fb715b2da11": "af6946b6", "32ee33b6d1e92c0c": "3549111e", "33947b511acb9145": "c0cd624f", "403cedee384c7170": "e1af491f", "40baed8c10825363": "baa6c531", "4317a9518c1bdf08": "a883482e", "474c6c706bc80ec1": "51f0f49b", "48d59cbe7569a5be": "e4d8e182", "48eb135b446e7fc2": "bbe67eb9", "59206b49293a629d": "0bbcdf17", "597cecc511938f26": "ce272b97", "6119eec02609fcf2": "02eaa51b", "62fb87b611e2869b": "5174c418", "6d60bc4c9ecba87c": "a589c268", "6ff43c1ec5fc5881": "cdfbf1b7", "73e1a55f5e5059d7": "0a278806", "7b1a48a6afcd6790": "d03af211", "7c0d5a5497cfd51e": "08150e15", "81c2891276540535": "ab789f6f", "823d6b69e651a1a4": "d77e6126", "88a25902d9082eea": "2d639286", "9075195b800fccb8": "39ef7bd9", "969181e1ff6bc3de": "1d0559d0", "96a903f83f55688e": "786953e9", "96ca1c695237b4e5": "6da8d2be", "979bd527da6faf3f": "b93a3148", "9cb699c3c5ecb4e6": "c921aa59", "9ed1e6eab68683a2": "e708f45a", "a0bf1f94260592a0": "6213bc89", "a15e41faf78f1989": "c1982924", "a934f2046cf3a8a6": "58b8dabe", "b1589a4a971d83fa": "e72ce873", "b2fd19e060831060": "3cd5b902", "b4a47d233470910d": "3a8be39b", "c2b158337ff5ab8c": "51f91bb8", "c5036614f328e587": "19fe1f18", "c5a3651bbfca6a49": "83c4166c", "c6e95709095ee2d6": "d380507c", "c8868ab580275c20": "60336bb0", "cd34c63d4a18446d": "90bf18c5", "d37f7d04f589eecf": "433a0f26", "d45191feec09230d": "ee7b7877", "db77e6e43a5a3589": "9b3e1430", "db95d2396d95f29f": "f2dbab28", "e46d938527e31ffd": "0ad979d4", "e655475a62a61ba7": "0c8386bc", "e830f29227098266": "1f8ed4af", "e8368e69bfda24dd": "cbf5d949", "ef442c789404f5af": "965d24fd", "fec8f062b8a97e3e": "3ece21a7"};
 const TTS=typeof window.speechSynthesis!=='undefined' && typeof window.SpeechSynthesisUtterance!=='undefined';
 let VOICES=[], AUPLAY=0;
 function loadVoices(){ try{ VOICES=speechSynthesis.getVoices()||[]; }catch(e){ VOICES=[]; } }
@@ -4813,20 +4817,44 @@ function pickVoices(){ const en=VOICES.filter(v=>/^en[-_]/i.test(v.lang)), L=v=>
   const mal=/\bmale\b|\bman\b|ryan|thomas|daniel|arthur|oliver|george|alfie|james|william|gordon|fred|alex|david|guy|mark|christopher/i;
   const W=pool.find(v=>fem.test(v.name))||pool[0]||null, M=pool.find(v=>v!==W&&mal.test(v.name)&&!/female/i.test(v.name))||pool.find(v=>v!==W)||W;
   return {W, M, N:pool.find(v=>v!==W&&v!==M)||W}; }
-function auStop(){ AUPLAY++; if(TTS) try{ speechSynthesis.cancel(); }catch(e){} }
-function auPlay(lines, onEnd){ auStop(); const run=AUPLAY, V=pickVoices(); let i=0;
+// The same function is in source/ielts/record.mjs: change both together.
+function auKey(lines){ const s=JSON.stringify(lines); let a=0xdeadbeef, b=0x41c6ce57; for(let i=0;i<s.length;i++){ const c=s.charCodeAt(i); a=Math.imul(a^c,2654435761); b=Math.imul(b^c,1597334677); }
+  a=Math.imul(a^(a>>>16),2246822507)^Math.imul(b^(b>>>13),3266489909); b=Math.imul(b^(b>>>16),2246822507)^Math.imul(a^(a>>>13),3266489909);
+  return (b>>>0).toString(16).padStart(8,'0')+(a>>>0).toString(16).padStart(8,'0'); }
+const AUGOT={}, AUBAD={};   // recordings loaded in this visit; recordings that failed to load
+const auHas=lines=>{ const k=auKey(lines); return !!AUREC[k]&&!AUBAD[k]; };
+const canHear=lines=>TTS||auHas(lines);
+// Loads the whole file first, so a slow connection cannot stop it halfway. The service worker keeps it for offline use.
+function auLoad(lines){ const k=auKey(lines); if(!AUREC[k]||AUBAD[k]) return Promise.reject(new Error('no recording')); if(AUGOT[k]) return AUGOT[k];
+  const stop=new AbortController(), t=setTimeout(()=>stop.abort(),30000);
+  AUGOT[k]=fetch('audio/'+k+'.mp3?v='+AUREC[k],{signal:stop.signal}).then(r=>{ if(!r.ok) throw new Error('HTTP '+r.status); return r.blob(); }).then(b=>URL.createObjectURL(b)).finally(()=>clearTimeout(t));
+  AUGOT[k].catch(()=>{ delete AUGOT[k]; });
+  return AUGOT[k]; }
+const auWarm=lines=>{ auLoad(lines).catch(()=>{}); };
+// Phones only let a page start sound by itself (the mock test does) on a player that a tap has already used once.
+const AUEL=Object.keys(AUREC).length&&typeof Audio!=='undefined'?new Audio():null;
+if(AUEL) document.addEventListener('click', ()=>{ if(AUEL.src) return; AUEL.src='data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA=='; const p=AUEL.play(); if(p) p.catch(()=>{}); }, {capture:true, once:true});
+function auStop(){ AUPLAY++; if(AUEL){ AUEL.onended=AUEL.onerror=null; AUEL.pause(); } if(TTS) try{ speechSynthesis.cancel(); }catch(e){} }
+// onEnd(failed): failed is true when this device has no way to play it. onStart runs when the sound begins.
+function auPlay(lines, onEnd, onStart){ auStop(); const run=AUPLAY;
+  if(!AUEL||!auHas(lines)) return auSay(lines, onEnd, onStart);
+  const bad=()=>{ if(run!==AUPLAY) return; AUEL.onended=AUEL.onerror=null; if(TTS) return auSay(lines, onEnd, onStart); AUBAD[auKey(lines)]=1; onEnd&&onEnd(true); };
+  auLoad(lines).then(url=>{ if(run!==AUPLAY) return; AUEL.src=url; AUEL.onended=()=>{ if(run===AUPLAY) onEnd&&onEnd(); }; AUEL.onerror=bad;
+    return AUEL.play().then(()=>{ if(run===AUPLAY) onStart&&onStart(); }); }).catch(bad); }
+function auSay(lines, onEnd, onStart){ const run=AUPLAY, V=pickVoices(); let i=0; onStart&&onStart();
   const next=()=>{ if(run!==AUPLAY) return; if(i>=lines.length){ onEnd&&onEnd(); return; } const [who,txt]=lines[i++];
     const u=new SpeechSynthesisUtterance(String(txt)); const v=V[who]||V.N; if(v){ u.voice=v; u.lang=v.lang; } else u.lang='en-GB';
     u.rate=.92; u.pitch=v&&v===V.M&&V.M===V.W?.85:1; u.onend=()=>setTimeout(next,who===(lines[i]||[])[0]?120:380); u.onerror=next; speechSynthesis.speak(u); };
   next(); }
 const SPK={W:'Woman',M:'Man',N:'Narrator'};
 const auTrans=(it,open)=>`<details class="look trans"${open?' open':''}><summary>${open?'Transcript':'Show the transcript'}</summary>${it.au.map(([w,t])=>`<p><b>${SPK[w]||esc(w)}</b>${esc(t)}</p>`).join('')}</details>`;
-function auBox(it){ if(!TTS) return `<p class="muted" style="margin:0 0 8px;font-size:14px">This device cannot play recordings, so read the transcript instead.</p>`+auTrans(it,true);
+function auBox(it){ if(!canHear(it.au)) return `<p class="muted" style="margin:0 0 8px;font-size:14px">This device cannot play recordings, so read the transcript instead.</p>`+auTrans(it,true);
   return `<div class="aubox"><button class="btn" id="auGo" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4.5v15l12.5-7.5z"/></svg><span style="flex:none;min-width:0;color:inherit;font-size:inherit">Play recording</span></button><span id="auSt">Listen, then answer. You can play it again.</span></div>`; }
-function bindAu(it){ const b=document.getElementById('auGo'); if(!b) return; const st=document.getElementById('auSt'); let n=0;
+function bindAu(it){ const b=document.getElementById('auGo'); if(!b) return; const st=document.getElementById('auSt'); let n=0; auWarm(it.au);
   b.onclick=()=>{ if(b.dataset.on){ auStop(); delete b.dataset.on; b.querySelector('span').textContent='Play again'; st.textContent='Stopped.'; return; }
-    b.dataset.on='1'; n++; b.querySelector('span').textContent='Stop'; st.textContent=n>1?'Playing again…':'Playing…'; sfx.tap();
-    auPlay(it.au, ()=>{ delete b.dataset.on; b.querySelector('span').textContent='Play again'; st.textContent='Finished. Play it again if you need to.'; }); }; }
+    b.dataset.on='1'; n++; b.querySelector('span').textContent='Stop'; st.textContent='Loading…'; sfx.tap();
+    auPlay(it.au, bad=>{ delete b.dataset.on; b.querySelector('span').textContent='Play again'; if(!bad){ st.textContent='Finished. Play it again if you need to.'; return; }
+      const box=b.closest('.aubox'); if(box) box.outerHTML=auBox(it); }, ()=>{ st.textContent=n>1?'Playing again…':'Playing…'; }); }; }
 const dLevel=d=>IE?'band '+bandOf(DR[d]).toFixed(1):DR[d];
 const dBadge=it=>(it.d?`<span class="dbadge d${it.d}">${DNAME[it.d]} · ${dLevel(it.d)}</span>`:'')+(it.fixed&&isStyled(it)?`<span class="dbadge" style="color:var(--turq)">${XN}-style · not official</span>`:'');
 function addXp(n){ const t=today(); let bumped=false; if(S.lastDay!==t){ const m=missedDays(S); if(S.lastDay && S.streak && m<=(S.freeze||0)){ if(m>0) S.freeze-=m; S.streak++; } else S.streak=1; S.lastDay=t; bumped=true; S.best=Math.max(S.best,S.streak); if(S.streak%7===0 && (S.freeze||0)<2) S.freeze=(S.freeze||0)+1; } S.xp+=n; S.hist[t]=(S.hist[t]||0)+n; return bumped; }
@@ -6609,7 +6637,7 @@ function ieWireQs(root, M){
 /* ---------- starting, leaving, the clock ---------- */
 function ieStartAsk(tid){ const T=ieT(tid); if(!T) return;
   openModal(`<h2>Start ${esc(T.name)}?</h2><p>A full IELTS mock: <b>Listening</b> (4 parts, 40 questions, about 30 minutes), then <b>Academic Reading</b> (3 passages, 40 questions, 60 minutes). You get a band for each and an overall band.</p>
-   <div class="tipbox" style="--tone:var(--cobalt)"><b>Like the real test</b>${TTS?'Use headphones. Each recording plays <b>once</b>. You get 30 seconds to read the questions before each part and 2 minutes to check at the end.':'This device cannot play recordings, so in Listening you will read each transcript for a limited time instead.'} Answers are shown at the end. The clock keeps running if you leave the app.</div>
+   <div class="tipbox" style="--tone:var(--cobalt)"><b>Like the real test</b>${T.L.every(P=>canHear(P.au))?'Use headphones. Each recording plays <b>once</b>. You get 30 seconds to read the questions before each part and 2 minutes to check at the end.':'This device cannot play recordings, so in Listening you will read each transcript for a limited time instead.'} Answers are shown at the end. The clock keeps running if you leave the app.</div>
    <div class="stack" style="gap:10px"><button class="btn" id="ieFull">Full test (about 1 hour 35 minutes)</button><div class="row"><button class="btn ghost" id="ieL">Listening only</button><button class="btn ghost" id="ieR">Reading only</button></div><button class="btn ghost" data-close>Not now</button></div>`);
   const go=mode=>{ closeModal(); const M={tid, mode, ts:Date.now(), ans:{}, no:(S.mocks||[]).filter(x=>x.ie).length+1};
     S.ieLive=M; if(mode==='R') ieRStart(M); else ieLStart(M); };
@@ -6617,7 +6645,7 @@ function ieStartAsk(tid){ const T=ieT(tid); if(!T) return;
 function ieLStart(M){ M.sec='L'; M.lt=Date.now(); M.lp={part:0, ph:'prep', until:Date.now()+IE_PREP*1000}; save(false); ieOpen(); }
 function ieRStart(M){ M.sec='R'; M.rp=0; M.rdl=Date.now()+IE_RMIN*60000; M.rview='p'; save(false); ieOpen(); }
 function ieOpen(){ LS.hidden=false; document.body.style.overflow='hidden'; clearInterval(IET); IET=setInterval(ieTick,500); const M=S.ieLive;
-  if(M.sec==='L'&&M.lp.ph==='play'&&TTS) M.lp.stopped=1;   // the recording cannot continue after leaving the app
+  if(M.sec==='L'&&M.lp.ph==='play'&&!M.lp.until) M.lp.stopped=1;   // the recording cannot continue after leaving the app
   if(M.sec==='brk') ieBreak(); else ieShow(); ieTick(); }
 function ieResume(){ if(S.ieLive) ieOpen(); }
 function ieLeft(){ const M=S.ieLive; if(!M) return 0; if(M.pz) return M.pz.left==null?0:Math.max(0,Math.ceil(M.pz.left/1000)); const u=M.sec==='R'?M.rdl:M.lp&&M.lp.until; return u?Math.max(0,Math.ceil((u-Date.now())/1000)):0; }
@@ -6633,7 +6661,7 @@ function ieNext(){ const M=S.ieLive, lp=M.lp, last=lp.part>=3;
   if(lp.ph==='gap'){ M.lp={part:lp.part+1, ph:'prep', until:Date.now()+IE_PREP*1000}; save(false); return ieShow(); }
   if(lp.ph==='chk'){ clearInterval(IET); return ieSubmit('L', true); } }
 function iePlay(){ const M=S.ieLive, lp=M.lp, P=ieT(M.tid).L[lp.part]; lp.ph='play'; delete lp.stopped;
-  if(TTS){ lp.until=0; save(false); ieShow(); const id=M.ts; auPlay(P.au, ()=>{ const N=S.ieLive; if(N&&N.ts===id&&N.sec==='L'&&N.lp.ph==='play'&&N.lp.part===lp.part&&!LS.hidden&&!N.pz) ieNext(); }); }
+  if(canHear(P.au)){ lp.until=0; save(false); ieShow(); const id=M.ts; auPlay(P.au, bad=>{ const N=S.ieLive; if(N&&N.ts===id&&N.sec==='L'&&N.lp.ph==='play'&&N.lp.part===lp.part&&!LS.hidden&&!N.pz) bad?iePlay():ieNext(); }); }
   else { lp.until=Date.now()+Math.round(auWords(P)/2.4+10)*1000; save(false); ieShow(); } }
 function ieHead(title, sub){ return `<div class="hd iemw"><button class="x" id="iemX" aria-label="Pause and leave">${I.x}</button><div style="flex:1;min-width:0;line-height:1.2"><b>${title}</b><small class="muted" style="display:block;font-size:12px">${sub}</small></div><button class="mkpz" id="iemP" aria-label="Pause the test">${I.pause}<span>Pause</span></button><button class="mkclk" id="iemClk" aria-label="Time left">&nbsp;</button></div>`; }
 function ieHoldAsk(){ const M=S.ieLive, play=M&&M.sec==='L'&&M.lp.ph==='play'&&!M.lp.until;
@@ -6663,10 +6691,10 @@ function iePause(){ const pz=S.ieLive&&S.ieLive.pz; openModal(`<h2>Leave the tes
 function ieShow(){ const M=S.ieLive; if(!M) return; if(M.pz) return iePaused(); return M.sec==='R'?ieRShow():ieLShow(); }
 function ieLShow(){ const M=S.ieLive, T=ieT(M.tid), lp=M.lp, P=T.L[lp.part]; const qs=ieQs(T,'L'), mine=qs.filter(x=>x.pi===lp.part);
   const rng=`${mine[0].n}–${mine[mine.length-1].n}`;
-  let banner='', parts=[lp.part];
+  let banner='', parts=[lp.part]; if(lp.ph==='prep') auWarm(P.au);
   if(lp.ph==='prep') banner=`<div class="tipbox iemban" style="--tone:var(--cobalt)"><b>Part ${lp.part+1}: read the questions</b>You have 30 seconds to look at questions ${rng}. ${P.about}</div><button class="btn" id="iePlayNow">Start the recording now</button>`;
   else if(lp.ph==='play'&&lp.stopped) banner=`<div class="tipbox iemban" style="--tone:var(--saffron)"><b>The recording stopped</b>It stopped when you left the test. Play Part ${lp.part+1} again from the beginning.</div><button class="btn" id="iePlayNow">Play Part ${lp.part+1}</button>`;
-  else if(lp.ph==='play') banner=TTS?`<div class="tipbox iemban" style="--tone:var(--cobalt)"><b>Part ${lp.part+1} is playing</b>Answer as you listen. The recording plays once.</div>`
+  else if(lp.ph==='play') banner=!lp.until?`<div class="tipbox iemban" style="--tone:var(--cobalt)"><b>Part ${lp.part+1} is playing</b>Answer as you listen. The recording plays once.</div>`
     :`<div class="tipbox iemban" style="--tone:var(--cobalt)"><b>Part ${lp.part+1}: read the transcript</b>This device cannot play recordings. The transcript closes when the time is up.</div>${auTrans(P,true)}`;
   else if(lp.ph==='gap') banner=`<div class="tipbox iemban" style="--tone:var(--good)"><b>End of Part ${lp.part+1}</b>Check your answers. Part ${lp.part+2} starts when the time is up.</div><button class="btn ghost" id="ieGoOn">Go to Part ${lp.part+2} now</button>`;
   else { parts=[0,1,2,3]; banner=`<div class="tipbox iemban" style="--tone:var(--good)"><b>End of the Listening test</b>You have 2 minutes to check all your answers. Check spelling: a wrongly spelt answer is marked wrong.</div>`; }

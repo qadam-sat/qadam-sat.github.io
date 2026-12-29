@@ -20,7 +20,7 @@ A version with no student bullets (for example a quiet fix) does not pop up "Wha
 
 Versions before 2.1 were numbered afterwards from the project history.
 
-## 2.22.0 (2026-12-29)
+## 2.23.0 (2026-12-29)
 
 - **256 new IELTS practice questions**, 16 for each topic, half of them Hard. You will meet them in Mixed practice, Weak spot, Topic practice, level challenges and duels, and in the daily challenge from 1 January.
 - Lessons stay the same, so practice uses up fewer of your next lessons' questions.
@@ -28,8 +28,18 @@ Versions before 2.1 were numbered afterwards from the project history.
 ### Teacher
 
 - The new questions are in `source/ielts/extra.js` and are not part of any lesson. IELTS now has 499 questions, 25 to 40 per topic, and 168 Hard ones instead of 40.
-- All texts and recordings are original. The recordings are read by the phone's own voices, like the others.
+- All texts and recordings are original. Their 56 listening recordings are made with source/ielts/record.mjs; until a script is recorded, the device voice reads it.
 - No change to SAT or the Firebase rules.
+
+## 2.22.0 (2026-12-29)
+
+- **IELTS Listening now sounds like real people.** All lesson and practice recordings and both mock tests have new, natural voices with British and Australian accents, the same on every phone and computer.
+- Once a recording has played, it also works without internet.
+
+### Teacher
+
+- 59 recordings (about 35 minutes, 17 MB) made with ElevenLabs AI voices, saved in ielts/audio/. If one cannot load, the device reads the script aloud as before.
+- If the words of a script change, or new listening questions are added, run source/ielts/record.mjs to record them. Until then the device voice reads them.
 
 ## 2.21.2 (2026-12-29)
 
