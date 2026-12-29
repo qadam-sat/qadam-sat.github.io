@@ -20,6 +20,16 @@ A version with no student bullets (for example a quiet fix) does not pop up "Wha
 
 Versions before 2.1 were numbered afterwards from the project history.
 
+## 2.22.0 (2026-12-29)
+
+- **IELTS Listening now sounds like real people.** All lesson and practice recordings and both mock tests have new, natural voices with British and Australian accents, the same on every phone and computer.
+- Once a recording has played, it also works without internet.
+
+### Teacher
+
+- 59 recordings (about 35 minutes, 17 MB) made with ElevenLabs AI voices, saved in ielts/audio/. If one cannot load, the device reads the script aloud as before.
+- If the words of a script change, or new listening questions are added, run source/ielts/record.mjs to record them. Until then the device voice reads them.
+
 ## 2.21.2 (2026-12-29)
 
 - Fewer repeats close together: Mixed practice now looks for new questions in all the topics you have started, and Weak spot and Topic practice skip questions you already answered today.

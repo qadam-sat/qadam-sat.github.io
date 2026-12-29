@@ -309,6 +309,13 @@ def changelog():
     return out
 
 
+def recordings():
+    """Listening recordings made by source/ielts/record.mjs: {script key: version of the file}, from ../ielts/audio/<key>.mp3."""
+    folder = os.path.join(root, 'ielts', 'audio')
+    names = sorted(n for n in os.listdir(folder) if n.endswith('.mp3')) if os.path.isdir(folder) else []
+    return {n[:-4]: hashlib.md5(open(os.path.join(folder, n), 'rb').read()).hexdigest()[:8] for n in names}
+
+
 def page(exam, content, up, src='app.html'):
     """exam: 'sat', 'ielts' or 'english'. up: path from the page to the site root ('' or '../')."""
     app = rd(src)
@@ -320,6 +327,9 @@ def page(exam, content, up, src='app.html'):
     assert app.count("/*VERSION*/'0'") == 1 and app.count('/*CHANGES*/[]') == 1
     app = (app.replace("/*VERSION*/'0'", json.dumps(log[0][0]))
               .replace('/*CHANGES*/[]', json.dumps([list(v) for v in [v for v in log if v[2]][:2]], ensure_ascii=False)))
+    if exam != 'english':
+        assert app.count('/*AUDIO*/{}') == 1
+        app = app.replace('/*AUDIO*/{}', json.dumps(recordings() if exam == 'ielts' else {}))
     full = app.replace('/*CONTENT*/', content)
     head, body = full.split('<div class="app" id="app">', 1)
     body = '<div class="app" id="app" hidden>' + body
