@@ -1,6 +1,6 @@
 """Build the three courses.
    ../index.html         -> Qadam SAT   (app.html + content.js, plus the grammar and transition drills in drills.js)
-   ../ielts/index.html   -> Qadam IELTS (app.html + ielts/content.js and ielts/plus.js, plus the shared vocabulary, grammar and Reading Gym from content.js, and the mock tests in ielts/mock.js)
+   ../ielts/index.html   -> Qadam IELTS (app.html + ielts/content.js, ielts/plus.js and the practice questions in ielts/extra.js, plus the shared vocabulary, grammar and Reading Gym from content.js, and the mock tests in ielts/mock.js)
    ../english/index.html -> Qadam General English (english/app.html, which borrows app.html's styles; unit files from english/content/ are
                             checked and copied to ../english/content/, and loaded by the page only when a student opens a unit)
    All pages share sign-in (boot.js, config.js). The first page has SAT / IELTS / English tabs. See ../SETUP.md."""
@@ -31,7 +31,7 @@ def ielts_content(sat):
     # (the second batch, IELTS_VSETS2 from ielts/plus.js, goes last, so the numbers of the sets before it stay the same)
     s = sub(r'^const WORDS = ', 'VSETS.unshift(...IELTS_VSETS);\nVSETS.push(...IELTS_VSETS2);\nconst WORDS = ', s)
     s = sub(r'^(const ARTICLES = \[\n.*?^\];\n)', r'\1IELTS_ARTICLES(ARTICLES);\n', s)
-    return rd('ielts/content.js') + '\n' + rd('ielts/plus.js') + '\n' + s + '\n' + rd('ielts/after.js') + '\n' + rd('ielts/mock.js') + '\n' + rd('ielts/output.js')
+    return rd('ielts/content.js') + '\n' + rd('ielts/plus.js') + '\n' + rd('ielts/extra.js') + '\n' + s + '\n' + rd('ielts/after.js') + '\n' + rd('ielts/mock.js') + '\n' + rd('ielts/output.js')
 
 
 GE_TYPES = {'mcq', 'gapfill', 'match', 'order', 'transform', 'tfng', 'reading', 'writing', 'listening', 'speaking'}
