@@ -3040,15 +3040,15 @@ function freezeSheet(){ const f=S.freeze||0;
 function hashStr(s){ let h=1779033703^s.length; for(let i=0;i<s.length;i++){ h=Math.imul(h^s.charCodeAt(i),3432918353); h=h<<13|h>>>19; } return h>>>0; }
 // The class works through one fixed order of the Medium and Hard questions. Once a difficulty runs out, the question used longest ago comes back first.
 // The order depends only on the question ids, so every phone gets the same five; each day also uses five different topics.
-// IELTS has few Hard questions, so from DC_IE on its challenge is 3 Medium and 2 Hard instead of 2 and 3.
+// IELTS has few Hard questions, so from DC_IE on its challenge is 3 Medium and 2 Hard instead of 2 and 3, and the questions in ielts/extra.js join in.
 // Drill questions (drills.js) stay out: adding them would reshuffle the order and bring used questions back.
 const DC_START='2026-12-22', DC_IE='2027-01-01'; let DCMEMO={};
 function dailyItems(day=today()){ if(DCMEMO.day===day) return DCMEMO.items;
-  const all=UNITS.flatMap(u=>unitPool(u,true,true).filter(it=>!it.drill).map(it=>({u:u.id, it, h:hashStr('1-'+it.id), at:-1}))), q={}; let items=[];
+  const all=UNITS.flatMap(u=>unitPool(u,true,true).filter(it=>!it.drill).map(it=>({u:u.id, it, h:hashStr('1-'+it.id), at:-1, x:IE&&(u.extra||[]).includes(it)}))), q={}; let items=[];
   [2,3].forEach(d=>{ q[d]=all.filter(x=>x.it.d===d).sort((a,b)=>a.h-b.h||(a.it.id<b.it.id?-1:1)); });
   const from=dnum(DC_START), n=Math.max(0,dnum(day)-from), sw=dnum(DC_IE)-from;
   for(let i=0;i<=n;i++){ const used=new Set(); items=[];
-    for(const d of (IE&&i>=sw?[2,2,2,3,3]:[2,2,3,3,3])){ let x=null; q[d].forEach(y=>{ if(!used.has(y.u)&&(!x||y.at<x.at)) x=y; }); if(!x) continue;
+    for(const d of (IE&&i>=sw?[2,2,2,3,3]:[2,2,3,3,3])){ let x=null; q[d].forEach(y=>{ if((i>=sw||!y.x)&&!used.has(y.u)&&(!x||y.at<x.at)) x=y; }); if(!x) continue;
       x.at=i; items.push(x.it); used.add(x.u); } }
   DCMEMO={day, items}; return items; }
 function dailyRows(){ const t=today(); return (BOARD||[]).filter(b=>b.dc&&b.dc.day===t).map(b=>({id:b.id, name:b.name||'Student', r:b.dc.r, n:b.dc.n, secs:b.dc.secs||0})).sort((a,b)=>b.r-a.r||a.secs-b.secs); }
