@@ -27,7 +27,7 @@ Versions before 2.1 were numbered afterwards from the project history.
 ### Teacher
 
 - IELTS now has 627 questions, 264 of them Hard. The new ones are the third batch in `source/ielts/extra.js`.
-- 28 of them are listening questions. The device voice reads a script until it is recorded with source/ielts/record.mjs.
+- 28 of them are listening questions, with natural recordings in ielts/audio/.
 - No change to SAT or the Firebase rules.
 
 ## 2.23.0 (2026-12-29)
