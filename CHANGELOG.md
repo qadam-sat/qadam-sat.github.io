@@ -20,6 +20,18 @@ A version with no student bullets (for example a quiet fix) does not pop up "Wha
 
 Versions before 2.1 were numbered afterwards from the project history.
 
+## 2.21.2 (2026-12-29)
+
+- Fewer repeats close together: Mixed practice now looks for new questions in all the topics you have started, and Weak spot and Topic practice skip questions you already answered today.
+- Weak spot takes turns between your weakest topics when you have just practised one of them.
+- The IELTS daily challenge no longer brings a question back the next day. From 1 January it has 3 Medium and 2 Hard questions.
+
+### Teacher
+
+- In IELTS the daily challenge would have started repeating on 3 January, some questions after one day, because IELTS has only 39 Hard questions. When a difficulty runs out, the question used longest ago now comes back first, at least two weeks later. SAT's daily order does not change.
+- Fix mistakes and Spaced review still repeat questions on purpose.
+- IELTS has 243 questions, 9 to 24 per topic, and each level challenge uses 8. Students who practise every day will still see repeats until more questions are added.
+
 ## 2.21.1 (2026-12-28)
 
 ### Teacher
