@@ -1,0 +1,17 @@
+{
+  "model": "eleven_v4",
+  "voices": {
+    "W": [
+      {"id": "Xb7hH8MSUJpSbSDYk0k2", "about": "Alice, British"},
+      {"id": "pFZP5JQG7iQjIQuC4Bku", "about": "Lily, British"}
+    ],
+    "M": [
+      {"id": "JBFqnCBsd6RMkjVDRZzb", "about": "George, British"},
+      {"id": "IKne3meq5aSn9XLyUdCD", "about": "Charlie, Australian"}
+    ],
+    "N": [
+      {"id": "onwK4e9ZLuTAdqWW03F9", "about": "Daniel, British"},
+      {"id": "Xb7hH8MSUJpSbSDYk0k2", "about": "Alice, British"}
+    ]
+  }
+}
