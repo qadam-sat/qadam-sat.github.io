@@ -71,6 +71,7 @@ if (has('voices')) {
   for (const v of (await (await api('/v1/voices')).json()).voices) console.log(v.voice_id, v.name, JSON.stringify(v.labels || {}));
 } else {
   const all = scripts(), only = opt('only') && opt('only').split(',');
+  if (!only && args.some(x => x.startsWith('--only'))) throw new Error('--only needs at least one key');
   if (only) for (const k of only) if (!all.has(k)) throw new Error('No script with key ' + k);
   const todo = [...all].filter(([k]) => (!only || only.includes(k)) && (has('again') && only || !fs.existsSync(path.join(out, k + '.mp3'))));
   console.log(`${all.size} scripts, ${todo.length} to record, ${todo.reduce((n, [, au]) => n + size(au), 0)} characters`);
