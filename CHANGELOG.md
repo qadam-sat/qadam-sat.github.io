@@ -20,6 +20,16 @@ A version with no student bullets (for example a quiet fix) does not pop up "Wha
 
 Versions before 2.1 were numbered afterwards from the project history.
 
+## 2.24.0 (2026-12-29)
+
+- **128 more IELTS practice questions**, 8 for each topic, most of them Hard. Level challenges now repeat fewer questions, and the daily challenge uses the new ones from 15 January.
+
+### Teacher
+
+- IELTS now has 627 questions, 264 of them Hard. The new ones are the third batch in `source/ielts/extra.js`.
+- 28 of them are listening questions. The device voice reads a script until it is recorded with source/ielts/record.mjs.
+- No change to SAT or the Firebase rules.
+
 ## 2.23.0 (2026-12-29)
 
 - **256 new IELTS practice questions**, 16 for each topic, half of them Hard. You will meet them in Mixed practice, Weak spot, Topic practice, level challenges and duels, and in the daily challenge from 1 January.
@@ -28,7 +38,7 @@ Versions before 2.1 were numbered afterwards from the project history.
 ### Teacher
 
 - The new questions are in `source/ielts/extra.js` and are not part of any lesson. IELTS now has 499 questions, 25 to 40 per topic, and 168 Hard ones instead of 40.
-- All texts and recordings are original. Their 56 listening recordings are made with source/ielts/record.mjs; until a script is recorded, the device voice reads it.
+- All texts and recordings are original. The 56 new listening scripts have natural recordings too, in ielts/audio/.
 - No change to SAT or the Firebase rules.
 
 ## 2.22.0 (2026-12-29)
