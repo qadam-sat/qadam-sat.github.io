@@ -4264,7 +4264,7 @@ const I = {
 const EXAM=window.QADAM_EXAM==='ielts'?'ielts':'sat', XN=EXAM==='ielts'?'IELTS':'SAT';
 const IE=EXAM==='ielts', MOCK_ON=!IE;
 /* App version and release notes: filled in by build.py from CHANGELOG.md (newest first: [version, date, [bullets]]). */
-const APP_VERSION="2.21.1", CHANGES=[["2.21.0", "2026-12-25", ["**165 new questions on the 2027 SAT verbal topics.** They are in the topics you already know: sentence structure, \"however\", colons and dashes, \"who\", \"which\" and \"that\", lists, pronouns, possessives, comparisons, agreement, and transitions.", "The Grammar Guide explains more: direct and indirect questions, where to put \"however\", names with professions, things owned by two people, unclear pronouns, and plurals such as \"data\" and \"bacteria\".", "Words in Context has two new lessons.", "Topics with new questions need more right answers for Expert. Your old answers still count, so a few new questions bring it back."]], ["2.20.0", "2026-12-23", ["**Your SAT score estimate is now closer to the real test.** It uses the College Board's own score tables, so your number may move once after this update.", "You now see a likely range, not only one number. New questions and mock tests make it narrower.", "Only your first answer to a new question counts. Repeating a question no longer moves your score, and mock tests count double.", "Took the real SAT or a Bluebook test? Tap your estimated score and add your result. Your estimate will use it."]]];
+const APP_VERSION="2.21.2", CHANGES=[["2.21.2", "2026-12-29", ["Fewer repeats close together: Mixed practice now looks for new questions in all the topics you have started, and Weak spot and Topic practice skip questions you already answered today.", "Weak spot takes turns between your weakest topics when you have just practised one of them.", "The IELTS daily challenge no longer brings a question back the next day. From 1 January it has 3 Medium and 2 Hard questions."]], ["2.21.0", "2026-12-25", ["**165 new questions on the 2027 SAT verbal topics.** They are in the topics you already know: sentence structure, \"however\", colons and dashes, \"who\", \"which\" and \"that\", lists, pronouns, possessives, comparisons, agreement, and transitions.", "The Grammar Guide explains more: direct and indirect questions, where to put \"however\", names with professions, things owned by two people, unclear pronouns, and plurals such as \"data\" and \"bacteria\".", "Words in Context has two new lessons.", "Topics with new questions need more right answers for Expert. Your old answers still count, so a few new questions bring it back."]]];
 const vShort=v=>String(v).replace(/\.0$/,'');
 const COURSE_URL={sat:EXAM==='ielts'?'../?sat':'./', ielts:EXAM==='ielts'?'./':'ielts/', english:EXAM==='ielts'?'../english/':'english/'};
 function courseSeg(){ return `<nav class="course" aria-label="Course">${[['sat','SAT'],['ielts','IELTS'],['english','English']].map(([k,l])=>`<a href="${COURSE_URL[k]}"${k===EXAM?' aria-current="page"':''}>${l}</a>`).join('')}</nav>`; }
@@ -4788,7 +4788,7 @@ function startTopic(u){ const mis=new Set(S.mistakes); const done=new Set(LESSON
   // finished lessons and the topic's extra questions; once fewer than 8 of those are new, the lessons not opened yet join in (last ones first)
   const all=unitPool(u,false,true), rank=newRank(); let pool=all.filter(it=>done.has(it.id)||!LESSONS.some(l=>l.unit===u&&l.items.includes(it)));
   if(pool.filter(it=>rank(it)<=0).length<8) pool=all;
-  const items=newFirst(pool, 8, mis, rank); if(items.length) startSession('weak', items, null, {weakU:u, topic:true}); }
+  const items=newFirst(notToday(pool,rank), 8, mis, rank); if(items.length) startSession('weak', items, null, {weakU:u, topic:true}); }
 function setTile(u){ const ls=VLESSONS.filter(l=>l.unit===u); const ws=VSETS[u.n].words; const mm=ws.filter(w=>(S.cards[w[0]]||{}).box>=4).length; const dn=ls.filter(l=>S.lessons[l.id]).length;
   return chestTile({id:u.id, attr:'data-wchest', tone:'s5', st:dn===ls.length?'open':'closed', k:'Set '+(u.n+1), title:u.title, done:dn, total:ls.length, meta:`${mm}/${ws.length} mastered`}); }
 function vWChest(u){
@@ -4831,7 +4831,9 @@ function startPractice(){
   const us=UNITS.filter(u=>LESSONS.some(l=>l.unit===u&&S.lessons[l.id])), n=6-words.length;
   if(!us.length&&!words.length) return startSession('practice', shuffle(LESSONS.slice(0,2).flatMap(l=>l.items)).slice(0,6));
   const rank=newRank(), lists=shuffle(us.length?us:UNITS.slice(0,2)).map(u=>newFirst(unitPool(u,false), n, null, rank)); const items=[];
-  for(let i=0;items.length<n&&i<n;i++) lists.forEach(l=>{ if(l[i]&&items.length<n&&!items.includes(l[i])) items.push(l[i]); });
+  // one question per topic at a time: all the new ones first, then the ones seen longest ago
+  const take=ok=>{ for(let i=0;items.length<n&&i<n;i++) lists.map(l=>l[i]).filter(it=>it&&ok(it)).sort((a,b)=>Math.max(0,rank(a))-Math.max(0,rank(b))).forEach(it=>{ if(items.length<n&&!items.includes(it)) items.push(it); }); };
+  take(it=>rank(it)<=0); take(it=>true);
   startSession('practice', items.concat(words));
 }
 function startMistakes(){ const items=S.mistakes.map(id=>ITEM[id]).filter(Boolean).slice(0,8); if(items.length) startSession('mistakes', items); }
@@ -5931,6 +5933,8 @@ function newRank(anyLesson){ const m=seenDays(); return it=>m.get(it.id)||(anyLe
 // Up to n questions, new ones first. With `mis`, at most 2 of them are questions the student missed before (the rest wait in Fix mistakes).
 function newFirst(pool, n, mis, rank=newRank()){ const all=shuffle(pool).sort((a,b)=>rank(a)-rank(b)); const again=mis?all.filter(it=>mis.has(it.id)).slice(0,2):[];
   return again.concat(all.filter(it=>!again.includes(it)&&!(mis&&mis.has(it.id))), all.filter(it=>!again.includes(it)&&mis&&mis.has(it.id))).slice(0,n); }
+// Leaves out questions already answered today, unless that would leave fewer than 5.
+function notToday(pool, rank){ const t=dnum(today()), p=pool.filter(it=>rank(it)<t); return p.length>=5?p:pool; }
 // One question for each difficulty in `want` (the nearest difficulty if that one runs out), lowest rank first.
 function pickD(pool, want, rank, taken=new Set()){ const out=[];
   want.forEach(d=>{ for(const x of [d,d+1,d-1,d+2,d-2].filter(x=>x>=1&&x<=3)){ const c=shuffle(pool.filter(it=>it.d===x && !taken.has(it.id))).sort((a,b)=>rank(a)-rank(b))[0];
@@ -6521,17 +6525,18 @@ function freezeSheet(){ const f=S.freeze||0;
 
 /* ---------- Daily challenge (same 5 questions for the whole class) ---------- */
 function hashStr(s){ let h=1779033703^s.length; for(let i=0;i<s.length;i++){ h=Math.imul(h^s.charCodeAt(i),3432918353); h=h<<13|h>>>19; } return h>>>0; }
-// The class works through one fixed order of the Medium and Hard questions, so a daily question returns only after all of that difficulty were used.
+// The class works through one fixed order of the Medium and Hard questions. Once a difficulty runs out, the question used longest ago comes back first.
 // The order depends only on the question ids, so every phone gets the same five; each day also uses five different topics.
+// IELTS has few Hard questions, so from DC_IE on its challenge is 3 Medium and 2 Hard instead of 2 and 3.
 // Drill questions (drills.js) stay out: adding them would reshuffle the order and bring used questions back.
-const DC_START='2026-12-22'; let DCMEMO={};
+const DC_START='2026-12-22', DC_IE='2027-01-01'; let DCMEMO={};
 function dailyItems(day=today()){ if(DCMEMO.day===day) return DCMEMO.items;
-  const pool=UNITS.flatMap(u=>unitPool(u,true,true).filter(it=>!it.drill).map(it=>[u.id,it])), round={2:0,3:0}, q={2:[],3:[]}; let items=[];
-  const refill=d=>{ const k=++round[d]; q[d]=q[d].concat(pool.filter(([,it])=>it.d===d).map(x=>[hashStr(k+'-'+x[1].id),x]).sort((a,b)=>a[0]-b[0]||(a[1][1].id<b[1][1].id?-1:1)).map(x=>x[1])); };
-  const n=Math.max(0,dnum(day)-dnum(DC_START));
+  const all=UNITS.flatMap(u=>unitPool(u,true,true).filter(it=>!it.drill).map(it=>({u:u.id, it, h:hashStr('1-'+it.id), at:-1}))), q={}; let items=[];
+  [2,3].forEach(d=>{ q[d]=all.filter(x=>x.it.d===d).sort((a,b)=>a.h-b.h||(a.it.id<b.it.id?-1:1)); });
+  const from=dnum(DC_START), n=Math.max(0,dnum(day)-from), sw=dnum(DC_IE)-from;
   for(let i=0;i<=n;i++){ const used=new Set(); items=[];
-    for(const d of [2,2,3,3,3]){ let j=q[d].findIndex(([u])=>!used.has(u)); if(j<0){ refill(d); j=q[d].findIndex(([u])=>!used.has(u)); } if(j<0) continue;
-      const [[u,it]]=q[d].splice(j,1); items.push(it); used.add(u); } }
+    for(const d of (IE&&i>=sw?[2,2,2,3,3]:[2,2,3,3,3])){ let x=null; q[d].forEach(y=>{ if(!used.has(y.u)&&(!x||y.at<x.at)) x=y; }); if(!x) continue;
+      x.at=i; items.push(x.it); used.add(x.u); } }
   DCMEMO={day, items}; return items; }
 function dailyRows(){ const t=today(); return (BOARD||[]).filter(b=>b.dc&&b.dc.day===t).map(b=>({id:b.id, name:b.name||'Student', r:b.dc.r, n:b.dc.n, secs:b.dc.secs||0})).sort((a,b)=>b.r-a.r||a.secs-b.secs); }
 function dailyCard(){ const done=S.dc&&S.dc.day===today(); const rows=dailyRows(); const me=rows.findIndex(r=>r.id===UID); const others=rows.filter(r=>r.id!==UID).length;
@@ -6568,9 +6573,11 @@ function nextDueIn(){ const ds=Object.values(S.qs||{}).map(c=>c.due).sort(); ret
 function startSpaced(){ const ids=dueQs().slice(0,10); if(ids.length) startSession('spaced', ids.map(id=>ITEM[id])); }
 
 /* ---------- Fix my weak spot ---------- */
-function weakUnit(st=S){ return UNITS.map(u=>{ const s=(st.unit||{})[u.id]; return {u, p:s&&s.n>=5?Math.round(s.r/s.n*100):null}; }).filter(x=>x.p!=null).sort((a,b)=>a.p-b.p)[0]||null; }
+// The weakest topic. If most of its questions were answered in the last 3 days, the second or third weakest (still under 85%) takes a turn, so the same few don't come back every day.
+function weakUnit(st=S){ const ws=UNITS.map(u=>{ const s=(st.unit||{})[u.id]; return {u, p:s&&s.n>=5?Math.round(s.r/s.n*100):null}; }).filter(x=>x.p!=null).sort((a,b)=>a.p-b.p);
+  const rank=newRank(), t=dnum(today()); return ws.slice(0,3).find((x,i)=>(!i||x.p<85)&&unitPool(x.u,false).filter(it=>rank(it)<=t-3).length>=5)||ws[0]||null; }
 function startWeak(){ const w=weakUnit(); const u=w?w.u:UNITS[0]; const mis=new Set(S.mistakes);
-  const items=newFirst(unitPool(u,false), 8, mis); if(items.length) startSession('weak', items, null, {weakU:u}); }
+  const rank=newRank(), items=newFirst(notToday(unitPool(u,false),rank), 8, mis, rank); if(items.length) startSession('weak', items, null, {weakU:u}); }
 
 /* ---------- Badges ---------- */
 const BADGES=[
