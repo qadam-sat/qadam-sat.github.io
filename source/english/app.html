@@ -114,6 +114,8 @@ textarea.field{min-height:200px;resize:vertical;font-family:var(--f-read);font-s
 .eroster tr.det td{white-space:normal;background:var(--sunk)}
 /* how many words: twelve steps */
 .vsword{margin:0;font-family:var(--f-disp);font-size:34px;font-weight:800;line-height:1.1}.vsword small{font-family:var(--f-ui);font-size:15px;font-weight:600;color:var(--muted);margin-left:8px}
+.vlang{display:flex;flex-wrap:wrap;gap:8px}.vlang>b{width:100%;font-size:15px}.vlang .btn{flex:1 1 0;padding-left:6px;padding-right:6px;text-transform:none;letter-spacing:0}
+.wlist .vtr{font-size:17px;font-weight:700;color:var(--cobalt);display:flex;flex-wrap:wrap;gap:2px 14px}.vtr small{font-size:11px;letter-spacing:.04em;color:var(--muted)}
 .vsteps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px;width:100%}
 .vsteps li{display:grid;grid-template-columns:44px minmax(0,1fr) 72px;gap:8px;align-items:center;font-size:14px;color:var(--muted)}
 .vsteps b{font-family:var(--f-disp);font-size:16px}.vsteps span:last-child{text-align:right;font-variant-numeric:tabular-nums}
@@ -241,7 +243,7 @@ function checkPlace(p){
 }
 function checkVsize(p){
   if(!p||!Array.isArray(p.items)||p.items.length<p.questions||!Array.isArray(p.steps)||!p.steps.length) return 'the word test file is broken';
-  for(const it of p.items){ if(!it.id||!(it.rank>0)||!it.sentence||['options','ru','uz'].some(k=>!Array.isArray(it[k])||it[k].length!==4)) return 'the word test has a broken word: '+it.id; }
+  for(const it of p.items){ if(!it.id||!(it.rank>0)||!it.sentence||['options','ru','uz'].some(k=>!Array.isArray(it[k])||it[k].length!==4)||!it.example||!Array.isArray(it.tr)) return 'the word test has a broken word: '+it.id; }
   return '';
 }
 const FCACHE={};
@@ -752,7 +754,7 @@ const VLANGS=[['en','English'],['ru','Русский'],['uz','O‘zbekcha']];
 let VLANG='en';
 try{ const k=localStorage.getItem('qadam-vlang')||(navigator.language||'').slice(0,2).toLowerCase(); if(VLANGS.some(l=>l[0]===k)) VLANG=k; }catch(e){}
 const VTX={
- en:{test:'Word test', title:'How many English words do you know?', lang:'Meanings in',
+ en:{test:'Word test', title:'How many English words do you know?', lang:'Show meanings in',
   rules:n=>[n+' words. Choose what each one means.','The words get rarer or more common depending on your answers.',"If you don't know a word, tap **I don't know**. Guessing makes your result less true."],
   time:"It takes about 5 minutes. At the end you'll see your word count and your step:", start:'Start', ask:'What does the word mean?', dk:"I don't know", next:'Next', finish:'Finish',
   kbd:['choose','next'], pos:{}, quit:'Leave the test? Your answers will not count.', stay:'Keep going', leave:'Leave',
@@ -778,6 +780,11 @@ const VTX={
   learn:'O‘rganish kerak bo‘lgan so‘zlar', missed:'Hali bilmaydigan so‘zlaringiz, eng ko‘p uchraydiganlari birinchi.', go:'So‘zlarimga o‘tish'}
 };
 const vt=()=>VTX[VLANG], vmeans=w=>w[VLANG]||w.options, vpos=p=>vt().pos[p]||p;
+// The language buttons: on the first screen, above every question and on the result
+const vlangs=big=>`<div class="vlang" role="group" aria-label="${vt().lang}">${big?`<b>${vt().lang}</b>`:''}${VLANGS.map(([k,l])=>`<button class="btn sm${VLANG===k?'':' ghost'}" data-vl="${k}" lang="${k}" aria-pressed="${VLANG===k}">${l}</button>`).join('')}</div>`;
+function wireVlangs(again){ LS.querySelectorAll('[data-vl]').forEach(b=>b.onclick=()=>{ VLANG=b.dataset.vl; try{ localStorage.setItem('qadam-vlang',VLANG); }catch(e){} again(); LS.querySelector(`[data-vl="${VLANG}"]`).focus({preventScroll:true}); }); }
+// The word's translation: in the chosen language, or in both when the meanings are in English
+const vtr=w=>`<p class="vtr">${[['ru','RU'],['uz','UZ']].map(([k,l],i)=>VLANG===k||VLANG==='en'?`<span lang="${k}">${VLANG==='en'?`<small>${l}</small> `:''}${esc(w.tr[i])}</span>`:'').join('')}</p>`;
 async function openVsize(){
   if(!VS) return;
   sheet('Word test');
@@ -802,9 +809,10 @@ function drawVsizeDone(){ const X=vt();
   <p style="margin:0">${v.top?X.max:X.range(vfmt(v.lo),vfmt(v.hi))}${old?' '+X.last(vfmt(old)):''}${nx?' '+inl(X.up(nx[0],vfmt(nx[1]))):''}</p>
   ${vsteps(i)}
   <p class="muted" style="margin:0;font-size:14px">${X.note}${set?' '+X.sets(S.level):''}</p>
-  ${missed.length?`<h2 style="font-size:20px">${X.learn}</h2><p class="muted" style="margin:0">${X.missed}</p><div class="wlist">${missed.map(it=>`<div><b lang="en">${esc(it.id)}</b><em>${esc(vpos(it.w.pos))}</em><p>${esc(it.options[0])}</p><i lang="en">${inl(it.prompt)}</i></div>`).join('')}</div>`:''}</div></div>
+  ${missed.length?`<h2 style="font-size:20px">${X.learn}</h2><p class="muted" style="margin:0">${X.missed}</p>${vlangs()}<div class="wlist">${missed.map(it=>`<div><b lang="en">${esc(it.id)}</b><em>${esc(vpos(it.w.pos))}</em>${vtr(it.w)}<p>${esc(vmeans(it.w)[0])}</p><i lang="en">${inl(it.w.example)}</i></div>`).join('')}</div>`:''}</div></div>
   <div class="ft"><div class="in"><button class="btn" id="dBack">${X.go}</button></div></div>`;
   $('lsX').onclick=()=>closeLesson(); $('dBack').onclick=()=>{ TAB='words'; closeLesson(); scrollTo(0,0); }; $('dBack').focus();
+  wireVlangs(()=>{ const y=LS.querySelector('.bd').scrollTop; drawVsizeDone(); LS.querySelector('.bd').scrollTop=y; });
 }
 const NEAR=[0,1,-1,2,-2,3,-3,4,-4];
 function pickCore(){ const P=L.P;
@@ -854,7 +862,7 @@ function draw(first){
     body+=`<h2 style="font-size:26px">Find your level</h2><ul class="plist"><li>${p.core} grammar and vocabulary questions, then ${p.texts} short texts to read.</li><li>The questions get harder or easier depending on your answers, so don't worry if some are very hard.</li><li>You'll see your result at the end, not after each question.</li><li>If you don't know an answer, choose the one you think is best.</li>${p.writing?'<li>At the end you can write a short text about yourself for your teacher. This is optional.</li>':''}</ul><p class="muted" style="margin:0">It takes about 20–25 minutes. You can take it again after ${PL.retake_days} days.</p>`;
     foot=`<button class="btn" id="go">Start the test</button>`;
   } else if(s.k==='vintro'){
-    body+=`<h2 style="font-size:26px">${X.title}</h2><div class="srow" role="group" aria-label="${X.lang}"><span class="muted" style="font-size:14px;font-weight:700;width:100%">${X.lang}</span>${VLANGS.map(([k,l])=>`<button class="btn sm${VLANG===k?'':' ghost'}" data-vl="${k}" lang="${k}" aria-pressed="${VLANG===k}">${l}</button>`).join('')}</div><ul class="plist">${X.rules(VS.n).map(r=>'<li>'+inl(r)+'</li>').join('')}</ul><p class="muted" style="margin:0">${X.time}</p>${vsteps(null)}`;
+    body+=`<h2 style="font-size:26px">${X.title}</h2>${vlangs(true)}<ul class="plist">${X.rules(VS.n).map(r=>'<li>'+inl(r)+'</li>').join('')}</ul><p class="muted" style="margin:0">${X.time}</p>${vsteps(null)}`;
     foot=`<button class="btn" id="go">${X.start}</button>`;
   } else if(s.k==='input'){
     body+=`<h2 style="font-size:24px">${esc(lesson.input.title||lesson.title)}</h2><div class="passage">${md(lesson.input.text_md)}</div><p class="muted" style="margin:0;font-size:14px">Words in <b>bold</b> are new. You'll see them in a moment.</p>`;
@@ -872,7 +880,7 @@ function draw(first){
   } else {
     const it=s.it, pass=passageHtml(s); split=pass.includes('<details class="psg" open>'); body+=split?`<div class="qsplit"><div class="qpass">${pass}</div><div class="qans">`:pass;
     if(it.type==='mcq'){
-      if(it.w) body+=`<p class="vsword"><span lang="en">${esc(it.id)}</span><small>${esc(vpos(it.w.pos))}</small></p>`;
+      if(it.w) body+=vlangs()+`<p class="vsword"><span lang="en">${esc(it.id)}</span><small>${esc(vpos(it.w.pos))}</small></p>`;
       body+=`<p class="qtext"${it.w?' lang="en"':''}>${blanks(inl(it.prompt))}</p><div class="choices" role="group" aria-label="Answers">${L.cur.order.map((oi,k)=>{
         const sel=L.cur.sel===oi, cls=fb?(oi===it.answer?' right':sel?' wrong':''):'';
         return `<button class="choice${cls}" data-o="${oi}" aria-pressed="${sel}"${fb?' disabled':''}><span class="letter">${'ABCDE'[k]}</span><span>${esc(it.options[oi])}</span></button>`; }).join('')}</div>`;
@@ -926,7 +934,7 @@ function wire(first){
   if(L.quit){ $('qNo').onclick=()=>{ L.quit=false; draw(); }; $('qYes').onclick=()=>closeLesson(); $('qNo').focus(); return; }
   const go=$('go'), sk=$('skip');
   if(sk) sk.onclick=next;
-  LS.querySelectorAll('[data-vl]').forEach(b=>b.onclick=()=>{ VLANG=b.dataset.vl; try{ localStorage.setItem('qadam-vlang',VLANG); }catch(e){} draw(false); LS.querySelector(`[data-vl="${VLANG}"]`).focus(); });
+  wireVlangs(()=>{ if(it&&it.w) it.options=vmeans(it.w); draw(false); });
   const dk=$('dk'); if(dk) dk.onclick=()=>{ L.cur.sel=null; check(); };
   if(go) go.onclick=()=>{ if(!it||L.phase==='fb') next(); else check(); };
   if(first){ const bd=LS.querySelector('.bd'); if(bd) bd.scrollTop=0; }

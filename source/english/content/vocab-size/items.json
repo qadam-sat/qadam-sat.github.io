@@ -39,7 +39,12 @@
     "kasallarga yordam beradigan odam",
     "onangiz yoki otangizning opa-singlisi",
     "narsa sotadigan odam"
-   ]
+   ],
+   "tr": [
+    "друг",
+    "do‘st"
+   ],
+   "example": "I tell my best **friend** everything, and we always help each other."
   },
   {
    "id": "money",
@@ -63,7 +68,12 @@
     "uxlash vaqti",
     "uy vazifasida o‘qituvchining yordami",
     "yashash uchun issiq va tinch joy"
-   ]
+   ],
+   "tr": [
+    "деньги",
+    "pul"
+   ],
+   "example": "I can't buy the phone because I don't have enough **money**."
   },
   {
    "id": "night",
@@ -87,7 +97,12 @@
     "odamlar navbati",
     "mashinada sayohat",
     "haftaning birinchi kuni"
-   ]
+   ],
+   "tr": [
+    "ночь",
+    "tun, kecha"
+   ],
+   "example": "It was dark, and the stars came out: it was **night**."
   },
   {
    "id": "small",
@@ -111,7 +126,12 @@
     "yangi emas",
     "arzon emas",
     "toza emas"
-   ]
+   ],
+   "tr": [
+    "маленький",
+    "kichik"
+   ],
+   "example": "The shoes are too **small**, so my feet don't fit in them."
   },
   {
    "id": "early",
@@ -135,7 +155,12 @@
     "juda xursand",
     "uyda emas",
     "boshqalarga yordam berishga tayyor"
-   ]
+   ],
+   "tr": [
+    "рано; ранний",
+    "erta"
+   ],
+   "example": "The bus leaves at eight, but I was **early** and came at half past seven."
   },
   {
    "id": "water",
@@ -159,7 +184,12 @@
     "oyoqqa kiyiladigan narsa",
     "maktabda o‘qiladigan narsa",
     "ustiga o‘tiriladigan narsa"
-   ]
+   ],
+   "tr": [
+    "вода",
+    "suv"
+   ],
+   "example": "I'm thirsty. Can I have a glass of **water**?"
   },
   {
    "id": "write",
@@ -183,7 +213,12 @@
     "qayta-qayta aytmoq",
     "do‘stiga qaytarib bermoq",
     "kalit bilan yopmoq"
-   ]
+   ],
+   "tr": [
+    "писать",
+    "yozmoq"
+   ],
+   "example": "Take a pen and **write** your name on the paper."
   },
   {
    "id": "buy",
@@ -207,7 +242,12 @@
     "qo‘li bilan biror narsa yasamoq",
     "biror narsani qidirmoq",
     "biror narsani qutiga solmoq"
-   ]
+   ],
+   "tr": [
+    "покупать",
+    "sotib olmoq"
+   ],
+   "example": "I went to the shop to **buy** some bread for three thousand soums."
   },
   {
    "id": "sell",
@@ -231,7 +271,12 @@
     "biror narsani uzoq saqlamoq",
     "eski yoki buzilgan narsani tuzatmoq",
     "biror narsadan o‘rganmoq"
-   ]
+   ],
+   "tr": [
+    "продавать",
+    "sotmoq"
+   ],
+   "example": "Farmers **sell** their fruit at the market, and people pay them for it."
   },
   {
    "id": "eat",
@@ -255,7 +300,12 @@
     "uxlagani yotmoq",
     "uyga qaytib kelmoq",
     "idorada ishni boshlamoq"
-   ]
+   ],
+   "tr": [
+    "есть, кушать",
+    "yemoq"
+   ],
+   "example": "I'm hungry. Let's **eat** some soup."
   },
   {
    "id": "forget",
@@ -279,7 +329,12 @@
     "biror narsani noto‘g‘ri yozmoq",
     "biror narsani juda baland aytmoq",
     "biror narsani yangisiga almashtirmoq"
-   ]
+   ],
+   "tr": [
+    "забывать",
+    "unutmoq"
+   ],
+   "example": "Write the number down, or you will **forget** it."
   },
   {
    "id": "choose",
@@ -303,7 +358,12 @@
     "bu yerdan qisqa vaqtga ketmoq",
     "hamma bilan gaplashmoq",
     "narsalarini qo‘yib qo‘ymoq"
-   ]
+   ],
+   "tr": [
+    "выбирать",
+    "tanlamoq"
+   ],
+   "example": "You can't have both cakes. **Choose** the one you like best."
   },
   {
    "id": "wife",
@@ -327,7 +387,12 @@
     "akasi yoki ukasining qizi",
     "u qo‘lida ishlaydigan ayol",
     "yonidagi uyda yashaydigan ayol"
-   ]
+   ],
+   "tr": [
+    "жена",
+    "xotin, rafiqa"
+   ],
+   "example": "My uncle and his **wife** got married ten years ago."
   },
   {
    "id": "door",
@@ -351,7 +416,12 @@
     "uyda ustidan yuriladigan qism",
     "devordagi rasm",
     "uy oldidagi ko‘cha chirog‘i"
-   ]
+   ],
+   "tr": [
+    "дверь",
+    "eshik"
+   ],
+   "example": "Please open the **door** so that I can come into the room."
   },
   {
    "id": "clean",
@@ -375,7 +445,12 @@
     "iliq emas",
     "odamlarga to‘la",
     "topish oson"
-   ]
+   ],
+   "tr": [
+    "чистый",
+    "toza"
+   ],
+   "example": "I washed the cup three times, and now it is **clean**."
   },
   {
    "id": "dream",
@@ -399,7 +474,12 @@
     "ko‘p odam qatnashadigan ziyofat",
     "notanish odamdan kelgan xat",
     "boshdagi og‘riq"
-   ]
+   ],
+   "tr": [
+    "сон",
+    "tush"
+   ],
+   "example": "Last night, while I was asleep, I had a **dream** that I could fly."
   },
   {
    "id": "tree",
@@ -423,7 +503,12 @@
     "kichkina do‘kon",
     "ikki yo‘l tutashadigan joy",
     "hayvonlar uychasi"
-   ]
+   ],
+   "tr": [
+    "дерево",
+    "daraxt"
+   ],
+   "example": "Birds sat on the branches of the tall **tree**, among its green leaves."
   },
   {
    "id": "reveal",
@@ -447,7 +532,12 @@
     "o‘tmishdagi narsani eslamoq",
     "biror narsani katta harflar bilan yozmoq",
     "biror narsaning ohangini yoqtirmoq"
-   ]
+   ],
+   "tr": [
+    "раскрывать",
+    "oshkor qilmoq"
+   ],
+   "example": "He kept the secret for years and didn't **reveal** it to anyone."
   },
   {
    "id": "heavy",
@@ -471,7 +561,12 @@
     "shishadan yasalgan",
     "juda eski, endi ishlatilmaydi",
     "yeyish uchun yaxshi emas"
-   ]
+   ],
+   "tr": [
+    "тяжёлый",
+    "og‘ir"
+   ],
+   "example": "The box was so **heavy** that two men couldn't lift it."
   },
   {
    "id": "earn",
@@ -495,7 +590,12 @@
     "boshqalarga berib yubormoq",
     "bir martada ko‘tarib bormoq",
     "maktabdan beri eslab qolmoq"
-   ]
+   ],
+   "tr": [
+    "зарабатывать",
+    "ishlab topmoq"
+   ],
+   "example": "She works in a bank, and they pay her well: she **earns** ten million soums a month."
   },
   {
    "id": "winter",
@@ -519,7 +619,12 @@
     "tuzi ko‘p ovqat",
     "kunning oxirgi soati",
     "mashina yoki avtobusda uzoq yo‘l yurish"
-   ]
+   ],
+   "tr": [
+    "зима",
+    "qish"
+   ],
+   "example": "In **winter** it snows, and we wear warm coats."
   },
   {
    "id": "weather",
@@ -543,7 +648,12 @@
     "restorandagi ovqat",
     "uydan biror joyga borish yo‘li",
     "filmdagi voqealar"
-   ]
+   ],
+   "tr": [
+    "погода",
+    "ob-havo"
+   ],
+   "example": "The **weather** is bad today: it's cold, windy and raining."
   },
   {
    "id": "sick",
@@ -567,7 +677,12 @@
     "odobli emas",
     "bugun hali maktabga kelmagan",
     "qo‘rqmaydigan"
-   ]
+   ],
+   "tr": [
+    "больной",
+    "kasal"
+   ],
+   "example": "He was **sick**, so he stayed in bed and the doctor came."
   },
   {
    "id": "advice",
@@ -591,7 +706,12 @@
     "yo‘lga olinadigan ovqat",
     "ishingiz uchun beriladigan pul",
     "sizga endi kerak bo‘lmagan narsalar"
-   ]
+   ],
+   "tr": [
+    "совет",
+    "maslahat"
+   ],
+   "example": "I didn't know which job to take, so I asked my father for **advice**."
   },
   {
    "id": "bridge",
@@ -615,7 +735,12 @@
     "poyezdlar to‘xtaydigan bino",
     "restorandagi stol",
     "uyning orqa eshigi"
-   ]
+   ],
+   "tr": [
+    "мост",
+    "ko‘prik"
+   ],
+   "example": "We drove over the **bridge** to get to the other side of the river."
   },
   {
    "id": "invite",
@@ -639,7 +764,12 @@
     "kimgadir to‘xtashni aytmoq",
     "kimnidir kutmoq",
     "kimdandir uzr so‘ramoq"
-   ]
+   ],
+   "tr": [
+    "приглашать",
+    "taklif qilmoq"
+   ],
+   "example": "I'm having a birthday party and I want to **invite** all my friends to it."
   },
   {
    "id": "threat",
@@ -663,7 +793,12 @@
     "ikki rahbarning suhbati",
     "har oy to‘lanadigan pul",
     "yaqin do‘stlar orasidagi va’da"
-   ]
+   ],
+   "tr": [
+    "угроза",
+    "tahdid, xavf"
+   ],
+   "example": "The dirty air is a **threat** to our health: it can make us very ill."
   },
   {
    "id": "ancient",
@@ -687,7 +822,12 @@
     "juda katta, odami ko‘p",
     "dengiz yoki daryo yonida joylashgan",
     "taomlari bilan mashhur"
-   ]
+   ],
+   "tr": [
+    "древний",
+    "qadimiy"
+   ],
+   "example": "The **ancient** walls were built more than two thousand years ago."
   },
   {
    "id": "quiet",
@@ -711,7 +851,12 @@
     "yorug‘ligi ko‘p",
     "mashinalari ko‘p",
     "yeyishga hech narsa yo‘q"
-   ]
+   ],
+   "tr": [
+    "тихий",
+    "sokin, jimjit"
+   ],
+   "example": "The library was so **quiet** that I could hear the clock."
   },
   {
    "id": "kitchen",
@@ -735,7 +880,12 @@
     "mashina qoldiriladigan joy",
     "yuviniladigan xona",
     "gul o‘stiriladigan joy"
-   ]
+   ],
+   "tr": [
+    "кухня",
+    "oshxona"
+   ],
+   "example": "Mum is in the **kitchen**, cooking dinner."
   },
   {
    "id": "repair",
@@ -759,7 +909,12 @@
     "yo‘qolgan narsani topmoq",
     "biror narsani qimmatroq sotmoq",
     "biror narsani xonaning boshqa joyiga surib qo‘ymoq"
-   ]
+   ],
+   "tr": [
+    "чинить, ремонтировать",
+    "ta’mirlamoq"
+   ],
+   "example": "My bike is broken, but Dad can **repair** it so that I can ride it again."
   },
   {
    "id": "angry",
@@ -783,7 +938,12 @@
     "uyqusi kelayotgan",
     "ovqat yegisi kelayotgan",
     "yaxshi narsa bo‘lishini kutayotgan"
-   ]
+   ],
+   "tr": [
+    "злой, сердитый",
+    "jahldor, achchiqlangan"
+   ],
+   "example": "She was **angry** and shouted at him because he had broken her phone."
   },
   {
    "id": "empty",
@@ -807,7 +967,12 @@
     "qopqog‘i yo‘q",
     "mayda bo‘laklarga singan",
     "qo‘lda ushlab bo‘lmaydigan darajada issiq"
-   ]
+   ],
+   "tr": [
+    "пустой",
+    "bo‘sh"
+   ],
+   "example": "I drank all the juice, so now the bottle is **empty**."
   },
   {
    "id": "neighbour",
@@ -831,7 +996,12 @@
     "sizga dars beradigan odam",
     "siz bilan birga safar qilayotgan odam",
     "siz qo‘lida ishlaydigan odam"
-   ]
+   ],
+   "tr": [
+    "сосед",
+    "qo‘shni"
+   ],
+   "example": "Our **neighbour** lives in the next house, so we see him every day."
   },
   {
    "id": "pursue",
@@ -855,7 +1025,12 @@
     "biror narsani yolg‘on demoq",
     "biror narsani arzonroq olmoq",
     "bolaga biror narsani tushuntirmoq"
-   ]
+   ],
+   "tr": [
+    "стремиться к чему-то, добиваться",
+    "intilmoq, erishishga harakat qilmoq"
+   ],
+   "example": "She left her job to **pursue** her dream of becoming a doctor."
   },
   {
    "id": "narrow",
@@ -879,7 +1054,12 @@
     "kechasi xavfsiz emas",
     "to‘g‘ri emas",
     "hali tugallanmagan"
-   ]
+   ],
+   "tr": [
+    "узкий",
+    "tor"
+   ],
+   "example": "The street is so **narrow** that two cars can't pass each other."
   },
   {
    "id": "butter",
@@ -903,7 +1083,12 @@
     "barglardan tayyorlanadigan issiq ichimlik",
     "kichkina shirin pishiriq",
     "mevadan tayyorlanadigan shirin qizil qayla"
-   ]
+   ],
+   "tr": [
+    "сливочное масло",
+    "sariyog‘"
+   ],
+   "example": "I put some **butter** on my bread. It is made from milk."
   },
   {
    "id": "sweep",
@@ -927,7 +1112,12 @@
     "uni yog‘och bilan qoplamoq",
     "uni boshqa rangga bo‘yamoq",
     "uning tekisligini tekshirmoq"
-   ]
+   ],
+   "tr": [
+    "подметать",
+    "supurmoq"
+   ],
+   "example": "Take the brush and **sweep** the floor: there is dust everywhere."
   },
   {
    "id": "fold",
@@ -951,7 +1141,12 @@
     "uni ho‘l qilmoq",
     "uning uzunligini o‘lchamoq",
     "ustki qismini ehtiyotkorlik bilan olib tashlamoq"
-   ]
+   ],
+   "tr": [
+    "складывать, сгибать",
+    "buklamoq, taxlamoq"
+   ],
+   "example": "**Fold** the paper in half and put it in your pocket."
   },
   {
    "id": "borrow",
@@ -975,7 +1170,12 @@
     "biror narsani bo‘laklarga kesmoq",
     "biror narsaga uzoq va juda diqqat bilan qaramoq",
     "bugun biror narsa uchun to‘lamoq"
-   ]
+   ],
+   "tr": [
+    "брать взаймы, одалживать у кого-то",
+    "qarzga olmoq, so‘rab olmoq"
+   ],
+   "example": "Can I **borrow** your pen? I'll give it back after the lesson."
   },
   {
    "id": "lend",
@@ -999,7 +1199,12 @@
     "biror narsa qanday ishlashini ko‘rsatmoq",
     "nima uchun shunday bo‘lganini tushuntirmoq",
     "boshqa odamga pochta orqali biror narsa yubormoq"
-   ]
+   ],
+   "tr": [
+    "давать взаймы, одалживать кому-то",
+    "qarzga bermoq, berib turmoq"
+   ],
+   "example": "I forgot my pen. Can you **lend** me yours until tomorrow?"
   },
   {
    "id": "grateful",
@@ -1023,7 +1228,12 @@
     "ovqatga to‘ygan",
     "ketishga tayyor",
     "biror narsani adolatsiz deb bilayotgan"
-   ]
+   ],
+   "tr": [
+    "благодарный",
+    "minnatdor"
+   ],
+   "example": "I'm so **grateful** for your help. Thank you very much!"
   },
   {
    "id": "throat",
@@ -1047,7 +1257,12 @@
     "oyoqning bukiladigan qismi",
     "mashinaning g‘ildiraklarni buradigan qismi",
     "qurilmadagi kichkina ekran"
-   ]
+   ],
+   "tr": [
+    "горло",
+    "tomoq"
+   ],
+   "example": "My **throat** hurts when I swallow food."
   },
   {
    "id": "harvest",
@@ -1071,7 +1286,12 @@
     "pul tejash rejasi",
     "yangi tug‘ilgan chaqaloq uchun bazm",
     "rahbarlarning uzoq suhbati"
-   ]
+   ],
+   "tr": [
+    "урожай",
+    "hosil"
+   ],
+   "example": "In autumn the farmers picked their cotton and wheat, and the **harvest** was good."
   },
   {
    "id": "lazy",
@@ -1095,7 +1315,12 @@
     "pul sarflashni xohlamaydigan",
     "tez-tez kasal bo‘ladigan",
     "tez jahli chiqadigan"
-   ]
+   ],
+   "tr": [
+    "ленивый",
+    "dangasa"
+   ],
+   "example": "He is so **lazy** that he lies on the sofa all day and never helps."
   },
   {
    "id": "jealous",
@@ -1119,7 +1344,12 @@
     "yolg‘iz qolganidan xursand",
     "aniq o‘ylay olmaydigan darajada charchagan",
     "xato qilmaslikka harakat qiladigan"
-   ]
+   ],
+   "tr": [
+    "завистливый, ревнивый",
+    "hasadgo‘y, rashkchi"
+   ],
+   "example": "He was **jealous** because his brother got a new bike and he didn't."
   },
   {
    "id": "blanket",
@@ -1143,7 +1373,12 @@
     "hech narsa yozilmagan qog‘oz",
     "sovuq kun uchun issiq ichimlik",
     "old tomonida rasmi bor otkritka"
-   ]
+   ],
+   "tr": [
+    "одеяло",
+    "adyol, ko‘rpa"
+   ],
+   "example": "I was cold in bed, so I asked for another warm **blanket**."
   },
   {
    "id": "hurry",
@@ -1167,7 +1402,12 @@
     "savolga javob bermoq",
     "og‘ir narsa ko‘tarib bormoq",
     "rostini aytmoq"
-   ]
+   ],
+   "tr": [
+    "спешить",
+    "shoshilmoq"
+   ],
+   "example": "**Hurry**! The train leaves in two minutes."
   },
   {
    "id": "beard",
@@ -1191,7 +1431,12 @@
     "yelkanli katta qayiq",
     "yurishga yordam beradigan tayoq",
     "uyning eng tepasidagi xona"
-   ]
+   ],
+   "tr": [
+    "борода",
+    "soqol"
+   ],
+   "example": "Grandfather hasn't shaved for years, so he has a long white **beard**."
   },
   {
    "id": "generous",
@@ -1215,7 +1460,12 @@
     "o‘z shahrida yaxshi taniladigan",
     "ko‘rinishidan yoshi kattaroq",
     "osongina qo‘rqib ketadigan"
-   ]
+   ],
+   "tr": [
+    "щедрый",
+    "saxiy"
+   ],
+   "example": "She is so **generous** that she gave half of her money to poor families."
   },
   {
    "id": "swallow",
@@ -1239,7 +1489,12 @@
     "charchagan bo‘lsa ham ko‘zini ochiq tutmoq",
     "bir oyoqda turmoq",
     "burun orqali nafas olmoq"
-   ]
+   ],
+   "tr": [
+    "глотать",
+    "yutmoq"
+   ],
+   "example": "Drink some water to help you **swallow** the pill."
   },
   {
    "id": "deadline",
@@ -1263,7 +1518,12 @@
     "yo‘lning tugagan joyi",
     "ishingizdagi xatoni ko‘rsatadigan belgi",
     "eng past narx"
-   ]
+   ],
+   "tr": [
+    "крайний срок",
+    "oxirgi muddat"
+   ],
+   "example": "The **deadline** is Friday, so you can't send your work on Saturday."
   },
   {
    "id": "sibling",
@@ -1287,7 +1547,12 @@
     "siz bilan bir xonada yashaydigan odam",
     "kimligingizni tasdiqlaydigan hujjat",
     "uy ichida yashaydigan hayvon"
-   ]
+   ],
+   "tr": [
+    "брат или сестра",
+    "aka-uka yoki opa-singil"
+   ],
+   "example": "I have two **siblings**: a brother and a sister."
   },
   {
    "id": "shy",
@@ -1311,7 +1576,12 @@
     "narsa yasashga usta",
     "do‘stlariga doim latifa aytadigan",
     "tengdoshlaridan kattaroq"
-   ]
+   ],
+   "tr": [
+    "застенчивый",
+    "uyatchan, tortinchoq"
+   ],
+   "example": "She is too **shy** to speak to new people, and her face goes red."
   },
   {
    "id": "whisper",
@@ -1335,7 +1605,12 @@
     "oyoq kiyimsiz yurmoq",
     "xayrlashmasdan ketmoq",
     "kimgadir uzoq qarab turmoq"
-   ]
+   ],
+   "tr": [
+    "шептать",
+    "shivirlamoq"
+   ],
+   "example": "The baby is asleep, so **whisper**. Don't talk loudly."
   },
   {
    "id": "thief",
@@ -1359,7 +1634,12 @@
     "guruhni boshqaradigan odam",
     "binoni qo‘riqlaydigan odam",
     "tog‘larga chiqadigan odam"
-   ]
+   ],
+   "tr": [
+    "вор",
+    "o‘g‘ri"
+   ],
+   "example": "A **thief** took my phone from my bag, and the police caught him."
   },
   {
    "id": "plead",
@@ -1383,7 +1663,12 @@
     "baland va yomon niyatda kulmoq",
     "o‘ylamasdan rozi bo‘lmoq",
     "bir xil kuyni kuylamoq"
-   ]
+   ],
+   "tr": [
+    "умолять",
+    "yolvormoq"
+   ],
+   "example": "\"Please, please don't leave me!\" she **pleaded** with tears in her eyes."
   },
   {
    "id": "ankle",
@@ -1407,7 +1692,12 @@
     "qo‘l panjasi bilan bilak orasidagi qism",
     "bo‘yin orqasidagi suyak",
     "ko‘z ustidagi yupqa teri"
-   ]
+   ],
+   "tr": [
+    "лодыжка, щиколотка",
+    "to‘piq"
+   ],
+   "example": "He hurt his **ankle** playing football, and now he can't put his foot on the ground."
   },
   {
    "id": "ladder",
@@ -1431,7 +1721,12 @@
     "shimni tutib turadigan kamar",
     "sho‘rva uchun katta qoshiq",
     "qayiqni bog‘lash uchun yo‘g‘on arqon"
-   ]
+   ],
+   "tr": [
+    "приставная лестница",
+    "narvon"
+   ],
+   "example": "He climbed the **ladder** to pick apples from the top of the tree."
   },
   {
    "id": "pillow",
@@ -1455,7 +1750,12 @@
     "pul uchun kichkina sumka",
     "qish uchun uzun palto",
     "bugun albatta qilish kerak bo‘lgan ishlar ro‘yxati"
-   ]
+   ],
+   "tr": [
+    "подушка",
+    "yostiq"
+   ],
+   "example": "I put my head on the soft **pillow** and fell asleep."
   },
   {
    "id": "nephew",
@@ -1479,7 +1779,12 @@
     "eringiz yoki xotiningizning otasi",
     "siz o‘qitadigan bola",
     "bolalikdagi do‘st"
-   ]
+   ],
+   "tr": [
+    "племянник",
+    "jiyan (o‘g‘il bola)"
+   ],
+   "example": "My sister has a son. He is my **nephew**, and I am his uncle."
   },
   {
    "id": "thrive",
@@ -1503,7 +1808,12 @@
     "tezda qurib qolmoq",
     "qimmat turmoq",
     "qo‘shimcha yorug‘likka muhtoj bo‘lmoq"
-   ]
+   ],
+   "tr": [
+    "процветать, хорошо расти",
+    "gullab-yashnamoq"
+   ],
+   "example": "With lots of sun and water, the tomatoes **thrive** and give a lot of fruit."
   },
   {
    "id": "shortage",
@@ -1527,7 +1837,12 @@
     "bir kasbdagi odamlar yig‘ilishi",
     "ismlar ro‘yxati",
     "keskin ko‘payish"
-   ]
+   ],
+   "tr": [
+    "нехватка",
+    "yetishmovchilik"
+   ],
+   "example": "There was a **shortage** of water, so each family got only one bucket a day."
   },
   {
    "id": "stumble",
@@ -1551,7 +1866,12 @@
     "o‘zi bilan o‘zi gaplashmoq",
     "biror narsa orqasiga yashirinmoq",
     "yerdan biror narsa olmoq"
-   ]
+   ],
+   "tr": [
+    "споткнуться",
+    "qoqilmoq"
+   ],
+   "example": "He **stumbled** on a stone and nearly fell."
   },
   {
    "id": "conceal",
@@ -1575,7 +1895,12 @@
     "biror narsani yutib olmoq",
     "biror narsani sekin isitmoq",
     "biror narsadan aynan nusxa olmoq"
-   ]
+   ],
+   "tr": [
+    "скрывать, прятать",
+    "yashirmoq"
+   ],
+   "example": "She **concealed** the present under the bed so that nobody could see it."
   },
   {
    "id": "spoon",
@@ -1599,7 +1924,12 @@
     "qog‘oz kesish uchun ishlatiladigan narsa",
     "karavot ustiga qo‘yiladigan narsa",
     "yomg‘irda bosh ustida ushlab turiladigan narsa"
-   ]
+   ],
+   "tr": [
+    "ложка",
+    "qoshiq"
+   ],
+   "example": "You can't eat soup with a fork. Here is a **spoon**."
   },
   {
    "id": "envelope",
@@ -1623,7 +1953,12 @@
     "asboblar uchun temir quti",
     "sonlarni hisoblaydigan kichik qurilma",
     "chetlari yo‘q yumaloq bosh kiyim"
-   ]
+   ],
+   "tr": [
+    "конверт",
+    "konvert"
+   ],
+   "example": "He put the letter in an **envelope** and wrote the address on it."
   },
   {
    "id": "thorough",
@@ -1647,7 +1982,12 @@
     "tez va oson, bir necha daqiqalik",
     "yashirin va noqonuniy",
     "mashina bajargan"
-   ]
+   ],
+   "tr": [
+    "тщательный",
+    "puxta, sinchkov"
+   ],
+   "example": "The doctor was very **thorough**: she checked everything and missed nothing."
   },
   {
    "id": "drought",
@@ -1671,7 +2011,12 @@
     "davlatlar orasidagi janjal",
     "narxlar tushadigan vaqt",
     "odamlar orasida tez tarqaladigan kasallik"
-   ]
+   ],
+   "tr": [
+    "засуха",
+    "qurg‘oqchilik"
+   ],
+   "example": "It didn't rain for a year, and the plants died in the **drought**."
   },
   {
    "id": "blunt",
@@ -1695,7 +2040,12 @@
     "sizniki emas",
     "uchi egilgan",
     "chap qo‘l uchun yasalgan"
-   ]
+   ],
+   "tr": [
+    "тупой (не острый)",
+    "o‘tmas"
+   ],
+   "example": "This knife is too **blunt** to cut even a tomato."
   },
   {
    "id": "abolish",
@@ -1719,7 +2069,12 @@
     "biror narsani boshqa joyda qaytadan qurmoq",
     "biror narsa uchun birga to‘lamoq",
     "biror narsani sir saqlamoq"
-   ]
+   ],
+   "tr": [
+    "отменить",
+    "bekor qilmoq"
+   ],
+   "example": "The country **abolished** the old law, so nobody has to obey it now."
   },
   {
    "id": "rubbish",
@@ -1743,7 +2098,12 @@
     "ikki g‘ildirakli transport",
     "bir parcha qog‘ozga yozilgan qisqa xabar",
     "bog‘ uchun asboblar"
-   ]
+   ],
+   "tr": [
+    "мусор",
+    "axlat"
+   ],
+   "example": "Put the empty packets and old paper in the bin with the other **rubbish**."
   },
   {
    "id": "weep",
@@ -1767,7 +2127,12 @@
     "yer qazimoq",
     "sovuqdan titramoq",
     "qarsak chalmoq"
-   ]
+   ],
+   "tr": [
+    "плакать",
+    "yig‘lamoq"
+   ],
+   "example": "She **wept** when her cat died, and her face was wet with tears."
   },
   {
    "id": "fragile",
@@ -1791,7 +2156,12 @@
     "juda issiq",
     "tishlab olishi mumkin bo‘lgan",
     "yangi bo‘yoq surtilgan"
-   ]
+   ],
+   "tr": [
+    "хрупкий",
+    "mo‘rt"
+   ],
+   "example": "Carry the glasses carefully. They are **fragile** and break easily."
   },
   {
    "id": "commute",
@@ -1815,7 +2185,12 @@
     "mijozlarga katta qutilar yubormoq",
     "yangi odamlar bilan tanishmoq",
     "dam olishga bormoq"
-   ]
+   ],
+   "tr": [
+    "ездить на работу и обратно",
+    "ishga qatnamoq"
+   ],
+   "example": "She lives far from her office and **commutes** an hour by train every morning."
   },
   {
    "id": "reluctant",
@@ -1839,7 +2214,12 @@
     "buni birinchi bo‘lib qiladigan",
     "qonun bunga ruxsat beradigan",
     "buni so‘rashganidan faxrlanadigan"
-   ]
+   ],
+   "tr": [
+    "неохотный, нежелающий",
+    "istamaydigan, xohishsiz"
+   ],
+   "example": "He was **reluctant** to go to the dentist, but in the end he went."
   },
   {
    "id": "stubborn",
@@ -1863,7 +2243,12 @@
     "juda ko‘p pul sarflaydigan",
     "odamlar nima deyayotganini eshitmaydigan",
     "notanishlarga mehribon"
-   ]
+   ],
+   "tr": [
+    "упрямый",
+    "qaysar, o‘jar"
+   ],
+   "example": "He is so **stubborn**: everyone showed him he was wrong, but he won't change his mind."
   },
   {
    "id": "greedy",
@@ -1887,7 +2272,12 @@
     "yolg‘iz qolishdan qo‘rqadigan",
     "rangpar va ozg‘in",
     "boshqa odamlarni tez kechiradigan"
-   ]
+   ],
+   "tr": [
+    "жадный",
+    "ochko‘z"
+   ],
+   "example": "The **greedy** boy already had five sweets, but he took the last one too."
   },
   {
    "id": "ripe",
@@ -1911,7 +2301,12 @@
     "ikki tomoni bir xil",
     "samolyotga olish mumkin bo‘lgan",
     "qo‘lda yasalgan"
-   ]
+   ],
+   "tr": [
+    "спелый",
+    "pishgan"
+   ],
+   "example": "The green bananas are hard. Wait until they are yellow and **ripe** to eat them."
   },
   {
    "id": "obsolete",
@@ -1935,7 +2330,12 @@
     "shovqinsiz ishlaydigan",
     "ko‘pchilik sotib ololmaydigan darajada qimmat",
     "bolalar uchun xavfsiz"
-   ]
+   ],
+   "tr": [
+    "устаревший",
+    "eskirgan"
+   ],
+   "example": "Smartphones made these old phones **obsolete**, so nobody uses them now."
   },
   {
    "id": "deter",
@@ -1959,7 +2359,12 @@
     "odamlarga ko‘radigan narsalari haqida foydali ma’lumot bermoq",
     "odamlarni guruhlarga bo‘lmoq",
     "odamlarni kuldirmoq"
-   ]
+   ],
+   "tr": [
+    "удерживать, отпугивать",
+    "qaytarmoq, to‘xtatib qolmoq"
+   ],
+   "example": "The big dog **deters** thieves: they see it and go away."
   },
   {
    "id": "scarce",
@@ -1983,7 +2388,12 @@
     "ko‘p bo‘lgani uchun arzon",
     "juda eskirgani uchun odamlar tashlab yuborgan",
     "boshqa davlatlardan keltirilgan"
-   ]
+   ],
+   "tr": [
+    "скудный, редкий",
+    "kamyob, tanqis"
+   ],
+   "example": "Water is **scarce** in the desert, so people don't waste a drop."
   },
   {
    "id": "limp",
@@ -2007,7 +2417,12 @@
     "tepalikka yugurib chiqqach og‘ir nafas olmoq",
     "soatiga tez qarab qo‘ymoq",
     "lablarini qimirlatmay gapirmoq"
-   ]
+   ],
+   "tr": [
+    "хромать",
+    "oqsamoq"
+   ],
+   "example": "He hurt his foot in the match and **limped** slowly off the field."
   },
   {
    "id": "wary",
@@ -2031,7 +2446,12 @@
     "uning qilgan ishidan faxrlanadigan",
     "uni tinglashdan charchagan",
     "nikoh orqali unga qarindosh bo‘lgan"
-   ]
+   ],
+   "tr": [
+    "осторожный, настороженный",
+    "ehtiyotkor, hushyor"
+   ],
+   "example": "A dog bit her once, so now she is **wary** of all dogs."
   },
   {
    "id": "mend",
@@ -2055,7 +2475,12 @@
     "biror narsani tortib ko‘rmoq",
     "biror narsani tarjima qilmoq",
     "biror narsani qimirlatmay ushlamoq"
-   ]
+   ],
+   "tr": [
+    "чинить, зашивать",
+    "tuzatmoq, yamamoq"
+   ],
+   "example": "There is a hole in my sock. Can you **mend** it with a needle?"
   },
   {
    "id": "nausea",
@@ -2079,7 +2504,12 @@
     "qo‘shnidan kelayotgan baland shovqin",
     "belning pastki qismidagi o‘tkir og‘riq",
     "adolatsiz munosabat"
-   ]
+   ],
+   "tr": [
+    "тошнота",
+    "ko‘ngil aynishi"
+   ],
+   "example": "The moving boat gave him **nausea**, and he thought he would be sick."
   },
   {
    "id": "tedious",
@@ -2103,7 +2533,12 @@
     "xavfga to‘la",
     "rejadagidan qisqaroq",
     "bepul"
-   ]
+   ],
+   "tr": [
+    "утомительный, нудный",
+    "zerikarli"
+   ],
+   "example": "Copying the same list for five hours was so **tedious** that I almost fell asleep."
   },
   {
    "id": "yawn",
@@ -2127,7 +2562,12 @@
     "yordam so‘rab qattiq baqirmoq",
     "yerga yiqilguncha aylanib yugurmoq",
     "do‘stining sochidan tortmoq"
-   ]
+   ],
+   "tr": [
+    "зевать",
+    "esnamoq"
+   ],
+   "example": "It was midnight, and the tired boy opened his mouth wide and **yawned**."
   },
   {
    "id": "grumpy",
@@ -2151,7 +2591,12 @@
     "eng yaxshi kiyimini kiygan",
     "kuchga to‘la",
     "hamma joyga kechikadigan"
-   ]
+   ],
+   "tr": [
+    "сварливый, не в духе",
+    "injiq, kayfiyati yo‘q"
+   ],
+   "example": "He slept badly, so he was **grumpy** and complained about everything."
   },
   {
    "id": "clumsy",
@@ -2175,7 +2620,12 @@
     "boshqa odamlardan kamroq uxlaydigan",
     "odamlarning ismi va yuzini yaxshi eslab qoladigan",
     "narsalar qanday ishlashiga qiziqadigan"
-   ]
+   ],
+   "tr": [
+    "неуклюжий",
+    "qo‘pol harakatli, beso‘naqay"
+   ],
+   "example": "I'm so **clumsy**! I've dropped my cup and walked into the door again."
   },
   {
    "id": "dizzy",
@@ -2199,7 +2649,12 @@
     "go‘yo kimdir meni kuzatayotgandek",
     "muhim narsani unutganimga ishongan",
     "kiyim ichida juda isib ketgan"
-   ]
+   ],
+   "tr": [
+    "чувствующий головокружение",
+    "boshi aylangan"
+   ],
+   "example": "I turned round and round until I felt **dizzy** and couldn't stand."
   },
   {
    "id": "mundane",
@@ -2223,7 +2678,12 @@
     "xavfli, lekin yaxshi haq to‘lanadigan",
     "ancha oldin rejalashtirilgan",
     "ikki kishi kerak bo‘ladigan"
-   ]
+   ],
+   "tr": [
+    "обыденный, будничный",
+    "oddiy, kundalik"
+   ],
+   "example": "He wanted adventure, not **mundane** jobs like washing dishes every day."
   },
   {
    "id": "itch",
@@ -2247,7 +2707,12 @@
     "kattalashib, qizarib ketmoq",
     "biror narsa ko‘targanda noto‘g‘ri tomonga bukilmoq",
     "hech narsani sezmay qolmoq"
-   ]
+   ],
+   "tr": [
+    "чесаться, зудеть",
+    "qichimoq"
+   ],
+   "example": "Mosquitoes bit my arm. It **itches**, and I can't stop scratching it."
   },
   {
    "id": "futile",
@@ -2271,7 +2736,12 @@
     "har yili davlat pul to‘laydigan",
     "har yili takrorlanadigan",
     "hamma maqtaydigan"
-   ]
+   ],
+   "tr": [
+    "тщетный, бесполезный",
+    "befoyda, behuda"
+   ],
+   "example": "It is **futile** to argue with him: he never listens to anyone."
   },
   {
    "id": "haste",
@@ -2295,7 +2765,12 @@
     "chuqur qayg‘u bilan",
     "bir guruh do‘stlar bilan",
     "pulsiz"
-   ]
+   ],
+   "tr": [
+    "спешка",
+    "shoshilinch"
+   ],
+   "example": "He was late and dressed in such **haste** that he put on two different shoes."
   },
   {
    "id": "plummet",
@@ -2319,7 +2794,12 @@
     "yillar davomida o‘zgarmaslik",
     "davlat tomonidan belgilanmoq",
     "har oy ozgina ko‘tarilmoq"
-   ]
+   ],
+   "tr": [
+    "резко упасть",
+    "keskin tushib ketmoq"
+   ],
+   "example": "The price **plummeted** from a hundred dollars to ten in one day."
   },
   {
    "id": "pristine",
@@ -2343,7 +2823,12 @@
     "tuzatib bo‘lmaydigan darajada shikastlangan",
     "ancha tezroq yurishi uchun egasi o‘zgartirgan",
     "haydash qonunan taqiqlangan"
-   ]
+   ],
+   "tr": [
+    "безупречно чистый, как новый",
+    "benuqson, top-toza"
+   ],
+   "example": "The book is ten years old, but it looks **pristine**, as if nobody has ever opened it."
   },
   {
    "id": "scorn",
@@ -2367,7 +2852,12 @@
     "ko‘proq bilish istagi",
     "tez orada hamma uchun yaxshi bo‘ladi degan umid",
     "quvonch aralash hayrat"
-   ]
+   ],
+   "tr": [
+    "презрение",
+    "nafrat, mensimaslik"
+   ],
+   "example": "She laughed at his cheap clothes with **scorn**, as if he were worth nothing."
   },
   {
    "id": "serene",
@@ -2391,7 +2881,12 @@
     "chuqur va juda sovuq",
     "iflos va o‘t bosgan",
     "xaritadagidan kattaroq"
-   ]
+   ],
+   "tr": [
+    "безмятежный",
+    "osoyishta, sokin"
+   ],
+   "example": "There was no wind or noise, and the **serene** lake made us feel calm."
   },
   {
    "id": "meticulous",
@@ -2415,7 +2910,12 @@
     "ishni doim hammadan keyin tugatadigan",
     "faqat pul uchun ishlaydigan",
     "boshqalarning fikriga bog‘lanib qolgan"
-   ]
+   ],
+   "tr": [
+    "скрупулёзный, дотошный",
+    "sinchkov, o‘ta puxta"
+   ],
+   "example": "She is so **meticulous** that she checks every comma three times."
   },
   {
    "id": "bask",
@@ -2439,7 +2939,12 @@
     "katta guruh bo‘lib birga ov qilmoq",
     "kichkina joy uchun urishmoq",
     "biridan ikkinchisiga sakramoq"
-   ]
+   ],
+   "tr": [
+    "греться (на солнце)",
+    "oftobda isinmoq"
+   ],
+   "example": "The cat lay by the window and **basked** in the warm sun all afternoon."
   },
   {
    "id": "squander",
@@ -2463,7 +2968,12 @@
     "bu haqda notanishlarga gapirmoq",
     "singuncha bosib turmoq",
     "uni sovuq va nam joyda uzoq saqlamoq"
-   ]
+   ],
+   "tr": [
+    "растратить впустую",
+    "isrof qilmoq, sovurmoq"
+   ],
+   "example": "He **squandered** all his money on silly games, and now he can't pay his rent."
   },
   {
    "id": "eloquent",
@@ -2487,7 +2997,12 @@
     "tushunib bo‘lmaydigan darajada tez gapiradigan",
     "ko‘p tillardagi so‘zlarni aralashtiradigan",
     "odamlar oldida hayajonlanadigan"
-   ]
+   ],
+   "tr": [
+    "красноречивый",
+    "so‘zga chechan, notiq"
+   ],
+   "example": "Her speech was so **eloquent** that everyone listened and many people cried."
   },
   {
    "id": "quell",
@@ -2511,7 +3026,12 @@
     "u haqda uzoqdan xabar bermoq",
     "unda yashirincha qatnashmoq",
     "uni kim boshlaganini aniqlamoq"
-   ]
+   ],
+   "tr": [
+    "подавить",
+    "bostirmoq"
+   ],
+   "example": "Soldiers **quelled** the riot, and by evening the streets were quiet again."
   },
   {
    "id": "lenient",
@@ -2535,7 +3055,12 @@
     "bir narsani ko‘p marta so‘raydigan",
     "ishga yangi kelgan",
     "to‘xtamasdan juda uzoq gapiradigan"
-   ]
+   ],
+   "tr": [
+    "снисходительный",
+    "yumshoq, rahmdil"
+   ],
+   "example": "The teacher was **lenient**: he only gave a warning to the boy who had cheated."
   },
   {
    "id": "frugal",
@@ -2559,7 +3084,12 @@
     "uydan tez-tez ketib turadigan",
     "butun qishloq hurmat qiladigan",
     "dinga qattiq amal qiladigan"
-   ]
+   ],
+   "tr": [
+    "бережливый",
+    "tejamkor"
+   ],
+   "example": "She is **frugal**: she cooks at home, repairs her clothes and saves every coin."
   },
   {
    "id": "gullible",
@@ -2583,7 +3113,12 @@
     "narsa ko‘tarishga kuchi yetmaydigan",
     "narsasini bo‘lishishni istamaydigan",
     "hech qayerga hech qachon vaqtida kelmaydigan"
-   ]
+   ],
+   "tr": [
+    "доверчивый",
+    "laqma, ishonuvchan"
+   ],
+   "example": "He is so **gullible** that he believed the moon was made of cheese."
   },
   {
    "id": "procrastinate",
@@ -2607,7 +3142,12 @@
     "tushida bir xil joyni ko‘rmoq",
     "mayda narsalar haqida tortishmoq",
     "kerak bo‘lmagan narsalarni sotib olmoq"
-   ]
+   ],
+   "tr": [
+    "прокрастинировать, откладывать на потом",
+    "ishni paysalga solmoq"
+   ],
+   "example": "Stop **procrastinating**! You say \"I'll do it tomorrow\" every day."
   },
   {
    "id": "evasive",
@@ -2631,7 +3171,12 @@
     "kutilganidan yaxshiroq",
     "eslab qolish uchun juda uzun",
     "meniki bilan bir xil"
-   ]
+   ],
+   "tr": [
+    "уклончивый",
+    "gapni aylantiradigan"
+   ],
+   "example": "When I asked where he had been, he was **evasive** and started talking about football."
   },
   {
    "id": "placate",
@@ -2655,7 +3200,12 @@
     "uning o‘rnini egallamoq",
     "poygada uni yutmoq",
     "uni xavfdan ogohlantirmoq"
-   ]
+   ],
+   "tr": [
+    "успокоить, задобрить",
+    "tinchlantirmoq, ko‘nglini olmoq"
+   ],
+   "example": "The customer was shouting, so the manager gave her a free meal to **placate** her."
   },
   {
    "id": "dearth",
@@ -2679,7 +3229,12 @@
     "juda keng tanlov",
     "to‘liq ro‘yxat",
     "ortib borayotgan talab"
-   ]
+   ],
+   "tr": [
+    "нехватка, недостаток",
+    "tanqislik"
+   ],
+   "example": "There is a **dearth** of doctors in the village: only one for ten thousand people."
   },
   {
    "id": "quibble",
@@ -2703,7 +3258,12 @@
     "boshqalar oldida maqtanmoq",
     "uzoq vaqt o‘zini aybdor his qilmoq",
     "taxmin qilmoq"
-   ]
+   ],
+   "tr": [
+    "спорить по мелочам",
+    "mayda gapga tortishmoq"
+   ],
+   "example": "They **quibbled** for an hour over who should pay the last ten cents."
   },
   {
    "id": "drowsy",
@@ -2727,7 +3287,12 @@
     "chanqagan",
     "yuzi qizargan",
     "ovqat ta’mini sezmaydigan"
-   ]
+   ],
+   "tr": [
+    "сонный",
+    "uyquli, mudroq"
+   ],
+   "example": "After the big lunch I felt **drowsy**, and my eyes began to close."
   },
   {
    "id": "ladle",
@@ -2751,7 +3316,12 @@
     "meva uchun kichkina pichoq",
     "idish artiladigan sochiq",
     "ustida non kesiladigan yog‘och taxta"
-   ]
+   ],
+   "tr": [
+    "половник",
+    "cho‘mich"
+   ],
+   "example": "She used a **ladle** to put soup from the big pot into our bowls."
   },
   {
    "id": "serendipity",
@@ -2775,7 +3345,12 @@
     "kishi chindan ham loyiq bo‘lgan jazo",
     "so‘zsiz musiqa",
     "ko‘p marta takrorlangan xato"
-   ]
+   ],
+   "tr": [
+    "счастливая случайность",
+    "baxtli tasodif"
+   ],
+   "example": "By **serendipity**, I sat next to a stranger on the train who later became my best friend."
   },
   {
    "id": "wistful",
@@ -2799,7 +3374,12 @@
     "hozirgina qilgan ishini yashirish uchun soxta",
     "yutgani uchun keng",
     "bizni tanimagani uchun tortinchoq"
-   ]
+   ],
+   "tr": [
+    "тоскливый, задумчиво-грустный",
+    "ma’yus, sog‘inchli"
+   ],
+   "example": "He looked at his old school photos with a **wistful** smile, wishing he were young again."
   },
   {
    "id": "obfuscate",
@@ -2823,7 +3403,12 @@
     "uni tugatmoq",
     "uni ko‘proq odamga ko‘rsatmoq",
     "uni hal qilishni arzonlashtirmoq"
-   ]
+   ],
+   "tr": [
+    "запутывать",
+    "chalkashtirmoq"
+   ],
+   "example": "The long, strange words **obfuscate** the message, so nobody knows what he means."
   },
   {
    "id": "uncouth",
@@ -2847,7 +3432,12 @@
     "ozg‘in va sog‘lig‘i yomon",
     "bu ish uchun juda yosh",
     "o‘zi haqida gapirishni istamaydigan"
-   ]
+   ],
+   "tr": [
+    "неотёсанный, грубый",
+    "qo‘pol, tarbiyasiz"
+   ],
+   "example": "It is **uncouth** to eat with your mouth open and shout at the waiter."
   },
   {
    "id": "cantankerous",
@@ -2871,7 +3461,12 @@
     "boy, lekin buni ko‘rsatmaydigan",
     "yordamsiz yura olmaydigan",
     "juda ko‘p kulgili hikoya biladigan"
-   ]
+   ],
+   "tr": [
+    "сварливый, вздорный",
+    "urishqoq, janjalkash"
+   ],
+   "example": "The **cantankerous** old man shouts at the children and argues with every neighbour."
   },
   {
    "id": "surreptitious",
@@ -2895,7 +3490,12 @@
     "uzoq va jahldor",
     "g‘amgin va so‘nggi",
     "aniq va ochiq"
-   ]
+   ],
+   "tr": [
+    "тайный, сделанный украдкой",
+    "yashirincha, zimdan"
+   ],
+   "example": "He took a **surreptitious** look at his phone under the desk while the teacher wasn't watching."
   }
  ]
 }

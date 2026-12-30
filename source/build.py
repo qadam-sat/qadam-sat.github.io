@@ -201,7 +201,8 @@ def ge_placement(src, dst):
 def ge_vocab_size(src, dst):
     """Checks vocab-size/items.json ("How many English words do you know?") and copies it. Each word has its rank in a list of
        English words from most to least common; "steps" says from how many words each step (A1, A1+ … C2+) starts.
-       The first option is the right one: the page shuffles them. "ru" and "uz" are the same four options in Russian and Uzbek."""
+       The first option is the right one: the page shuffles them. "ru" and "uz" are the same four options in Russian and Uzbek.
+       "sentence" is shown with the question and must not give the meaning away; "example" and "tr" ([Russian, Uzbek]) come after the test."""
     f = os.path.join(src, 'vocab-size', 'items.json')
     if not os.path.exists(f):
         return None
@@ -223,6 +224,8 @@ def ge_vocab_size(src, dst):
         ids.add(it['id'])
         assert isinstance(it.get('pos'), str) and isinstance(it.get('rank'), int) and it['rank'] > 0, iw + ': needs "pos" and "rank"'
         assert isinstance(it.get('sentence'), str) and '**' + it['id'] + '**' in it['sentence'], iw + ': "sentence" must contain the word in **bold**'
+        assert isinstance(it.get('tr'), list) and len(it['tr']) == 2 and all(isinstance(x, str) and x for x in it['tr']), iw + ': "tr" needs the Russian and the Uzbek translation'
+        assert isinstance(it.get('example'), str) and '**' in it['example'], iw + ': needs an "example" with the word in **bold**'
         for k in long1:
             o = it.get(k)
             assert isinstance(o, list) and len(o) == 4 and len(set(o)) == 4 and all(isinstance(x, str) and x for x in o), iw + ': "' + k + '" needs 4 different meanings, the right one first'
