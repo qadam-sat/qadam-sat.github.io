@@ -20,6 +20,17 @@ A version with no student bullets (for example a quiet fix) does not pop up "Wha
 
 Versions before 2.1 were numbered afterwards from the project history.
 
+## 2.25.0 (2026-12-30)
+
+- **How many English words do you know?** A new 5-minute test in Qadam English. It estimates your word count and shows your step, from A1 to C2+. You also get a list of the words you missed. You can switch the meanings between English, Russian and Uzbek at any time. After the test, each missed word comes with its translation and a clear example. Tap the speaker to hear any word.
+
+### Teacher
+
+- The test is on Learn (until a student takes it) and on Words. Each student's result is in Class, when you tap their name.
+- It asks what each word means, so a student cannot just say "I know it". Every word has an "I don't know" button, and the score allows for lucky guesses.
+- The result does not change a student's course level. The placement test still does that.
+- Words, steps and the number of questions are in `source/english/content/vocab-size/items.json`.
+
 ## 2.24.1 (2026-12-30)
 
 - **Fairer answer choices in 343 questions.** In many reading, data and note-taking questions, the longest choice was usually the right one. Now length tells you nothing, just like on the real SAT, so read every choice.

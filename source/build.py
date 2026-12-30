@@ -198,6 +198,51 @@ def ge_placement(src, dst):
             'n': p['core'] + p['texts'] * 5, 'writing': bool(p.get('writing'))}
 
 
+def ge_vocab_size(src, dst):
+    """Checks vocab-size/items.json ("How many English words do you know?") and copies it. Each word has its rank in a list of
+       English words from most to least common; "steps" says from how many words each step (A1, A1+ … C2+) starts.
+       The first option is the right one: the page shuffles them. "ru" and "uz" are the same four options in Russian and Uzbek.
+       "sentence" is shown with the question and must not give the meaning away; "example" and "tr" ([Russian, Uzbek]) come after the test."""
+    f = os.path.join(src, 'vocab-size', 'items.json')
+    if not os.path.exists(f):
+        return None
+    try:
+        p = json.load(open(f, encoding='utf-8'))
+    except ValueError as e:
+        raise SystemExit('english/content/vocab-size/items.json is not valid JSON: ' + str(e))
+    w = 'vocab-size/items.json'
+    for k in ('questions', 'max'):
+        assert isinstance(p.get(k), int) and p[k] > 0, w + ': "' + k + '" must be a whole number above 0'
+    st = p.get('steps') or []
+    assert st and all(isinstance(x.get('id'), str) and isinstance(x.get('words'), int) for x in st), w + ': "steps" need "id" and "words"'
+    assert all(a['words'] < b['words'] for a, b in zip(st, st[1:])), w + ': "steps" must go up'
+    assert st[-1]['words'] <= p['max'], w + ': the last step must not be above "max"'
+    ids, long1 = set(), {'options': 0, 'ru': 0, 'uz': 0}
+    for it in p.get('items') or []:
+        iw = w + ' word ' + str(it.get('id'))
+        assert isinstance(it.get('id'), str) and it['id'] not in ids, iw + ': "id" must be there and different'
+        ids.add(it['id'])
+        assert isinstance(it.get('pos'), str) and isinstance(it.get('rank'), int) and it['rank'] > 0, iw + ': needs "pos" and "rank"'
+        assert isinstance(it.get('sentence'), str) and '**' + it['id'] + '**' in it['sentence'], iw + ': "sentence" must contain the word in **bold**'
+        assert isinstance(it.get('tr'), list) and len(it['tr']) == 2 and all(isinstance(x, str) and x for x in it['tr']), iw + ': "tr" needs the Russian and the Uzbek translation'
+        assert isinstance(it.get('example'), str) and '**' in it['example'], iw + ': needs an "example" with the word in **bold**'
+        assert isinstance(it.get('ipa'), str) and it['ipa'], iw + ': needs "ipa", how to say it'
+        mp3 = os.path.join(root, 'english', 'audio', it['id'] + '.mp3')
+        assert os.path.exists(mp3), iw + ': has no recording (see english/record-words.mjs)'
+        it['au'] = hashlib.md5(open(mp3, 'rb').read()).hexdigest()[:8]  # the recording's version, for its address
+        for k in long1:
+            o = it.get(k)
+            assert isinstance(o, list) and len(o) == 4 and len(set(o)) == 4 and all(isinstance(x, str) and x for x in o), iw + ': "' + k + '" needs 4 different meanings, the right one first'
+            long1[k] += len(o[0]) > max(len(x) for x in o[1:])
+    assert len(ids) >= 2 * p['questions'], w + ': needs at least twice as many words as questions, so a second try can use new ones'
+    for k, n in long1.items():
+        assert n <= 0.35 * len(ids), w + ': in "' + k + '" the right answer is the longest one too often (' + str(n) + ' of ' + str(len(ids)) + ')'
+    raw = json.dumps(p, ensure_ascii=False, separators=(',', ':'))
+    os.makedirs(os.path.join(dst, 'vocab-size'), exist_ok=True)
+    open(os.path.join(dst, 'vocab-size', 'items.json'), 'w', encoding='utf-8').write(raw)
+    return {'file': 'vocab-size/items.json', 'v': hashlib.sha1(raw.encode()).hexdigest()[:8], 'n': p['questions'], 'steps': [[x['id'], x['words']] for x in st]}
+
+
 def where_was(lv, uid):
     return lv + '/' + uid + ': "was" must be the old unit id, different from "id"'
 
@@ -274,7 +319,8 @@ def english_content():
             ex = {'id': x['id'], 'file': lv['id'] + '/exit-test.json', 'v': hashlib.sha1(raw.encode()).hexdigest()[:8], 'pass': x.get('pass_mark', 0.75)}
         out.append({'id': lv['id'], 'stage': lv['stage'], 'title': lv['title'], 'units': units, 'exit': ex, 'words': words, 'sets': sets})
     return ('const GE_INDEX = ' + json.dumps(out, ensure_ascii=False) + ';\n'
-            'const GE_PLACE = ' + json.dumps(ge_placement(src, dst)) + ';')
+            'const GE_PLACE = ' + json.dumps(ge_placement(src, dst)) + ';\n'
+            'const GE_VSIZE = ' + json.dumps(ge_vocab_size(src, dst)) + ';')
 
 
 # Proves to Google Search Console that the site is ours. Google checks it again from time to time, so it has to stay on the home page.
