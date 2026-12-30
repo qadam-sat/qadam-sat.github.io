@@ -201,7 +201,7 @@ def ge_placement(src, dst):
 def ge_vocab_size(src, dst):
     """Checks vocab-size/items.json ("How many English words do you know?") and copies it. Each word has its rank in a list of
        English words from most to least common; "steps" says from how many words each step (A1, A1+ … C2+) starts.
-       The first option is the right one: the page shuffles them."""
+       The first option is the right one: the page shuffles them. "ru" and "uz" are the same four options in Russian and Uzbek."""
     f = os.path.join(src, 'vocab-size', 'items.json')
     if not os.path.exists(f):
         return None
@@ -216,18 +216,20 @@ def ge_vocab_size(src, dst):
     assert st and all(isinstance(x.get('id'), str) and isinstance(x.get('words'), int) for x in st), w + ': "steps" need "id" and "words"'
     assert all(a['words'] < b['words'] for a, b in zip(st, st[1:])), w + ': "steps" must go up'
     assert st[-1]['words'] <= p['max'], w + ': the last step must not be above "max"'
-    ids, long1 = set(), 0
+    ids, long1 = set(), {'options': 0, 'ru': 0, 'uz': 0}
     for it in p.get('items') or []:
         iw = w + ' word ' + str(it.get('id'))
         assert isinstance(it.get('id'), str) and it['id'] not in ids, iw + ': "id" must be there and different'
         ids.add(it['id'])
         assert isinstance(it.get('pos'), str) and isinstance(it.get('rank'), int) and it['rank'] > 0, iw + ': needs "pos" and "rank"'
         assert isinstance(it.get('sentence'), str) and '**' + it['id'] + '**' in it['sentence'], iw + ': "sentence" must contain the word in **bold**'
-        o = it.get('options')
-        assert isinstance(o, list) and len(o) == 4 and len(set(o)) == 4 and all(isinstance(x, str) and x for x in o), iw + ': needs 4 different "options", the right one first'
-        long1 += len(o[0]) > max(len(x) for x in o[1:])
+        for k in long1:
+            o = it.get(k)
+            assert isinstance(o, list) and len(o) == 4 and len(set(o)) == 4 and all(isinstance(x, str) and x for x in o), iw + ': "' + k + '" needs 4 different meanings, the right one first'
+            long1[k] += len(o[0]) > max(len(x) for x in o[1:])
     assert len(ids) >= 2 * p['questions'], w + ': needs at least twice as many words as questions, so a second try can use new ones'
-    assert long1 <= 0.35 * len(ids), w + ': the right answer is the longest one too often (' + str(long1) + ' of ' + str(len(ids)) + ')'
+    for k, n in long1.items():
+        assert n <= 0.35 * len(ids), w + ': in "' + k + '" the right answer is the longest one too often (' + str(n) + ' of ' + str(len(ids)) + ')'
     raw = json.dumps(p, ensure_ascii=False, separators=(',', ':'))
     os.makedirs(os.path.join(dst, 'vocab-size'), exist_ok=True)
     open(os.path.join(dst, 'vocab-size', 'items.json'), 'w', encoding='utf-8').write(raw)

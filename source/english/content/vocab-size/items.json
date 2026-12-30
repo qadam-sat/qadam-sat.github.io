@@ -27,6 +27,18 @@
     "a person who helps sick people",
     "the sister of your mother or father",
     "a person who sells things"
+   ],
+   "ru": [
+    "человек, которого ты знаешь и любишь",
+    "человек, который лечит больных",
+    "сестра твоей мамы или папы",
+    "человек, который продаёт вещи"
+   ],
+   "uz": [
+    "siz biladigan va yoqtiradigan odam",
+    "kasallarga yordam beradigan odam",
+    "onangiz yoki otangizning opa-singlisi",
+    "narsa sotadigan odam"
    ]
   },
   {
@@ -39,6 +51,18 @@
     "time to sleep",
     "help from a teacher",
     "a warm and quiet place to live"
+   ],
+   "ru": [
+    "то, чем платят за вещи",
+    "время ложиться спать",
+    "помощь учителя",
+    "тёплое и тихое место для жизни"
+   ],
+   "uz": [
+    "narsalar uchun to‘lanadigan narsa",
+    "uxlash vaqti",
+    "uy vazifasida o‘qituvchining yordami",
+    "yashash uchun issiq va tinch joy"
    ]
   },
   {
@@ -51,6 +75,18 @@
     "a line of people",
     "a trip by car",
     "the first day of the week"
+   ],
+   "ru": [
+    "время, когда темно",
+    "очередь из людей",
+    "поездка на машине",
+    "первый день недели"
+   ],
+   "uz": [
+    "qorong‘i bo‘ladigan vaqt",
+    "odamlar navbati",
+    "mashinada sayohat",
+    "haftaning birinchi kuni"
    ]
   },
   {
@@ -63,6 +99,18 @@
     "not new",
     "not cheap",
     "not clean"
+   ],
+   "ru": [
+    "не большой",
+    "не новый",
+    "не дешёвый",
+    "не чистый"
+   ],
+   "uz": [
+    "katta emas",
+    "yangi emas",
+    "arzon emas",
+    "toza emas"
    ]
   },
   {
@@ -75,6 +123,18 @@
     "very happy",
     "not at home",
     "ready to help other people"
+   ],
+   "ru": [
+    "до обычного времени",
+    "очень счастливый",
+    "не дома",
+    "готовый помочь другим"
+   ],
+   "uz": [
+    "odatdagi vaqtdan oldin",
+    "juda xursand",
+    "uyda emas",
+    "boshqalarga yordam berishga tayyor"
    ]
   },
   {
@@ -87,6 +147,18 @@
     "what you wear on your feet",
     "what you read at school",
     "what you sit on"
+   ],
+   "ru": [
+    "то, что пьют, когда хочется пить",
+    "то, что надевают на ноги",
+    "то, что читают в школе на уроках",
+    "то, на чём сидят"
+   ],
+   "uz": [
+    "chanqaganda ichiladigan narsa",
+    "oyoqqa kiyiladigan narsa",
+    "maktabda o‘qiladigan narsa",
+    "ustiga o‘tiriladigan narsa"
    ]
   },
   {
@@ -99,6 +171,18 @@
     "say it again and again",
     "give it back to your friend",
     "close it with a key"
+   ],
+   "ru": [
+    "наносить слова на бумагу",
+    "говорить снова и снова",
+    "вернуть это своему другу",
+    "закрыть на ключ"
+   ],
+   "uz": [
+    "so‘zlarni qog‘ozga tushirmoq",
+    "qayta-qayta aytmoq",
+    "do‘stiga qaytarib bermoq",
+    "kalit bilan yopmoq"
    ]
   },
   {
@@ -111,6 +195,18 @@
     "make something with your hands",
     "look for something",
     "put something in a box"
+   ],
+   "ru": [
+    "отдать деньги и что-то получить",
+    "сделать что-то дома своими руками",
+    "искать что-то",
+    "положить что-то в коробку"
+   ],
+   "uz": [
+    "pul berib, biror narsa olmoq",
+    "qo‘li bilan biror narsa yasamoq",
+    "biror narsani qidirmoq",
+    "biror narsani qutiga solmoq"
    ]
   },
   {
@@ -123,6 +219,18 @@
     "keep something for a long time",
     "repair something that is old or broken",
     "learn from something"
+   ],
+   "ru": [
+    "отдать что-то кому-то за деньги",
+    "долго хранить что-то",
+    "починить что-то старое или сломанное",
+    "научиться чему-то"
+   ],
+   "uz": [
+    "biror narsani pulga bermoq",
+    "biror narsani uzoq saqlamoq",
+    "eski yoki buzilgan narsani tuzatmoq",
+    "biror narsadan o‘rganmoq"
    ]
   },
   {
@@ -135,6 +243,18 @@
     "go to bed",
     "come back home",
     "begin work at the office"
+   ],
+   "ru": [
+    "класть еду в рот",
+    "ложиться спать",
+    "возвращаться домой",
+    "начинать работу в офисе"
+   ],
+   "uz": [
+    "ovqatni og‘ziga solmoq",
+    "uxlagani yotmoq",
+    "uyga qaytib kelmoq",
+    "idorada ishni boshlamoq"
    ]
   },
   {
@@ -147,6 +267,18 @@
     "write something in the wrong way",
     "say something too loudly",
     "change something for a new one"
+   ],
+   "ru": [
+    "перестать помнить что-то",
+    "написать что-то неправильно",
+    "сказать что-то слишком громко",
+    "поменять что-то на новое"
+   ],
+   "uz": [
+    "biror narsani eslay olmay qolmoq",
+    "biror narsani noto‘g‘ri yozmoq",
+    "biror narsani juda baland aytmoq",
+    "biror narsani yangisiga almashtirmoq"
    ]
   },
   {
@@ -159,6 +291,18 @@
     "go away from here for a short time",
     "speak to everyone",
     "put your things down"
+   ],
+   "ru": [
+    "решить, что из этого ты хочешь",
+    "ненадолго уйти отсюда",
+    "поговорить со всеми",
+    "положить свои вещи"
+   ],
+   "uz": [
+    "qaysi birini xohlashini hal qilmoq",
+    "bu yerdan qisqa vaqtga ketmoq",
+    "hamma bilan gaplashmoq",
+    "narsalarini qo‘yib qo‘ymoq"
    ]
   },
   {
@@ -171,6 +315,18 @@
     "his brother's daughter",
     "the woman he works for",
     "the woman who lives next door"
+   ],
+   "ru": [
+    "женщина, на которой он женат",
+    "дочь его брата",
+    "женщина, на которую он работает",
+    "женщина, которая живёт по соседству"
+   ],
+   "uz": [
+    "u uylangan ayol",
+    "akasi yoki ukasining qizi",
+    "u qo‘lida ishlaydigan ayol",
+    "yonidagi uyda yashaydigan ayol"
    ]
   },
   {
@@ -183,6 +339,18 @@
     "the part of a house you walk on",
     "a picture on the wall",
     "a light in the street outside the house"
+   ],
+   "ru": [
+    "то, что открывают, чтобы войти в комнату",
+    "то, по чему ходят в доме",
+    "картина на стене",
+    "фонарь на улице возле дома"
+   ],
+   "uz": [
+    "xonaga kirish uchun ochiladigan qism",
+    "uyda ustidan yuriladigan qism",
+    "devordagi rasm",
+    "uy oldidagi ko‘cha chirog‘i"
    ]
   },
   {
@@ -195,6 +363,18 @@
     "not warm",
     "full of people",
     "easy to find"
+   ],
+   "ru": [
+    "не грязный",
+    "не тёплый",
+    "полный людей",
+    "который легко найти"
+   ],
+   "uz": [
+    "kir emas",
+    "iliq emas",
+    "odamlarga to‘la",
+    "topish oson"
    ]
   },
   {
@@ -207,6 +387,18 @@
     "a meal with many people",
     "a letter from someone you don't know",
     "a pain in your head"
+   ],
+   "ru": [
+    "картины и истории в голове, когда спишь",
+    "обед, на котором много людей",
+    "письмо от незнакомого человека",
+    "боль в голове"
+   ],
+   "uz": [
+    "uxlaganda ko‘z oldiga keladigan rasm va voqealar",
+    "ko‘p odam qatnashadigan ziyofat",
+    "notanish odamdan kelgan xat",
+    "boshdagi og‘riq"
    ]
   },
   {
@@ -219,6 +411,18 @@
     "a small shop",
     "a place where two roads meet",
     "a house for animals"
+   ],
+   "ru": [
+    "высокое растение с листьями",
+    "маленький магазин",
+    "место, где встречаются две дороги",
+    "домик для животных"
+   ],
+   "uz": [
+    "bargli baland o‘simlik",
+    "kichkina do‘kon",
+    "ikki yo‘l tutashadigan joy",
+    "hayvonlar uychasi"
    ]
   },
   {
@@ -231,6 +435,18 @@
     "remember something from the past",
     "write something in large letters",
     "like the sound of something"
+   ],
+   "ru": [
+    "сообщить людям что-то тайное",
+    "вспомнить что-то из прошлого",
+    "написать что-то большими буквами",
+    "любить, как что-то звучит"
+   ],
+   "uz": [
+    "odamlarga sirni bildirmoq",
+    "o‘tmishdagi narsani eslamoq",
+    "biror narsani katta harflar bilan yozmoq",
+    "biror narsaning ohangini yoqtirmoq"
    ]
   },
   {
@@ -243,6 +459,18 @@
     "made of glass",
     "very old and not used now",
     "not good to eat"
+   ],
+   "ru": [
+    "который трудно поднять",
+    "сделанный из стекла",
+    "очень старый, которым уже не пользуются",
+    "невкусный"
+   ],
+   "uz": [
+    "ko‘tarish qiyin",
+    "shishadan yasalgan",
+    "juda eski, endi ishlatilmaydi",
+    "yeyish uchun yaxshi emas"
    ]
   },
   {
@@ -255,6 +483,18 @@
     "give away to others",
     "carry at one time",
     "remember from school"
+   ],
+   "ru": [
+    "получать деньги за работу",
+    "раздавать другим",
+    "нести за один раз",
+    "помнить со школы"
+   ],
+   "uz": [
+    "ish uchun pul olmoq",
+    "boshqalarga berib yubormoq",
+    "bir martada ko‘tarib bormoq",
+    "maktabdan beri eslab qolmoq"
    ]
   },
   {
@@ -267,6 +507,18 @@
     "food with a lot of salt",
     "the last hour of the day",
     "long journeys by car or by bus"
+   ],
+   "ru": [
+    "самое холодное время года",
+    "еда, в которой много соли",
+    "последний час дня",
+    "долгие поездки на машине или автобусе"
+   ],
+   "uz": [
+    "yilning eng sovuq qismi",
+    "tuzi ko‘p ovqat",
+    "kunning oxirgi soati",
+    "mashina yoki avtobusda uzoq yo‘l yurish"
    ]
   },
   {
@@ -279,6 +531,18 @@
     "food in a restaurant",
     "the way to get to a place",
     "the story in a film"
+   ],
+   "ru": [
+    "солнце, дождь, ветер или снег",
+    "еда в ресторане",
+    "дорога до какого-то места",
+    "история, которую показывают в фильме"
+   ],
+   "uz": [
+    "quyosh, yomg‘ir, shamol yoki qor",
+    "restorandagi ovqat",
+    "uydan biror joyga borish yo‘li",
+    "filmdagi voqealar"
    ]
   },
   {
@@ -291,6 +555,18 @@
     "not polite",
     "not at school before today",
     "not afraid"
+   ],
+   "ru": [
+    "нездоровый",
+    "невежливый",
+    "который сегодня ещё не был в школе",
+    "который не боится"
+   ],
+   "uz": [
+    "sog‘lom emas",
+    "odobli emas",
+    "bugun hali maktabga kelmagan",
+    "qo‘rqmaydigan"
    ]
   },
   {
@@ -303,6 +579,18 @@
     "food to take on a journey",
     "money for your work",
     "things you no longer need"
+   ],
+   "ru": [
+    "слова, которые помогают решить, что делать",
+    "еда, которую берут в дорогу",
+    "деньги за твою работу",
+    "вещи, которые тебе больше не нужны"
+   ],
+   "uz": [
+    "nima qilishni hal etishga yordam beradigan so‘zlar",
+    "yo‘lga olinadigan ovqat",
+    "ishingiz uchun beriladigan pul",
+    "sizga endi kerak bo‘lmagan narsalar"
    ]
   },
   {
@@ -315,6 +603,18 @@
     "a building where trains stop",
     "a table in a restaurant",
     "the back door of a house"
+   ],
+   "ru": [
+    "то, по чему переходят через реку",
+    "здание, где останавливаются поезда",
+    "стол в ресторане",
+    "задняя дверь дома"
+   ],
+   "uz": [
+    "daryodan o‘tish uchun ishlatiladigan narsa",
+    "poyezdlar to‘xtaydigan bino",
+    "restorandagi stol",
+    "uyning orqa eshigi"
    ]
   },
   {
@@ -327,6 +627,18 @@
     "tell someone to stop",
     "wait for someone",
     "say sorry to someone"
+   ],
+   "ru": [
+    "попросить кого-то прийти",
+    "сказать кому-то, чтобы он перестал",
+    "ждать кого-то",
+    "попросить у кого-то прощения"
+   ],
+   "uz": [
+    "kimdandir kelishini so‘ramoq",
+    "kimgadir to‘xtashni aytmoq",
+    "kimnidir kutmoq",
+    "kimdandir uzr so‘ramoq"
    ]
   },
   {
@@ -339,6 +651,18 @@
     "a talk between two leaders",
     "a payment made each month",
     "a promise between good friends"
+   ],
+   "ru": [
+    "знак того, что может случиться плохое",
+    "разговор двух руководителей",
+    "деньги, которые платят каждый месяц",
+    "обещание между хорошими друзьями"
+   ],
+   "uz": [
+    "yomon narsa bo‘lishi mumkinligi belgisi",
+    "ikki rahbarning suhbati",
+    "har oy to‘lanadigan pul",
+    "yaqin do‘stlar orasidagi va’da"
    ]
   },
   {
@@ -351,6 +675,18 @@
     "very large, with many people",
     "near the sea or a river",
     "famous for its food"
+   ],
+   "ru": [
+    "очень старый, из далёкого прошлого",
+    "очень большой, где много людей",
+    "который находится у моря или реки",
+    "известный своей едой"
+   ],
+   "uz": [
+    "juda eski, uzoq o‘tmishdan qolgan",
+    "juda katta, odami ko‘p",
+    "dengiz yoki daryo yonida joylashgan",
+    "taomlari bilan mashhur"
    ]
   },
   {
@@ -363,6 +699,18 @@
     "with a lot of light",
     "with many cars",
     "with nothing to eat"
+   ],
+   "ru": [
+    "где мало шума или его совсем нет",
+    "где много света",
+    "где много машин",
+    "где нечего есть"
+   ],
+   "uz": [
+    "shovqini kam yoki umuman yo‘q",
+    "yorug‘ligi ko‘p",
+    "mashinalari ko‘p",
+    "yeyishga hech narsa yo‘q"
    ]
   },
   {
@@ -375,6 +723,18 @@
     "the place where you leave a car",
     "the room where you wash your body",
     "the place where you grow flowers"
+   ],
+   "ru": [
+    "комната, где готовят еду",
+    "место, где оставляют машину",
+    "комната, где моются",
+    "место, где выращивают цветы"
+   ],
+   "uz": [
+    "ovqat pishiriladigan xona",
+    "mashina qoldiriladigan joy",
+    "yuviniladigan xona",
+    "gul o‘stiriladigan joy"
    ]
   },
   {
@@ -387,6 +747,18 @@
     "find something that is lost",
     "sell something for more money",
     "move something to a different place in the room"
+   ],
+   "ru": [
+    "сделать так, чтобы сломанное снова работало",
+    "найти то, что потерялось",
+    "продать что-то дороже",
+    "переставить что-то на другое место в комнате"
+   ],
+   "uz": [
+    "buzilgan narsani yana ishlaydigan qilmoq",
+    "yo‘qolgan narsani topmoq",
+    "biror narsani qimmatroq sotmoq",
+    "biror narsani xonaning boshqa joyiga surib qo‘ymoq"
    ]
   },
   {
@@ -399,6 +771,18 @@
     "feeling that you need sleep",
     "feeling that you want food",
     "feeling that something good will happen"
+   ],
+   "ru": [
+    "которому хочется на кого-то накричать",
+    "которому хочется спать",
+    "которому хочется есть",
+    "который ждёт чего-то хорошего"
+   ],
+   "uz": [
+    "kimgadir baqirgisi kelayotgan",
+    "uyqusi kelayotgan",
+    "ovqat yegisi kelayotgan",
+    "yaxshi narsa bo‘lishini kutayotgan"
    ]
   },
   {
@@ -411,6 +795,18 @@
     "with no top",
     "broken into small parts",
     "too hot to hold in your hand"
+   ],
+   "ru": [
+    "в котором ничего нет",
+    "у которого нет крышки",
+    "разбитый на мелкие части",
+    "слишком горячий, чтобы держать в руке"
+   ],
+   "uz": [
+    "ichida hech narsa yo‘q",
+    "qopqog‘i yo‘q",
+    "mayda bo‘laklarga singan",
+    "qo‘lda ushlab bo‘lmaydigan darajada issiq"
    ]
   },
   {
@@ -423,6 +819,18 @@
     "a person who teaches you",
     "a person who is travelling with you",
     "a person you work for"
+   ],
+   "ru": [
+    "человек, который живёт рядом с тобой",
+    "человек, который тебя учит",
+    "человек, который едет вместе с тобой",
+    "человек, на которого ты работаешь"
+   ],
+   "uz": [
+    "sizga yaqin joyda yashaydigan odam",
+    "sizga dars beradigan odam",
+    "siz bilan birga safar qilayotgan odam",
+    "siz qo‘lida ishlaydigan odam"
    ]
   },
   {
@@ -435,6 +843,18 @@
     "say that something is false",
     "buy something for less money",
     "explain something to a child"
+   ],
+   "ru": [
+    "стараться чего-то достичь",
+    "говорить, что что-то неправда",
+    "покупать что-то дешевле",
+    "объяснять что-то ребёнку"
+   ],
+   "uz": [
+    "biror narsaga erishishga harakat qilmoq",
+    "biror narsani yolg‘on demoq",
+    "biror narsani arzonroq olmoq",
+    "bolaga biror narsani tushuntirmoq"
    ]
   },
   {
@@ -447,6 +867,18 @@
     "not safe at night",
     "not straight",
     "not finished yet"
+   ],
+   "ru": [
+    "не широкий",
+    "опасный ночью",
+    "не прямой",
+    "ещё не законченный"
+   ],
+   "uz": [
+    "keng emas",
+    "kechasi xavfsiz emas",
+    "to‘g‘ri emas",
+    "hali tugallanmagan"
    ]
   },
   {
@@ -459,6 +891,18 @@
     "a hot drink made with leaves",
     "a small sweet cake",
     "a sweet red sauce made from fruit"
+   ],
+   "ru": [
+    "жёлтый продукт из молока",
+    "горячий напиток из листьев",
+    "маленький сладкий пирожок",
+    "сладкий красный соус из фруктов"
+   ],
+   "uz": [
+    "sutdan tayyorlanadigan sariq mahsulot",
+    "barglardan tayyorlanadigan issiq ichimlik",
+    "kichkina shirin pishiriq",
+    "mevadan tayyorlanadigan shirin qizil qayla"
    ]
   },
   {
@@ -471,6 +915,18 @@
     "cover it with wood",
     "paint it a different colour",
     "check that it is flat"
+   ],
+   "ru": [
+    "почистить его щёткой",
+    "покрыть его деревом",
+    "покрасить его в другой цвет",
+    "проверить, ровный ли он"
+   ],
+   "uz": [
+    "uni cho‘tka bilan tozalamoq",
+    "uni yog‘och bilan qoplamoq",
+    "uni boshqa rangga bo‘yamoq",
+    "uning tekisligini tekshirmoq"
    ]
   },
   {
@@ -483,6 +939,18 @@
     "make it wet",
     "measure how long it is",
     "carefully take off the outside part"
+   ],
+   "ru": [
+    "согнуть так, чтобы одна часть легла на другую",
+    "намочить это",
+    "измерить длину",
+    "осторожно снять верхнюю часть"
+   ],
+   "uz": [
+    "bir qismini ikkinchisi ustiga bukmoq",
+    "uni ho‘l qilmoq",
+    "uning uzunligini o‘lchamoq",
+    "ustki qismini ehtiyotkorlik bilan olib tashlamoq"
    ]
   },
   {
@@ -495,6 +963,18 @@
     "cut something into parts",
     "look at something very closely for a long time",
     "pay for something today"
+   ],
+   "ru": [
+    "взять на время, а потом вернуть",
+    "разрезать на части",
+    "долго и очень внимательно смотреть на что-то",
+    "заплатить за что-то сегодня"
+   ],
+   "uz": [
+    "biror narsani olib, keyin qaytarib bermoq",
+    "biror narsani bo‘laklarga kesmoq",
+    "biror narsaga uzoq va juda diqqat bilan qaramoq",
+    "bugun biror narsa uchun to‘lamoq"
    ]
   },
   {
@@ -507,6 +987,18 @@
     "show how something works",
     "explain why something happened",
     "send something to another person by post"
+   ],
+   "ru": [
+    "дать кому-то что-то на время",
+    "показать, как что-то работает",
+    "объяснить, почему что-то случилось",
+    "отправить что-то другому человеку по почте"
+   ],
+   "uz": [
+    "biror narsasini vaqtincha berib turmoq",
+    "biror narsa qanday ishlashini ko‘rsatmoq",
+    "nima uchun shunday bo‘lganini tushuntirmoq",
+    "boshqa odamga pochta orqali biror narsa yubormoq"
    ]
   },
   {
@@ -519,6 +1011,18 @@
     "full of food",
     "ready to leave",
     "feeling that something is unfair"
+   ],
+   "ru": [
+    "которому хочется сказать спасибо",
+    "который хорошо поел",
+    "готовый уйти",
+    "который считает что-то несправедливым"
+   ],
+   "uz": [
+    "rahmat aytgisi kelayotgan",
+    "ovqatga to‘ygan",
+    "ketishga tayyor",
+    "biror narsani adolatsiz deb bilayotgan"
    ]
   },
   {
@@ -531,6 +1035,18 @@
     "the part of your leg that bends",
     "the part of a car that turns the wheels",
     "the small screen on a machine"
+   ],
+   "ru": [
+    "часть внутри шеи, по которой проходит еда",
+    "часть ноги, которая сгибается",
+    "часть машины, которая поворачивает колёса",
+    "маленький экран на приборе"
+   ],
+   "uz": [
+    "bo‘yin ichidagi ovqat o‘tadigan qism",
+    "oyoqning bukiladigan qismi",
+    "mashinaning g‘ildiraklarni buradigan qismi",
+    "qurilmadagi kichkina ekran"
    ]
   },
   {
@@ -543,6 +1059,18 @@
     "a plan to save money",
     "a party for a new baby",
     "a long talk between leaders"
+   ],
+   "ru": [
+    "то, что собрали с полей",
+    "план, как сберечь деньги",
+    "праздник в честь новорождённого",
+    "долгий разговор между руководителями"
+   ],
+   "uz": [
+    "dalalardan yig‘ib olingan ekinlar",
+    "pul tejash rejasi",
+    "yangi tug‘ilgan chaqaloq uchun bazm",
+    "rahbarlarning uzoq suhbati"
    ]
   },
   {
@@ -555,6 +1083,18 @@
     "not wanting to spend money",
     "often ill",
     "quick to get angry"
+   ],
+   "ru": [
+    "который не хочет работать",
+    "который не хочет тратить деньги",
+    "который часто болеет",
+    "который быстро начинает злиться"
+   ],
+   "uz": [
+    "ishlashni xohlamaydigan",
+    "pul sarflashni xohlamaydigan",
+    "tez-tez kasal bo‘ladigan",
+    "tez jahli chiqadigan"
    ]
   },
   {
@@ -567,6 +1107,18 @@
     "pleased to be alone",
     "too tired to think clearly",
     "careful not to make mistakes"
+   ],
+   "ru": [
+    "недовольный тем, что у другого есть то, чего хочешь ты",
+    "довольный тем, что остался один",
+    "слишком уставший, чтобы ясно думать",
+    "который старается не делать ошибок"
+   ],
+   "uz": [
+    "o‘zi xohlagan narsa boshqada borligidan xafa",
+    "yolg‘iz qolganidan xursand",
+    "aniq o‘ylay olmaydigan darajada charchagan",
+    "xato qilmaslikka harakat qiladigan"
    ]
   },
   {
@@ -579,6 +1131,18 @@
     "a paper with no writing on it",
     "a hot drink for a cold day",
     "a card with a picture on the front"
+   ],
+   "ru": [
+    "толстое покрывало, под которым тепло",
+    "бумага, на которой ничего не написано",
+    "горячий напиток для холодного дня",
+    "открытка с картинкой на лицевой стороне"
+   ],
+   "uz": [
+    "issiq saqlaydigan qalin yopinchiq",
+    "hech narsa yozilmagan qog‘oz",
+    "sovuq kun uchun issiq ichimlik",
+    "old tomonida rasmi bor otkritka"
    ]
   },
   {
@@ -591,6 +1155,18 @@
     "answer a question",
     "carry something heavy",
     "tell the truth"
+   ],
+   "ru": [
+    "делать что-то быстро",
+    "отвечать на вопрос",
+    "нести что-то тяжёлое",
+    "говорить правду"
+   ],
+   "uz": [
+    "biror ishni tez qilmoq",
+    "savolga javob bermoq",
+    "og‘ir narsa ko‘tarib bormoq",
+    "rostini aytmoq"
    ]
   },
   {
@@ -603,6 +1179,18 @@
     "a large boat with a sail",
     "a stick that helps someone walk",
     "a room at the top of a house"
+   ],
+   "ru": [
+    "волосы на нижней части лица мужчины",
+    "большая лодка с парусом",
+    "палка, которая помогает ходить",
+    "комната на самом верху дома"
+   ],
+   "uz": [
+    "erkak yuzining pastki qismidagi sochlar",
+    "yelkanli katta qayiq",
+    "yurishga yordam beradigan tayoq",
+    "uyning eng tepasidagi xona"
    ]
   },
   {
@@ -615,6 +1203,18 @@
     "well known in his town",
     "older than he looks",
     "easily made afraid"
+   ],
+   "ru": [
+    "который любит делиться с другими",
+    "которого хорошо знают в его городе",
+    "который старше, чем кажется",
+    "которого легко напугать"
+   ],
+   "uz": [
+    "boshqalarga berishni yaxshi ko‘radigan",
+    "o‘z shahrida yaxshi taniladigan",
+    "ko‘rinishidan yoshi kattaroq",
+    "osongina qo‘rqib ketadigan"
    ]
   },
   {
@@ -627,6 +1227,18 @@
     "keep your eyes open when you are tired",
     "stand on one leg",
     "breathe through your nose"
+   ],
+   "ru": [
+    "пропустить еду изо рта внутрь",
+    "держать глаза открытыми, когда устал",
+    "стоять на одной ноге",
+    "дышать через нос"
+   ],
+   "uz": [
+    "ovqatni og‘izdan ichkariga o‘tkazmoq",
+    "charchagan bo‘lsa ham ko‘zini ochiq tutmoq",
+    "bir oyoqda turmoq",
+    "burun orqali nafas olmoq"
    ]
   },
   {
@@ -639,6 +1251,18 @@
     "the end of a road",
     "a mark that shows a mistake in your work",
     "the lowest price"
+   ],
+   "ru": [
+    "последний срок, когда нужно что-то закончить",
+    "место, где заканчивается дорога",
+    "знак, который показывает ошибку в работе",
+    "самая низкая цена"
+   ],
+   "uz": [
+    "ishni tugatish kerak bo‘lgan eng oxirgi vaqt",
+    "yo‘lning tugagan joyi",
+    "ishingizdagi xatoni ko‘rsatadigan belgi",
+    "eng past narx"
    ]
   },
   {
@@ -651,6 +1275,18 @@
     "a person who shares your room",
     "a paper that proves who you are",
     "a pet that lives indoors"
+   ],
+   "ru": [
+    "брат или сестра",
+    "человек, с которым ты живёшь в одной комнате",
+    "документ, который показывает, кто ты",
+    "животное, которое живёт в доме"
+   ],
+   "uz": [
+    "aka-uka yoki opa-singil",
+    "siz bilan bir xonada yashaydigan odam",
+    "kimligingizni tasdiqlaydigan hujjat",
+    "uy ichida yashaydigan hayvon"
    ]
   },
   {
@@ -663,6 +1299,18 @@
     "good at making things",
     "always telling jokes to his friends",
     "bigger than others of his age"
+   ],
+   "ru": [
+    "который боится разговаривать с людьми",
+    "который хорошо делает вещи руками",
+    "который всегда рассказывает друзьям шутки",
+    "который крупнее своих ровесников"
+   ],
+   "uz": [
+    "odamlar bilan gaplashishdan tortinadigan",
+    "narsa yasashga usta",
+    "do‘stlariga doim latifa aytadigan",
+    "tengdoshlaridan kattaroq"
    ]
   },
   {
@@ -675,6 +1323,18 @@
     "walk without shoes",
     "leave without saying goodbye",
     "look at someone for a long time"
+   ],
+   "ru": [
+    "говорить очень тихо",
+    "ходить без обуви",
+    "уйти, не попрощавшись",
+    "долго смотреть на кого-то"
+   ],
+   "uz": [
+    "juda past ovozda gapirmoq",
+    "oyoq kiyimsiz yurmoq",
+    "xayrlashmasdan ketmoq",
+    "kimgadir uzoq qarab turmoq"
    ]
   },
   {
@@ -687,6 +1347,18 @@
     "a person who leads a group",
     "a person who guards a building",
     "a person who climbs mountains"
+   ],
+   "ru": [
+    "человек, который крадёт",
+    "человек, который ведёт группу",
+    "человек, который охраняет здание",
+    "человек, который поднимается в горы"
+   ],
+   "uz": [
+    "o‘g‘irlaydigan odam",
+    "guruhni boshqaradigan odam",
+    "binoni qo‘riqlaydigan odam",
+    "tog‘larga chiqadigan odam"
    ]
   },
   {
@@ -699,6 +1371,18 @@
     "laugh in a loud and unkind way",
     "agree without thinking",
     "sing the same tune"
+   ],
+   "ru": [
+    "просить очень сильно и с чувством",
+    "смеяться громко и зло",
+    "соглашаться не подумав",
+    "петь одну и ту же мелодию"
+   ],
+   "uz": [
+    "juda qattiq va his bilan so‘ramoq",
+    "baland va yomon niyatda kulmoq",
+    "o‘ylamasdan rozi bo‘lmoq",
+    "bir xil kuyni kuylamoq"
    ]
   },
   {
@@ -711,6 +1395,18 @@
     "the part between the hand and the lower arm",
     "the bone at the back of the neck",
     "the thin skin over the eye"
+   ],
+   "ru": [
+    "место, где стопа соединяется с ногой",
+    "место, где кисть соединяется с рукой",
+    "кость сзади на шее",
+    "тонкая кожа над глазом"
+   ],
+   "uz": [
+    "oyoq panjasi bilan boldir orasidagi qism",
+    "qo‘l panjasi bilan bilak orasidagi qism",
+    "bo‘yin orqasidagi suyak",
+    "ko‘z ustidagi yupqa teri"
    ]
   },
   {
@@ -723,6 +1419,18 @@
     "a belt that holds up trousers",
     "a large spoon for soup",
     "a thick rope for tying boats"
+   ],
+   "ru": [
+    "две длинные палки со ступеньками, чтобы подниматься",
+    "ремень, который держит брюки",
+    "большая ложка для супа",
+    "толстая верёвка, чтобы привязывать лодки"
+   ],
+   "uz": [
+    "tepaga chiqish uchun pog‘onali ikki uzun yog‘och",
+    "shimni tutib turadigan kamar",
+    "sho‘rva uchun katta qoshiq",
+    "qayiqni bog‘lash uchun yo‘g‘on arqon"
    ]
   },
   {
@@ -735,6 +1443,18 @@
     "a small bag for money",
     "a long coat for winter",
     "a list of things you must do today"
+   ],
+   "ru": [
+    "мягкая вещь под голову в кровати",
+    "маленькая сумка для денег",
+    "длинное зимнее пальто",
+    "список дел, которые нужно сделать сегодня"
+   ],
+   "uz": [
+    "yotganda bosh ostiga qo‘yiladigan yumshoq narsa",
+    "pul uchun kichkina sumka",
+    "qish uchun uzun palto",
+    "bugun albatta qilish kerak bo‘lgan ishlar ro‘yxati"
    ]
   },
   {
@@ -747,6 +1467,18 @@
     "the father of your husband or wife",
     "a boy you teach",
     "a friend from childhood"
+   ],
+   "ru": [
+    "сын твоего брата или сестры",
+    "отец твоего мужа или жены",
+    "мальчик, которого ты учишь",
+    "друг детства"
+   ],
+   "uz": [
+    "aka-uka yoki opa-singilning o‘g‘li",
+    "eringiz yoki xotiningizning otasi",
+    "siz o‘qitadigan bola",
+    "bolalikdagi do‘st"
    ]
   },
   {
@@ -759,6 +1491,18 @@
     "die quickly",
     "cost a lot",
     "need extra light"
+   ],
+   "ru": [
+    "очень хорошо расти",
+    "быстро погибать",
+    "дорого стоить",
+    "требовать больше света"
+   ],
+   "uz": [
+    "juda yaxshi o‘smoq",
+    "tezda qurib qolmoq",
+    "qimmat turmoq",
+    "qo‘shimcha yorug‘likka muhtoj bo‘lmoq"
    ]
   },
   {
@@ -771,6 +1515,18 @@
     "a meeting of people who do the same job",
     "a list of names",
     "a sudden increase"
+   ],
+   "ru": [
+    "когда чего-то не хватает",
+    "собрание людей одной профессии",
+    "список имён",
+    "резкий рост"
+   ],
+   "uz": [
+    "biror narsaning yetarli emasligi",
+    "bir kasbdagi odamlar yig‘ilishi",
+    "ismlar ro‘yxati",
+    "keskin ko‘payish"
    ]
   },
   {
@@ -783,6 +1539,18 @@
     "speak to himself",
     "hide behind something",
     "pick something up from the ground"
+   ],
+   "ru": [
+    "чуть не упасть при ходьбе",
+    "говорить с самим собой",
+    "прятаться за чем-то",
+    "поднимать что-то с земли"
+   ],
+   "uz": [
+    "yurganda yiqilib tushishiga oz qolmoq",
+    "o‘zi bilan o‘zi gaplashmoq",
+    "biror narsa orqasiga yashirinmoq",
+    "yerdan biror narsa olmoq"
    ]
   },
   {
@@ -795,6 +1563,18 @@
     "win something",
     "heat something slowly",
     "copy something exactly"
+   ],
+   "ru": [
+    "спрятать что-то",
+    "выиграть что-то",
+    "медленно нагреть что-то",
+    "точно скопировать что-то"
+   ],
+   "uz": [
+    "biror narsani yashirmoq",
+    "biror narsani yutib olmoq",
+    "biror narsani sekin isitmoq",
+    "biror narsadan aynan nusxa olmoq"
    ]
   },
   {
@@ -807,6 +1587,18 @@
     "a tool you use to cut paper",
     "something you put on a bed",
     "something you hold over your head in the rain"
+   ],
+   "ru": [
+    "предмет, которым едят суп",
+    "предмет, которым режут бумагу",
+    "то, что кладут на кровать",
+    "то, что держат над головой в дождь"
+   ],
+   "uz": [
+    "sho‘rva ichish uchun ishlatiladigan narsa",
+    "qog‘oz kesish uchun ishlatiladigan narsa",
+    "karavot ustiga qo‘yiladigan narsa",
+    "yomg‘irda bosh ustida ushlab turiladigan narsa"
    ]
   },
   {
@@ -819,6 +1611,18 @@
     "a metal box for tools",
     "a small machine that adds numbers",
     "a round hat with no edge"
+   ],
+   "ru": [
+    "то, во что кладут письмо",
+    "металлический ящик для инструментов",
+    "маленький прибор, который считает",
+    "круглая шапка без полей"
+   ],
+   "uz": [
+    "xat solinadigan qog‘oz g‘ilof",
+    "asboblar uchun temir quti",
+    "sonlarni hisoblaydigan kichik qurilma",
+    "chetlari yo‘q yumaloq bosh kiyim"
    ]
   },
   {
@@ -831,6 +1635,18 @@
     "quick and simple, done in minutes",
     "secret and illegal",
     "done by a machine"
+   ],
+   "ru": [
+    "тщательный и полный",
+    "быстрый и простой, на несколько минут",
+    "тайный и незаконный",
+    "сделанный машиной"
+   ],
+   "uz": [
+    "puxta va to‘liq",
+    "tez va oson, bir necha daqiqalik",
+    "yashirin va noqonuniy",
+    "mashina bajargan"
    ]
   },
   {
@@ -843,6 +1659,18 @@
     "an argument between countries",
     "a time when prices fall",
     "an illness that spreads quickly between people"
+   ],
+   "ru": [
+    "долгое время без дождя",
+    "спор между странами",
+    "время, когда падают цены",
+    "болезнь, которая быстро передаётся между людьми"
+   ],
+   "uz": [
+    "uzoq vaqt yomg‘ir yog‘masligi",
+    "davlatlar orasidagi janjal",
+    "narxlar tushadigan vaqt",
+    "odamlar orasida tez tarqaladigan kasallik"
    ]
   },
   {
@@ -855,6 +1683,18 @@
     "not yours",
     "bent at the end",
     "made for the left hand"
+   ],
+   "ru": [
+    "не острый",
+    "не твой",
+    "согнутый на конце",
+    "сделанный для левой руки"
+   ],
+   "uz": [
+    "o‘tkir emas",
+    "sizniki emas",
+    "uchi egilgan",
+    "chap qo‘l uchun yasalgan"
    ]
   },
   {
@@ -867,6 +1707,18 @@
     "build something again in a different place",
     "pay for something together",
     "keep something secret"
+   ],
+   "ru": [
+    "официально отменить закон или порядок",
+    "построить что-то заново в другом месте",
+    "заплатить за что-то вместе",
+    "держать что-то в тайне"
+   ],
+   "uz": [
+    "qonun yoki tizimni rasman bekor qilmoq",
+    "biror narsani boshqa joyda qaytadan qurmoq",
+    "biror narsa uchun birga to‘lamoq",
+    "biror narsani sir saqlamoq"
    ]
   },
   {
@@ -879,6 +1731,18 @@
     "a vehicle with two wheels",
     "a short message on a piece of paper",
     "tools for the garden"
+   ],
+   "ru": [
+    "то, что люди выбрасывают",
+    "транспорт на двух колёсах",
+    "короткая записка на листе бумаги",
+    "инструменты для сада"
+   ],
+   "uz": [
+    "odamlar tashlab yuboradigan narsalar",
+    "ikki g‘ildirakli transport",
+    "bir parcha qog‘ozga yozilgan qisqa xabar",
+    "bog‘ uchun asboblar"
    ]
   },
   {
@@ -891,6 +1755,18 @@
     "dig",
     "shake with cold",
     "clap his hands"
+   ],
+   "ru": [
+    "плакать",
+    "копать",
+    "дрожать от холода",
+    "хлопать в ладоши"
+   ],
+   "uz": [
+    "yig‘lamoq",
+    "yer qazimoq",
+    "sovuqdan titramoq",
+    "qarsak chalmoq"
    ]
   },
   {
@@ -903,6 +1779,18 @@
     "very hot",
     "likely to bite",
     "covered in fresh paint"
+   ],
+   "ru": [
+    "который легко разбить",
+    "очень горячий",
+    "который может укусить",
+    "покрытый свежей краской"
+   ],
+   "uz": [
+    "osongina sinadigan",
+    "juda issiq",
+    "tishlab olishi mumkin bo‘lgan",
+    "yangi bo‘yoq surtilgan"
    ]
   },
   {
@@ -915,6 +1803,18 @@
     "send large boxes to customers",
     "meet new people",
     "go on holiday"
+   ],
+   "ru": [
+    "регулярно ездить на работу",
+    "отправлять клиентам большие коробки",
+    "знакомиться с новыми людьми",
+    "ездить на отдых"
+   ],
+   "uz": [
+    "ishga muntazam qatnamoq",
+    "mijozlarga katta qutilar yubormoq",
+    "yangi odamlar bilan tanishmoq",
+    "dam olishga bormoq"
    ]
   },
   {
@@ -927,6 +1827,18 @@
     "the first person to do it",
     "allowed by law to do it",
     "proud to be asked to do it"
+   ],
+   "ru": [
+    "которому не очень хочется это делать",
+    "который делает это первым",
+    "которому закон разрешает это делать",
+    "который гордится, что его попросили"
+   ],
+   "uz": [
+    "buni qilishni uncha xohlamaydigan",
+    "buni birinchi bo‘lib qiladigan",
+    "qonun bunga ruxsat beradigan",
+    "buni so‘rashganidan faxrlanadigan"
    ]
   },
   {
@@ -939,6 +1851,18 @@
     "spending too much money",
     "unable to hear what people say",
     "kind to strangers"
+   ],
+   "ru": [
+    "который не хочет менять своё мнение",
+    "который тратит слишком много денег",
+    "который не слышит, что говорят люди",
+    "который добр к незнакомым"
+   ],
+   "uz": [
+    "fikrini o‘zgartirishni istamaydigan",
+    "juda ko‘p pul sarflaydigan",
+    "odamlar nima deyayotganini eshitmaydigan",
+    "notanishlarga mehribon"
    ]
   },
   {
@@ -951,6 +1875,18 @@
     "afraid of being alone",
     "pale and thin",
     "quick to forgive other people"
+   ],
+   "ru": [
+    "который хочет больше, чем ему нужно",
+    "который боится быть один",
+    "бледный и худой",
+    "который быстро прощает других людей"
+   ],
+   "uz": [
+    "keragidan ortig‘ini xohlaydigan",
+    "yolg‘iz qolishdan qo‘rqadigan",
+    "rangpar va ozg‘in",
+    "boshqa odamlarni tez kechiradigan"
    ]
   },
   {
@@ -963,6 +1899,18 @@
     "the same on both sides",
     "allowed on planes",
     "made by hand"
+   ],
+   "ru": [
+    "который уже можно сорвать и съесть",
+    "одинаковый с обеих сторон",
+    "который можно брать в самолёт",
+    "сделанный руками"
+   ],
+   "uz": [
+    "uzib yeyishga tayyor",
+    "ikki tomoni bir xil",
+    "samolyotga olish mumkin bo‘lgan",
+    "qo‘lda yasalgan"
    ]
   },
   {
@@ -975,6 +1923,18 @@
     "working without any noise",
     "too expensive for most people to buy or to repair",
     "safe for children to use"
+   ],
+   "ru": [
+    "которым не пользуются, потому что есть новее",
+    "который работает без шума",
+    "слишком дорогой для большинства людей",
+    "безопасный для детей"
+   ],
+   "uz": [
+    "yangirog‘i borligi uchun ishlatilmaydigan",
+    "shovqinsiz ishlaydigan",
+    "ko‘pchilik sotib ololmaydigan darajada qimmat",
+    "bolalar uchun xavfsiz"
    ]
   },
   {
@@ -987,6 +1947,18 @@
     "give people useful facts about what they will see",
     "divide people into groups",
     "make people laugh"
+   ],
+   "ru": [
+    "сделать так, чтобы люди реже хотели что-то делать",
+    "рассказать людям полезные факты о том, что они увидят",
+    "разделить людей на группы",
+    "рассмешить людей"
+   ],
+   "uz": [
+    "odamlarni biror ish qilish fikridan qaytarmoq",
+    "odamlarga ko‘radigan narsalari haqida foydali ma’lumot bermoq",
+    "odamlarni guruhlarga bo‘lmoq",
+    "odamlarni kuldirmoq"
    ]
   },
   {
@@ -999,6 +1971,18 @@
     "cheap because there was a lot of it",
     "too old to eat safely, so people threw it away",
     "brought in from other countries"
+   ],
+   "ru": [
+    "который трудно найти, потому что его мало",
+    "дешёвый, потому что его было много",
+    "слишком старый, и поэтому люди его выбросили",
+    "привезённый из других стран"
+   ],
+   "uz": [
+    "kam bo‘lgani uchun topish qiyin",
+    "ko‘p bo‘lgani uchun arzon",
+    "juda eskirgani uchun odamlar tashlab yuborgan",
+    "boshqa davlatlardan keltirilgan"
    ]
   },
   {
@@ -1011,6 +1995,18 @@
     "breathe heavily after running up a long hill",
     "look quickly at his watch",
     "speak without moving his lips"
+   ],
+   "ru": [
+    "идти с трудом из-за больной ноги",
+    "тяжело дышать после бега в гору",
+    "быстро посмотреть на часы",
+    "говорить, не двигая губами"
+   ],
+   "uz": [
+    "oyog‘i og‘rigani uchun qiynalib yurmoq",
+    "tepalikka yugurib chiqqach og‘ir nafas olmoq",
+    "soatiga tez qarab qo‘ymoq",
+    "lablarini qimirlatmay gapirmoq"
    ]
   },
   {
@@ -1023,6 +2019,18 @@
     "proud of what he had done",
     "tired of listening to him",
     "related to him because of a marriage"
+   ],
+   "ru": [
+    "осторожный, потому что он может быть опасен",
+    "гордый тем, что он сделал",
+    "уставший его слушать",
+    "ставший его родственником после свадьбы"
+   ],
+   "uz": [
+    "xavfli bo‘lishi mumkin deb ehtiyot bo‘ladigan",
+    "uning qilgan ishidan faxrlanadigan",
+    "uni tinglashdan charchagan",
+    "nikoh orqali unga qarindosh bo‘lgan"
    ]
   },
   {
@@ -1035,6 +2043,18 @@
     "weigh something",
     "translate something",
     "hold something still"
+   ],
+   "ru": [
+    "исправить то, что повреждено",
+    "взвесить что-то",
+    "перевести что-то",
+    "держать что-то так, чтобы не двигалось"
+   ],
+   "uz": [
+    "shikastlangan narsani tuzatmoq",
+    "biror narsani tortib ko‘rmoq",
+    "biror narsani tarjima qilmoq",
+    "biror narsani qimirlatmay ushlamoq"
    ]
   },
   {
@@ -1047,6 +2067,18 @@
     "a loud noise from next door",
     "a sharp pain in the lower part of the back",
     "treatment that is not fair"
+   ],
+   "ru": [
+    "чувство, что тебя сейчас вырвет",
+    "громкий шум у соседей",
+    "резкая боль внизу спины",
+    "несправедливое отношение"
+   ],
+   "uz": [
+    "hozir qayt qilib yuboradigandek his",
+    "qo‘shnidan kelayotgan baland shovqin",
+    "belning pastki qismidagi o‘tkir og‘riq",
+    "adolatsiz munosabat"
    ]
   },
   {
@@ -1059,6 +2091,18 @@
     "full of danger",
     "shorter than planned",
     "free of charge"
+   ],
+   "ru": [
+    "долгий и скучный",
+    "полный опасностей",
+    "короче, чем планировали",
+    "бесплатный"
+   ],
+   "uz": [
+    "uzoq va zerikarli",
+    "xavfga to‘la",
+    "rejadagidan qisqaroq",
+    "bepul"
    ]
   },
   {
@@ -1071,6 +2115,18 @@
     "cry loudly for help",
     "run in circles until he fell on the ground",
     "pull his friend's hair"
+   ],
+   "ru": [
+    "широко открыть рот, потому что хочется спать",
+    "громко звать на помощь",
+    "бегать по кругу, пока не упадёшь на землю",
+    "дёргать друга за волосы"
+   ],
+   "uz": [
+    "uyqusi kelib og‘zini katta ochmoq",
+    "yordam so‘rab qattiq baqirmoq",
+    "yerga yiqilguncha aylanib yugurmoq",
+    "do‘stining sochidan tortmoq"
    ]
   },
   {
@@ -1083,6 +2139,18 @@
     "dressed in your best clothes",
     "full of energy",
     "late for everything"
+   ],
+   "ru": [
+    "в плохом настроении",
+    "в своей лучшей одежде",
+    "полный сил",
+    "который везде опаздывает"
+   ],
+   "uz": [
+    "kayfiyati yomon",
+    "eng yaxshi kiyimini kiygan",
+    "kuchga to‘la",
+    "hamma joyga kechikadigan"
    ]
   },
   {
@@ -1095,6 +2163,18 @@
     "sleeping less than other people",
     "good at remembering people's names and faces",
     "interested in how things work"
+   ],
+   "ru": [
+    "который часто роняет вещи или падает",
+    "который спит меньше других людей",
+    "который хорошо запоминает имена и лица",
+    "которому интересно, как всё устроено"
+   ],
+   "uz": [
+    "ko‘p narsa tushirib yuboradigan yoki yiqiladigan",
+    "boshqa odamlardan kamroq uxlaydigan",
+    "odamlarning ismi va yuzini yaxshi eslab qoladigan",
+    "narsalar qanday ishlashiga qiziqadigan"
    ]
   },
   {
@@ -1107,6 +2187,18 @@
     "as if someone was watching me",
     "sure that I had forgotten something important",
     "too hot under my clothes"
+   ],
+   "ru": [
+    "как будто всё вокруг меня кружится",
+    "как будто за мной кто-то следит",
+    "уверенный, что забыл что-то важное",
+    "которому слишком жарко в одежде"
+   ],
+   "uz": [
+    "go‘yo atrofimda hamma narsa aylanayotgandek",
+    "go‘yo kimdir meni kuzatayotgandek",
+    "muhim narsani unutganimga ishongan",
+    "kiyim ichida juda isib ketgan"
    ]
   },
   {
@@ -1119,6 +2211,18 @@
     "dangerous but well paid",
     "planned long before",
     "needing two people"
+   ],
+   "ru": [
+    "обычный и неинтересный",
+    "опасный, но хорошо оплачиваемый",
+    "запланированный задолго",
+    "который можно сделать только вдвоём"
+   ],
+   "uz": [
+    "oddiy va qiziqarsiz",
+    "xavfli, lekin yaxshi haq to‘lanadigan",
+    "ancha oldin rejalashtirilgan",
+    "ikki kishi kerak bo‘ladigan"
    ]
   },
   {
@@ -1131,6 +2235,18 @@
     "grow bigger and turn red",
     "bend the wrong way when I tried to lift something",
     "lose all feeling"
+   ],
+   "ru": [
+    "вызывать желание почесаться",
+    "опухнуть и покраснеть",
+    "согнуться не в ту сторону, когда что-то поднимаешь",
+    "перестать что-либо чувствовать"
+   ],
+   "uz": [
+    "qashlagisi keladigan his bermoq",
+    "kattalashib, qizarib ketmoq",
+    "biror narsa ko‘targanda noto‘g‘ri tomonga bukilmoq",
+    "hech narsani sezmay qolmoq"
    ]
   },
   {
@@ -1143,6 +2259,18 @@
     "paid for by the government every year",
     "repeated every year",
     "praised by everyone"
+   ],
+   "ru": [
+    "у которого нет шансов на успех",
+    "за который каждый год платит государство",
+    "который повторяют каждый год",
+    "который все хвалят"
+   ],
+   "uz": [
+    "muvaffaqiyatga umidi yo‘q",
+    "har yili davlat pul to‘laydigan",
+    "har yili takrorlanadigan",
+    "hamma maqtaydigan"
    ]
   },
   {
@@ -1155,6 +2283,18 @@
     "with deep sadness",
     "with a group of friends",
     "with no money"
+   ],
+   "ru": [
+    "с большой скоростью",
+    "с глубокой грустью",
+    "с группой друзей",
+    "без денег"
+   ],
+   "uz": [
+    "katta tezlik bilan",
+    "chuqur qayg‘u bilan",
+    "bir guruh do‘stlar bilan",
+    "pulsiz"
    ]
   },
   {
@@ -1167,6 +2307,18 @@
     "stay the same for years",
     "be decided by the state",
     "rise a little each month"
+   ],
+   "ru": [
+    "резко и сильно упасть",
+    "годами не меняться",
+    "устанавливаться государством",
+    "понемногу расти каждый месяц"
+   ],
+   "uz": [
+    "birdan va juda ko‘p pasaymoq",
+    "yillar davomida o‘zgarmaslik",
+    "davlat tomonidan belgilanmoq",
+    "har oy ozgina ko‘tarilmoq"
    ]
   },
   {
@@ -1179,6 +2331,18 @@
     "too damaged to be repaired",
     "changed by its owner so that it could go much faster",
     "not legal to drive"
+   ],
+   "ru": [
+    "чистый и идеальный, как новый",
+    "слишком повреждённый, чтобы его чинить",
+    "переделанный хозяином, чтобы ездить намного быстрее",
+    "на котором запрещено ездить"
+   ],
+   "uz": [
+    "xuddi yangidek toza va benuqson",
+    "tuzatib bo‘lmaydigan darajada shikastlangan",
+    "ancha tezroq yurishi uchun egasi o‘zgartirgan",
+    "haydash qonunan taqiqlangan"
    ]
   },
   {
@@ -1191,6 +2355,18 @@
     "a wish to know more",
     "a hope that things will soon get better for everyone",
     "surprise mixed with joy"
+   ],
+   "ru": [
+    "чувство, что человек не заслуживает уважения",
+    "желание узнать больше",
+    "надежда, что скоро всем станет намного лучше",
+    "удивление вместе с радостью"
+   ],
+   "uz": [
+    "kimdir hurmatga loyiq emas degan his",
+    "ko‘proq bilish istagi",
+    "tez orada hamma uchun yaxshi bo‘ladi degan umid",
+    "quvonch aralash hayrat"
    ]
   },
   {
@@ -1203,6 +2379,18 @@
     "deep and very cold",
     "dirty and full of weeds",
     "larger than on the map"
+   ],
+   "ru": [
+    "тихий и спокойный",
+    "глубокий и очень холодный",
+    "грязный и заросший травой",
+    "больше, чем на карте"
+   ],
+   "uz": [
+    "sokin va osuda",
+    "chuqur va juda sovuq",
+    "iflos va o‘t bosgan",
+    "xaritadagidan kattaroq"
    ]
   },
   {
@@ -1215,6 +2403,18 @@
     "always finishing after everyone else",
     "working only for the money",
     "depending on other people's ideas"
+   ],
+   "ru": [
+    "который внимателен к каждой мелочи",
+    "который всегда заканчивает позже всех",
+    "который работает только ради денег",
+    "который зависит от чужих идей"
+   ],
+   "uz": [
+    "har bir mayda narsaga katta e’tibor beradigan",
+    "ishni doim hammadan keyin tugatadigan",
+    "faqat pul uchun ishlaydigan",
+    "boshqalarning fikriga bog‘lanib qolgan"
    ]
   },
   {
@@ -1227,6 +2427,18 @@
     "hunt for food together in a large group",
     "fight over a small space",
     "jump from one to another"
+   ],
+   "ru": [
+    "лежать и наслаждаться теплом солнца",
+    "охотиться вместе большой группой",
+    "драться за маленькое место",
+    "прыгать с одного на другой"
+   ],
+   "uz": [
+    "quyosh issig‘idan rohatlanib yotmoq",
+    "katta guruh bo‘lib birga ov qilmoq",
+    "kichkina joy uchun urishmoq",
+    "biridan ikkinchisiga sakramoq"
    ]
   },
   {
@@ -1239,6 +2451,18 @@
     "talk about it to strangers",
     "press it until it breaks",
     "store it in a cold and damp place"
+   ],
+   "ru": [
+    "глупо потратить что-то впустую",
+    "рассказывать об этом незнакомым",
+    "давить на это, пока не сломается",
+    "хранить это в холодном и сыром месте"
+   ],
+   "uz": [
+    "biror narsani bekorga sarflab yubormoq",
+    "bu haqda notanishlarga gapirmoq",
+    "singuncha bosib turmoq",
+    "uni sovuq va nam joyda uzoq saqlamoq"
    ]
   },
   {
@@ -1251,6 +2475,18 @@
     "speaking too quickly to follow",
     "using words from many languages at once",
     "nervous in front of a crowd"
+   ],
+   "ru": [
+    "который говорит ясно и красиво",
+    "который говорит слишком быстро",
+    "который смешивает слова из многих языков",
+    "который волнуется перед публикой"
+   ],
+   "uz": [
+    "aniq va chiroyli gapiradigan",
+    "tushunib bo‘lmaydigan darajada tez gapiradigan",
+    "ko‘p tillardagi so‘zlarni aralashtiradigan",
+    "odamlar oldida hayajonlanadigan"
    ]
   },
   {
@@ -1263,6 +2499,18 @@
     "report on it from a distance",
     "take part in it secretly",
     "find out who began it"
+   ],
+   "ru": [
+    "остановить это силой",
+    "сообщать об этом издалека",
+    "тайно участвовать в этом",
+    "узнать, кто это начал"
+   ],
+   "uz": [
+    "uni kuch bilan to‘xtatmoq",
+    "u haqda uzoqdan xabar bermoq",
+    "unda yashirincha qatnashmoq",
+    "uni kim boshlaganini aniqlamoq"
    ]
   },
   {
@@ -1275,6 +2523,18 @@
     "asking the same thing many times",
     "new to the job",
     "speaking for a very long time"
+   ],
+   "ru": [
+    "который наказывает мягче, чем ожидали",
+    "который много раз спрашивает одно и то же",
+    "который недавно начал работать",
+    "который очень долго говорит"
+   ],
+   "uz": [
+    "kutilganidan yengilroq jazo beradigan",
+    "bir narsani ko‘p marta so‘raydigan",
+    "ishga yangi kelgan",
+    "to‘xtamasdan juda uzoq gapiradigan"
    ]
   },
   {
@@ -1287,6 +2547,18 @@
     "often away from home",
     "respected by the whole village",
     "strict about religion"
+   ],
+   "ru": [
+    "который старается тратить очень мало",
+    "который часто уезжает из дома",
+    "которого уважает вся деревня",
+    "который строго соблюдает религию"
+   ],
+   "uz": [
+    "juda kam pul sarflashga harakat qiladigan",
+    "uydan tez-tez ketib turadigan",
+    "butun qishloq hurmat qiladigan",
+    "dinga qattiq amal qiladigan"
    ]
   },
   {
@@ -1299,6 +2571,18 @@
     "too weak to lift things",
     "unwilling to share things",
     "unlikely to arrive on time for anything"
+   ],
+   "ru": [
+    "который слишком легко верит людям",
+    "который слишком слаб, чтобы поднимать вещи",
+    "который не хочет делиться",
+    "который почти никогда не приходит вовремя"
+   ],
+   "uz": [
+    "odamlarning gapiga juda oson ishonadigan",
+    "narsa ko‘tarishga kuchi yetmaydigan",
+    "narsasini bo‘lishishni istamaydigan",
+    "hech qayerga hech qachon vaqtida kelmaydigan"
    ]
   },
   {
@@ -1311,6 +2595,18 @@
     "dream about the same place",
     "argue about small things",
     "buy things I don't need"
+   ],
+   "ru": [
+    "откладывать то, что нужно сделать",
+    "видеть во сне одно и то же место",
+    "спорить о мелочах",
+    "покупать ненужные вещи"
+   ],
+   "uz": [
+    "qilish kerak bo‘lgan ishni keyinga surmoq",
+    "tushida bir xil joyni ko‘rmoq",
+    "mayda narsalar haqida tortishmoq",
+    "kerak bo‘lmagan narsalarni sotib olmoq"
    ]
   },
   {
@@ -1323,6 +2619,18 @@
     "better than expected",
     "too long to remember",
     "the same as mine"
+   ],
+   "ru": [
+    "который уходит от вопроса",
+    "лучше, чем ожидали",
+    "слишком длинный, чтобы запомнить",
+    "такой же, как мой"
+   ],
+   "uz": [
+    "savoldan qochadigan",
+    "kutilganidan yaxshiroq",
+    "eslab qolish uchun juda uzun",
+    "meniki bilan bir xil"
    ]
   },
   {
@@ -1335,6 +2643,18 @@
     "take his place",
     "beat him in a race",
     "warn him of danger"
+   ],
+   "ru": [
+    "сделать так, чтобы он меньше злился",
+    "занять его место",
+    "обогнать его в гонке",
+    "предупредить его об опасности"
+   ],
+   "uz": [
+    "uning jahlini pasaytirmoq",
+    "uning o‘rnini egallamoq",
+    "poygada uni yutmoq",
+    "uni xavfdan ogohlantirmoq"
    ]
   },
   {
@@ -1347,6 +2667,18 @@
     "a very wide choice",
     "a complete list",
     "a rising demand"
+   ],
+   "ru": [
+    "слишком малое количество",
+    "очень большой выбор",
+    "полный список",
+    "растущий спрос"
+   ],
+   "uz": [
+    "juda kam miqdor",
+    "juda keng tanlov",
+    "to‘liq ro‘yxat",
+    "ortib borayotgan talab"
    ]
   },
   {
@@ -1359,6 +2691,18 @@
     "boast to other people",
     "feel guilty for a long time",
     "make a guess"
+   ],
+   "ru": [
+    "спорить о чём-то неважном",
+    "хвастаться перед другими",
+    "долго чувствовать вину",
+    "пытаться угадать"
+   ],
+   "uz": [
+    "muhim bo‘lmagan narsa haqida tortishmoq",
+    "boshqalar oldida maqtanmoq",
+    "uzoq vaqt o‘zini aybdor his qilmoq",
+    "taxmin qilmoq"
    ]
   },
   {
@@ -1371,6 +2715,18 @@
     "thirsty",
     "red in the face",
     "unable to taste food"
+   ],
+   "ru": [
+    "которому хочется спать",
+    "которому хочется пить",
+    "с красным лицом",
+    "который не чувствует вкуса еды"
+   ],
+   "uz": [
+    "uyqusi kelgan",
+    "chanqagan",
+    "yuzi qizargan",
+    "ovqat ta’mini sezmaydigan"
    ]
   },
   {
@@ -1383,6 +2739,18 @@
     "a small knife for fruit",
     "a cloth for drying dishes",
     "a wooden board for cutting bread"
+   ],
+   "ru": [
+    "большая глубокая ложка с длинной ручкой",
+    "маленький нож для фруктов",
+    "полотенце, которым вытирают посуду",
+    "деревянная доска, на которой режут хлеб"
+   ],
+   "uz": [
+    "uzun dastali katta chuqur qoshiq",
+    "meva uchun kichkina pichoq",
+    "idish artiladigan sochiq",
+    "ustida non kesiladigan yog‘och taxta"
    ]
   },
   {
@@ -1395,6 +2763,18 @@
     "a punishment that someone really deserved",
     "music without any words",
     "a mistake repeated many times"
+   ],
+   "ru": [
+    "приятная находка, сделанная случайно",
+    "наказание, которое человек действительно заслужил",
+    "музыка без слов",
+    "ошибка, которую повторяют много раз"
+   ],
+   "uz": [
+    "tasodifan topilgan quvonchli narsa",
+    "kishi chindan ham loyiq bo‘lgan jazo",
+    "so‘zsiz musiqa",
+    "ko‘p marta takrorlangan xato"
    ]
   },
   {
@@ -1407,6 +2787,18 @@
     "false, because she wanted to hide what she had just done",
     "wide, because she had won",
     "shy, because she didn't know us"
+   ],
+   "ru": [
+    "немного грустный, с мыслью о том, чего не получить",
+    "неискренний, чтобы скрыть то, что она только что сделала",
+    "широкий, потому что она победила",
+    "робкий, потому что она нас не знала"
+   ],
+   "uz": [
+    "erishib bo‘lmas narsani o‘ylab, biroz g‘amgin",
+    "hozirgina qilgan ishini yashirish uchun soxta",
+    "yutgani uchun keng",
+    "bizni tanimagani uchun tortinchoq"
    ]
   },
   {
@@ -1419,6 +2811,18 @@
     "bring it to an end",
     "show it to more people",
     "make it cheaper to solve"
+   ],
+   "ru": [
+    "сделать так, чтобы это было труднее понять",
+    "закончить это",
+    "показать это большему числу людей",
+    "сделать решение этой проблемы дешевле"
+   ],
+   "uz": [
+    "uni tushunishni qiyinlashtirmoq",
+    "uni tugatmoq",
+    "uni ko‘proq odamga ko‘rsatmoq",
+    "uni hal qilishni arzonlashtirmoq"
    ]
   },
   {
@@ -1431,6 +2835,18 @@
     "thin and in poor health",
     "too young for the job",
     "unwilling to talk about himself"
+   ],
+   "ru": [
+    "грубый и невоспитанный",
+    "худой и нездоровый",
+    "слишком молодой для этой работы",
+    "который не хочет говорить о себе"
+   ],
+   "uz": [
+    "qo‘pol va tarbiyasiz",
+    "ozg‘in va sog‘lig‘i yomon",
+    "bu ish uchun juda yosh",
+    "o‘zi haqida gapirishni istamaydigan"
    ]
   },
   {
@@ -1443,6 +2859,18 @@
     "rich but not willing to show it",
     "unable to walk without help",
     "full of amusing stories"
+   ],
+   "ru": [
+    "злой и постоянно спорящий",
+    "богатый, но не показывающий этого",
+    "который не может ходить без помощи",
+    "который знает много смешных историй"
+   ],
+   "uz": [
+    "jahldor va doim janjallashadigan",
+    "boy, lekin buni ko‘rsatmaydigan",
+    "yordamsiz yura olmaydigan",
+    "juda ko‘p kulgili hikoya biladigan"
    ]
   },
   {
@@ -1455,6 +2883,18 @@
     "long and angry",
     "sad and final",
     "clear and direct"
+   ],
+   "ru": [
+    "быстрый и тайный",
+    "долгий и сердитый",
+    "грустный и последний",
+    "ясный и прямой"
+   ],
+   "uz": [
+    "tez va yashirin",
+    "uzoq va jahldor",
+    "g‘amgin va so‘nggi",
+    "aniq va ochiq"
    ]
   }
  ]
