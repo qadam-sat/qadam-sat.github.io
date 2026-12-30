@@ -22,7 +22,7 @@ Versions before 2.1 were numbered afterwards from the project history.
 
 ## 2.25.0 (2026-12-30)
 
-- **How many English words do you know?** A new 5-minute test in Qadam English. It estimates your word count and shows your step, from A1 to C2+. You also get a list of the words you missed. You can switch the meanings between English, Russian and Uzbek at any time. After the test, each missed word comes with its translation and a clear example.
+- **How many English words do you know?** A new 5-minute test in Qadam English. It estimates your word count and shows your step, from A1 to C2+. You also get a list of the words you missed. You can switch the meanings between English, Russian and Uzbek at any time. After the test, each missed word comes with its translation and a clear example. Tap the speaker to hear any word.
 
 ### Teacher
 

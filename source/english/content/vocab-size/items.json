@@ -21,6 +21,7 @@
    "id": "friend",
    "pos": "noun",
    "rank": 171,
+   "ipa": "frend",
    "sentence": "She is my **friend**.",
    "options": [
     "a person you know and like",
@@ -50,6 +51,7 @@
    "id": "money",
    "pos": "noun",
    "rank": 201,
+   "ipa": "ˈmʌni",
    "sentence": "I need some **money**.",
    "options": [
     "what you use to pay for things",
@@ -79,6 +81,7 @@
    "id": "night",
    "pos": "noun",
    "rank": 203,
+   "ipa": "naɪt",
    "sentence": "It was a long **night**.",
    "options": [
     "the time when it is dark",
@@ -108,6 +111,7 @@
    "id": "small",
    "pos": "adjective",
    "rank": 231,
+   "ipa": "smɔːl",
    "sentence": "It is **small**.",
    "options": [
     "not big",
@@ -137,6 +141,7 @@
    "id": "early",
    "pos": "adjective",
    "rank": 249,
+   "ipa": "ˈɜːli",
    "sentence": "He was **early**.",
    "options": [
     "before the usual time",
@@ -166,6 +171,7 @@
    "id": "water",
    "pos": "noun",
    "rank": 260,
+   "ipa": "ˈwɔːtə",
    "sentence": "There is some **water** here.",
    "options": [
     "what you drink when you are thirsty",
@@ -195,6 +201,7 @@
    "id": "write",
    "pos": "verb",
    "rank": 261,
+   "ipa": "raɪt",
    "sentence": "Please **write** it.",
    "options": [
     "put words on paper",
@@ -224,6 +231,7 @@
    "id": "buy",
    "pos": "verb",
    "rank": 270,
+   "ipa": "baɪ",
    "sentence": "I want to **buy** it.",
    "options": [
     "give money and get something",
@@ -253,6 +261,7 @@
    "id": "sell",
    "pos": "verb",
    "rank": 377,
+   "ipa": "sel",
    "sentence": "They **sell** old books.",
    "options": [
     "give something to someone for money",
@@ -282,6 +291,7 @@
    "id": "eat",
    "pos": "verb",
    "rank": 398,
+   "ipa": "iːt",
    "sentence": "They **eat** at six.",
    "options": [
     "put food in your mouth",
@@ -311,6 +321,7 @@
    "id": "forget",
    "pos": "verb",
    "rank": 529,
+   "ipa": "fəˈɡet",
    "sentence": "Don't **forget** her name.",
    "options": [
     "stop having something in your mind",
@@ -340,6 +351,7 @@
    "id": "choose",
    "pos": "verb",
    "rank": 552,
+   "ipa": "tʃuːz",
    "sentence": "You can **choose** now.",
    "options": [
     "decide which one you want",
@@ -369,6 +381,7 @@
    "id": "wife",
    "pos": "noun",
    "rank": 553,
+   "ipa": "waɪf",
    "sentence": "I met his **wife**.",
    "options": [
     "the woman he is married to",
@@ -398,6 +411,7 @@
    "id": "door",
    "pos": "noun",
    "rank": 645,
+   "ipa": "dɔː",
    "sentence": "Look at the **door**.",
    "options": [
     "the part you open to go into a room",
@@ -427,6 +441,7 @@
    "id": "clean",
    "pos": "adjective",
    "rank": 715,
+   "ipa": "kliːn",
    "sentence": "The room is **clean**.",
    "options": [
     "not dirty",
@@ -456,6 +471,7 @@
    "id": "dream",
    "pos": "noun",
    "rank": 724,
+   "ipa": "driːm",
    "sentence": "I had a strange **dream**.",
    "options": [
     "pictures and stories in your mind while you sleep",
@@ -485,6 +501,7 @@
    "id": "tree",
    "pos": "noun",
    "rank": 842,
+   "ipa": "triː",
    "sentence": "We stopped near a **tree**.",
    "options": [
     "a tall plant with leaves",
@@ -514,6 +531,7 @@
    "id": "reveal",
    "pos": "verb",
    "rank": 965,
+   "ipa": "rɪˈviːl",
    "sentence": "He didn't **reveal** the name.",
    "options": [
     "let people know something secret",
@@ -543,6 +561,7 @@
    "id": "heavy",
    "pos": "adjective",
    "rank": 985,
+   "ipa": "ˈhevi",
    "sentence": "This one is **heavy**.",
    "options": [
     "difficult to lift",
@@ -572,6 +591,7 @@
    "id": "earn",
    "pos": "verb",
    "rank": 1126,
+   "ipa": "ɜːn",
    "sentence": "How much does she **earn**?",
    "options": [
     "get money for work",
@@ -601,6 +621,7 @@
    "id": "winter",
    "pos": "noun",
    "rank": 1169,
+   "ipa": "ˈwɪntə",
    "sentence": "I don't like **winter**.",
    "options": [
     "the coldest part of the year",
@@ -630,6 +651,7 @@
    "id": "weather",
    "pos": "noun",
    "rank": 1229,
+   "ipa": "ˈweðə",
    "sentence": "What was the **weather** like?",
    "options": [
     "sun, rain, wind or snow",
@@ -659,6 +681,7 @@
    "id": "sick",
    "pos": "adjective",
    "rank": 1233,
+   "ipa": "sɪk",
    "sentence": "Two of the children were **sick**.",
    "options": [
     "not well",
@@ -688,6 +711,7 @@
    "id": "advice",
    "pos": "noun",
    "rank": 1238,
+   "ipa": "ədˈvaɪs",
    "sentence": "She gave me some **advice**.",
    "options": [
     "words to help you decide what to do",
@@ -717,6 +741,7 @@
    "id": "bridge",
    "pos": "noun",
    "rank": 1279,
+   "ipa": "brɪdʒ",
    "sentence": "Wait for me at the **bridge**.",
    "options": [
     "something you use to cross a river",
@@ -746,6 +771,7 @@
    "id": "invite",
    "pos": "verb",
    "rank": 1393,
+   "ipa": "ɪnˈvaɪt",
    "sentence": "We should **invite** them.",
    "options": [
     "ask someone to come",
@@ -775,6 +801,7 @@
    "id": "threat",
    "pos": "noun",
    "rank": 1534,
+   "ipa": "θret",
    "sentence": "It was a serious **threat**.",
    "options": [
     "a sign that something bad may happen",
@@ -804,6 +831,7 @@
    "id": "ancient",
    "pos": "adjective",
    "rank": 1726,
+   "ipa": "ˈeɪnʃənt",
    "sentence": "The city is **ancient**.",
    "options": [
     "very old, from long ago",
@@ -833,6 +861,7 @@
    "id": "quiet",
    "pos": "adjective",
    "rank": 1759,
+   "ipa": "ˈkwaɪət",
    "sentence": "It is very **quiet** here.",
    "options": [
     "with little or no noise",
@@ -862,6 +891,7 @@
    "id": "kitchen",
    "pos": "noun",
    "rank": 1771,
+   "ipa": "ˈkɪtʃɪn",
    "sentence": "He is in the **kitchen**.",
    "options": [
     "the room where you cook",
@@ -891,6 +921,7 @@
    "id": "repair",
    "pos": "verb",
    "rank": 1772,
+   "ipa": "rɪˈpeə",
    "sentence": "He can **repair** it.",
    "options": [
     "make something broken work again",
@@ -920,6 +951,7 @@
    "id": "angry",
    "pos": "adjective",
    "rank": 1794,
+   "ipa": "ˈæŋɡri",
    "sentence": "My father was **angry**.",
    "options": [
     "feeling that you want to shout at someone",
@@ -949,6 +981,7 @@
    "id": "empty",
    "pos": "adjective",
    "rank": 1894,
+   "ipa": "ˈempti",
    "sentence": "The bottle was **empty**.",
    "options": [
     "with nothing inside",
@@ -978,6 +1011,7 @@
    "id": "neighbour",
    "pos": "noun",
    "rank": 2081,
+   "ipa": "ˈneɪbə",
    "sentence": "I spoke to our **neighbour**.",
    "options": [
     "a person who lives near you",
@@ -1007,6 +1041,7 @@
    "id": "pursue",
    "pos": "verb",
    "rank": 2145,
+   "ipa": "pəˈsjuː",
    "sentence": "She wants to **pursue** it.",
    "options": [
     "try to reach or achieve something",
@@ -1036,6 +1071,7 @@
    "id": "narrow",
    "pos": "adjective",
    "rank": 2333,
+   "ipa": "ˈnærəʊ",
    "sentence": "The road is **narrow**.",
    "options": [
     "not wide",
@@ -1065,6 +1101,7 @@
    "id": "butter",
    "pos": "noun",
    "rank": 2673,
+   "ipa": "ˈbʌtə",
    "sentence": "Is there any **butter**?",
    "options": [
     "a yellow food made from milk",
@@ -1094,6 +1131,7 @@
    "id": "sweep",
    "pos": "verb",
    "rank": 2686,
+   "ipa": "swiːp",
    "sentence": "I have to **sweep** the floor.",
    "options": [
     "clean it with a brush",
@@ -1123,6 +1161,7 @@
    "id": "fold",
    "pos": "verb",
    "rank": 2749,
+   "ipa": "fəʊld",
    "sentence": "You should **fold** it first.",
    "options": [
     "bend one part over another",
@@ -1152,6 +1191,7 @@
    "id": "borrow",
    "pos": "verb",
    "rank": 2824,
+   "ipa": "ˈbɒrəʊ",
    "sentence": "Can I **borrow** this?",
    "options": [
     "take something and give it back later",
@@ -1181,6 +1221,7 @@
    "id": "lend",
    "pos": "verb",
    "rank": 2887,
+   "ipa": "lend",
    "sentence": "He didn't **lend** it to me.",
    "options": [
     "let someone use something for a time",
@@ -1210,6 +1251,7 @@
    "id": "grateful",
    "pos": "adjective",
    "rank": 2996,
+   "ipa": "ˈɡreɪtfəl",
    "sentence": "We are very **grateful**.",
    "options": [
     "feeling thanks",
@@ -1239,6 +1281,7 @@
    "id": "throat",
    "pos": "noun",
    "rank": 3001,
+   "ipa": "θrəʊt",
    "sentence": "There is something wrong with my **throat**.",
    "options": [
     "the part inside your neck where food goes down",
@@ -1268,6 +1311,7 @@
    "id": "harvest",
    "pos": "noun",
    "rank": 3302,
+   "ipa": "ˈhɑːvɪst",
    "sentence": "It was a good **harvest**.",
    "options": [
     "crops gathered from the fields",
@@ -1297,6 +1341,7 @@
    "id": "lazy",
    "pos": "adjective",
    "rank": 3403,
+   "ipa": "ˈleɪzi",
    "sentence": "My cousin is **lazy**.",
    "options": [
     "not wanting to work",
@@ -1326,6 +1371,7 @@
    "id": "jealous",
    "pos": "adjective",
    "rank": 3467,
+   "ipa": "ˈdʒeləs",
    "sentence": "Her sister was **jealous**.",
    "options": [
     "unhappy because someone has what you want",
@@ -1355,6 +1401,7 @@
    "id": "blanket",
    "pos": "noun",
    "rank": 3535,
+   "ipa": "ˈblæŋkɪt",
    "sentence": "Give her a **blanket**.",
    "options": [
     "a thick cover that keeps you warm",
@@ -1384,6 +1431,7 @@
    "id": "hurry",
    "pos": "verb",
    "rank": 3639,
+   "ipa": "ˈhʌri",
    "sentence": "You don't have to **hurry**.",
    "options": [
     "do something quickly",
@@ -1413,6 +1461,7 @@
    "id": "beard",
    "pos": "noun",
    "rank": 3664,
+   "ipa": "bɪəd",
    "sentence": "He has a **beard**.",
    "options": [
     "hair on the lower part of a man's face",
@@ -1442,6 +1491,7 @@
    "id": "generous",
    "pos": "adjective",
    "rank": 3671,
+   "ipa": "ˈdʒenərəs",
    "sentence": "He is a **generous** man.",
    "options": [
     "happy to give to others",
@@ -1471,6 +1521,7 @@
    "id": "swallow",
    "pos": "verb",
    "rank": 3696,
+   "ipa": "ˈswɒləʊ",
    "sentence": "It was hard to **swallow**.",
    "options": [
     "make food go down from your mouth",
@@ -1500,6 +1551,7 @@
    "id": "deadline",
    "pos": "noun",
    "rank": 3704,
+   "ipa": "ˈdedlaɪn",
    "sentence": "What is the **deadline**?",
    "options": [
     "the latest time to finish something",
@@ -1529,6 +1581,7 @@
    "id": "sibling",
    "pos": "noun",
    "rank": 3764,
+   "ipa": "ˈsɪblɪŋ",
    "sentence": "Do you have a **sibling**?",
    "options": [
     "a brother or sister",
@@ -1558,6 +1611,7 @@
    "id": "shy",
    "pos": "adjective",
    "rank": 3810,
+   "ipa": "ʃaɪ",
    "sentence": "He is a **shy** boy.",
    "options": [
     "nervous about talking to people",
@@ -1587,6 +1641,7 @@
    "id": "whisper",
    "pos": "verb",
    "rank": 3875,
+   "ipa": "ˈwɪspə",
    "sentence": "Why did you **whisper**?",
    "options": [
     "speak very quietly",
@@ -1616,6 +1671,7 @@
    "id": "thief",
    "pos": "noun",
    "rank": 3919,
+   "ipa": "θiːf",
    "sentence": "They saw the **thief**.",
    "options": [
     "a person who steals",
@@ -1645,6 +1701,7 @@
    "id": "plead",
    "pos": "verb",
    "rank": 3935,
+   "ipa": "pliːd",
    "sentence": "I heard her **plead** with them.",
    "options": [
     "ask in a strong and emotional way",
@@ -1674,6 +1731,7 @@
    "id": "ankle",
    "pos": "noun",
    "rank": 4265,
+   "ipa": "ˈæŋkəl",
    "sentence": "She touched her **ankle**.",
    "options": [
     "the part between the foot and the leg",
@@ -1703,6 +1761,7 @@
    "id": "ladder",
    "pos": "noun",
    "rank": 4273,
+   "ipa": "ˈlædə",
    "sentence": "He asked for a **ladder**.",
    "options": [
     "two long poles with steps for climbing",
@@ -1732,6 +1791,7 @@
    "id": "pillow",
    "pos": "noun",
    "rank": 4309,
+   "ipa": "ˈpɪləʊ",
    "sentence": "Where is my **pillow**?",
    "options": [
     "something soft for your head in bed",
@@ -1761,6 +1821,7 @@
    "id": "nephew",
    "pos": "noun",
    "rank": 4345,
+   "ipa": "ˈnefjuː",
    "sentence": "This is my **nephew**.",
    "options": [
     "your brother's or sister's son",
@@ -1790,6 +1851,7 @@
    "id": "thrive",
    "pos": "verb",
    "rank": 4410,
+   "ipa": "θraɪv",
    "sentence": "These plants **thrive** here.",
    "options": [
     "grow very well",
@@ -1819,6 +1881,7 @@
    "id": "shortage",
    "pos": "noun",
    "rank": 4520,
+   "ipa": "ˈʃɔːtɪdʒ",
    "sentence": "There is a **shortage** of teachers.",
    "options": [
     "not enough of something",
@@ -1848,6 +1911,7 @@
    "id": "stumble",
    "pos": "verb",
    "rank": 4695,
+   "ipa": "ˈstʌmbəl",
    "sentence": "I saw him **stumble**.",
    "options": [
     "almost fall while walking",
@@ -1877,6 +1941,7 @@
    "id": "conceal",
    "pos": "verb",
    "rank": 4762,
+   "ipa": "kənˈsiːl",
    "sentence": "He tried to **conceal** it.",
    "options": [
     "hide something",
@@ -1906,6 +1971,7 @@
    "id": "spoon",
    "pos": "noun",
    "rank": 4860,
+   "ipa": "spuːn",
    "sentence": "I need a **spoon**.",
    "options": [
     "a tool you use to eat soup",
@@ -1935,6 +2001,7 @@
    "id": "envelope",
    "pos": "noun",
    "rank": 5000,
+   "ipa": "ˈenvələʊp",
    "sentence": "Where did you put the **envelope**?",
    "options": [
     "a paper cover for a letter",
@@ -1964,6 +2031,7 @@
    "id": "thorough",
    "pos": "adjective",
    "rank": 5038,
+   "ipa": "ˈθʌrə",
    "sentence": "It was a **thorough** check.",
    "options": [
     "careful and complete",
@@ -1993,6 +2061,7 @@
    "id": "drought",
    "pos": "noun",
    "rank": 5147,
+   "ipa": "draʊt",
    "sentence": "The **drought** lasted two years.",
    "options": [
     "a long time without rain",
@@ -2022,6 +2091,7 @@
    "id": "blunt",
    "pos": "adjective",
    "rank": 5243,
+   "ipa": "blʌnt",
    "sentence": "The knife is **blunt**.",
    "options": [
     "not sharp",
@@ -2051,6 +2121,7 @@
    "id": "abolish",
    "pos": "verb",
    "rank": 5246,
+   "ipa": "əˈbɒlɪʃ",
    "sentence": "They voted to **abolish** it.",
    "options": [
     "officially end a law or system",
@@ -2080,6 +2151,7 @@
    "id": "rubbish",
    "pos": "noun",
    "rank": 5662,
+   "ipa": "ˈrʌbɪʃ",
    "sentence": "Who left this **rubbish** here?",
    "options": [
     "things that people throw away",
@@ -2109,6 +2181,7 @@
    "id": "weep",
    "pos": "verb",
    "rank": 5722,
+   "ipa": "wiːp",
    "sentence": "He began to **weep**.",
    "options": [
     "cry",
@@ -2138,6 +2211,7 @@
    "id": "fragile",
    "pos": "adjective",
    "rank": 5731,
+   "ipa": "ˈfrædʒaɪl",
    "sentence": "Be careful, it's **fragile**.",
    "options": [
     "easy to break",
@@ -2167,6 +2241,7 @@
    "id": "commute",
    "pos": "verb",
    "rank": 5891,
+   "ipa": "kəˈmjuːt",
    "sentence": "I **commute** by train.",
    "options": [
     "travel to work regularly",
@@ -2196,6 +2271,7 @@
    "id": "reluctant",
    "pos": "adjective",
    "rank": 6083,
+   "ipa": "rɪˈlʌktənt",
    "sentence": "She was **reluctant** to speak.",
    "options": [
     "not really wanting to do it",
@@ -2225,6 +2301,7 @@
    "id": "stubborn",
    "pos": "adjective",
    "rank": 6461,
+   "ipa": "ˈstʌbən",
    "sentence": "My uncle is **stubborn**.",
    "options": [
     "refusing to change his mind",
@@ -2254,6 +2331,7 @@
    "id": "greedy",
    "pos": "adjective",
    "rank": 6532,
+   "ipa": "ˈɡriːdi",
    "sentence": "He has always been **greedy**.",
    "options": [
     "wanting more than he needs",
@@ -2283,6 +2361,7 @@
    "id": "ripe",
    "pos": "adjective",
    "rank": 7175,
+   "ipa": "raɪp",
    "sentence": "These are not **ripe**.",
    "options": [
     "ready to be picked and eaten",
@@ -2312,6 +2391,7 @@
    "id": "obsolete",
    "pos": "adjective",
    "rank": 7359,
+   "ipa": "ˈɒbsəliːt",
    "sentence": "This machine is **obsolete**.",
    "options": [
     "no longer used because there is something newer",
@@ -2341,6 +2421,7 @@
    "id": "deter",
    "pos": "verb",
    "rank": 7384,
+   "ipa": "dɪˈtɜː",
    "sentence": "This will **deter** visitors.",
    "options": [
     "make people less likely to do something",
@@ -2370,6 +2451,7 @@
    "id": "scarce",
    "pos": "adjective",
    "rank": 7565,
+   "ipa": "skeəs",
    "sentence": "Fresh fruit was **scarce**.",
    "options": [
     "hard to find because there was little of it",
@@ -2399,6 +2481,7 @@
    "id": "limp",
    "pos": "verb",
    "rank": 7620,
+   "ipa": "lɪmp",
    "sentence": "I noticed him **limp**.",
    "options": [
     "walk with difficulty because of a hurt leg",
@@ -2428,6 +2511,7 @@
    "id": "wary",
    "pos": "adjective",
    "rank": 8046,
+   "ipa": "ˈweəri",
    "sentence": "They were **wary** of him.",
    "options": [
     "careful because he might be a danger",
@@ -2457,6 +2541,7 @@
    "id": "mend",
    "pos": "verb",
    "rank": 8157,
+   "ipa": "mend",
    "sentence": "Can you **mend** this?",
    "options": [
     "fix something that is damaged",
@@ -2486,6 +2571,7 @@
    "id": "nausea",
    "pos": "noun",
    "rank": 8325,
+   "ipa": "ˈnɔːziə",
    "sentence": "She complained of **nausea**.",
    "options": [
     "a feeling that you are going to be sick",
@@ -2515,6 +2601,7 @@
    "id": "tedious",
    "pos": "adjective",
    "rank": 8721,
+   "ipa": "ˈtiːdiəs",
    "sentence": "The journey was **tedious**.",
    "options": [
     "long and boring",
@@ -2544,6 +2631,7 @@
    "id": "yawn",
    "pos": "verb",
    "rank": 8983,
+   "ipa": "jɔːn",
    "sentence": "The boy started to **yawn**.",
    "options": [
     "open his mouth wide because he was tired",
@@ -2573,6 +2661,7 @@
    "id": "grumpy",
    "pos": "adjective",
    "rank": 8997,
+   "ipa": "ˈɡrʌmpi",
    "sentence": "Why are you so **grumpy** today?",
    "options": [
     "in a bad mood",
@@ -2602,6 +2691,7 @@
    "id": "clumsy",
    "pos": "adjective",
    "rank": 9282,
+   "ipa": "ˈklʌmzi",
    "sentence": "I've always been **clumsy**.",
    "options": [
     "often dropping things or falling over",
@@ -2631,6 +2721,7 @@
    "id": "dizzy",
    "pos": "adjective",
    "rank": 9400,
+   "ipa": "ˈdɪzi",
    "sentence": "I suddenly felt **dizzy**.",
    "options": [
     "as if everything was turning around me",
@@ -2660,6 +2751,7 @@
    "id": "mundane",
    "pos": "adjective",
    "rank": 9416,
+   "ipa": "mʌnˈdeɪn",
    "sentence": "It was a **mundane** task.",
    "options": [
     "ordinary and not interesting",
@@ -2689,6 +2781,7 @@
    "id": "itch",
    "pos": "verb",
    "rank": 9534,
+   "ipa": "ɪtʃ",
    "sentence": "My arm began to **itch**.",
    "options": [
     "have a feeling that made me want to scratch it",
@@ -2718,6 +2811,7 @@
    "id": "futile",
    "pos": "adjective",
    "rank": 9815,
+   "ipa": "ˈfjuːtaɪl",
    "sentence": "Their efforts were **futile**.",
    "options": [
     "having no chance of success",
@@ -2747,6 +2841,7 @@
    "id": "haste",
    "pos": "noun",
    "rank": 10013,
+   "ipa": "heɪst",
    "sentence": "She left in **haste**.",
    "options": [
     "with great speed",
@@ -2776,6 +2871,7 @@
    "id": "plummet",
    "pos": "verb",
    "rank": 10186,
+   "ipa": "ˈplʌmɪt",
    "sentence": "Prices may **plummet**.",
    "options": [
     "fall suddenly and by a lot",
@@ -2805,6 +2901,7 @@
    "id": "pristine",
    "pos": "adjective",
    "rank": 10456,
+   "ipa": "ˈprɪstiːn",
    "sentence": "The car was in **pristine** condition.",
    "options": [
     "as clean and perfect as when it was new",
@@ -2834,6 +2931,7 @@
    "id": "scorn",
    "pos": "noun",
    "rank": 10535,
+   "ipa": "skɔːn",
    "sentence": "He looked at us with **scorn**.",
    "options": [
     "a feeling that someone deserves no respect",
@@ -2863,6 +2961,7 @@
    "id": "serene",
    "pos": "adjective",
    "rank": 11097,
+   "ipa": "səˈriːn",
    "sentence": "The lake looked **serene**.",
    "options": [
     "calm and peaceful",
@@ -2892,6 +2991,7 @@
    "id": "meticulous",
    "pos": "adjective",
    "rank": 11427,
+   "ipa": "məˈtɪkjələs",
    "sentence": "He is **meticulous** in his work.",
    "options": [
     "giving great attention to every detail",
@@ -2921,6 +3021,7 @@
    "id": "bask",
    "pos": "verb",
    "rank": 11466,
+   "ipa": "bɑːsk",
    "sentence": "We watched them **bask** on the rocks.",
    "options": [
     "lie and enjoy the warmth of the sun",
@@ -2950,6 +3051,7 @@
    "id": "squander",
    "pos": "verb",
    "rank": 11698,
+   "ipa": "ˈskwɒndə",
    "sentence": "Don't **squander** it.",
    "options": [
     "waste something in a foolish way",
@@ -2979,6 +3081,7 @@
    "id": "eloquent",
    "pos": "adjective",
    "rank": 11737,
+   "ipa": "ˈeləkwənt",
    "sentence": "She is an **eloquent** speaker.",
    "options": [
     "using language clearly and beautifully",
@@ -3008,6 +3111,7 @@
    "id": "quell",
    "pos": "verb",
    "rank": 12061,
+   "ipa": "kwel",
    "sentence": "The army was sent to **quell** the riot.",
    "options": [
     "put an end to it by force",
@@ -3037,6 +3141,7 @@
    "id": "lenient",
    "pos": "adjective",
    "rank": 12621,
+   "ipa": "ˈliːniənt",
    "sentence": "The judge was **lenient**.",
    "options": [
     "giving a lighter punishment than expected",
@@ -3066,6 +3171,7 @@
    "id": "frugal",
    "pos": "adjective",
    "rank": 12817,
+   "ipa": "ˈfruːɡəl",
    "sentence": "My grandparents were **frugal**.",
    "options": [
     "careful to spend very little",
@@ -3095,6 +3201,7 @@
    "id": "gullible",
    "pos": "adjective",
    "rank": 12947,
+   "ipa": "ˈɡʌləbəl",
    "sentence": "He is rather **gullible**.",
    "options": [
     "too ready to believe what people say",
@@ -3124,6 +3231,7 @@
    "id": "procrastinate",
    "pos": "verb",
    "rank": 13511,
+   "ipa": "prəˈkræstɪneɪt",
    "sentence": "I often **procrastinate**.",
    "options": [
     "delay doing something I should do",
@@ -3153,6 +3261,7 @@
    "id": "evasive",
    "pos": "adjective",
    "rank": 13659,
+   "ipa": "ɪˈveɪsɪv",
    "sentence": "His answer was **evasive**.",
    "options": [
     "avoiding the question",
@@ -3182,6 +3291,7 @@
    "id": "placate",
    "pos": "verb",
    "rank": 14944,
+   "ipa": "pləˈkeɪt",
    "sentence": "She tried to **placate** him.",
    "options": [
     "make him less angry",
@@ -3211,6 +3321,7 @@
    "id": "dearth",
    "pos": "noun",
    "rank": 15108,
+   "ipa": "dɜːθ",
    "sentence": "There is a **dearth** of good books on this.",
    "options": [
     "too small a number",
@@ -3240,6 +3351,7 @@
    "id": "quibble",
    "pos": "verb",
    "rank": 15567,
+   "ipa": "ˈkwɪbəl",
    "sentence": "Let's not **quibble** about it.",
    "options": [
     "argue over something unimportant",
@@ -3269,6 +3381,7 @@
    "id": "drowsy",
    "pos": "adjective",
    "rank": 16283,
+   "ipa": "ˈdraʊzi",
    "sentence": "The medicine made me **drowsy**.",
    "options": [
     "sleepy",
@@ -3298,6 +3411,7 @@
    "id": "ladle",
    "pos": "noun",
    "rank": 17037,
+   "ipa": "ˈleɪdəl",
    "sentence": "Pass me the **ladle**.",
    "options": [
     "a large deep spoon with a long handle",
@@ -3327,6 +3441,7 @@
    "id": "serendipity",
    "pos": "noun",
    "rank": 17225,
+   "ipa": "ˌserənˈdɪpəti",
    "sentence": "It was pure **serendipity**.",
    "options": [
     "a happy discovery made by chance",
@@ -3356,6 +3471,7 @@
    "id": "wistful",
    "pos": "adjective",
    "rank": 17539,
+   "ipa": "ˈwɪstfəl",
    "sentence": "She gave a **wistful** smile.",
    "options": [
     "a little sad, thinking of something she couldn't have",
@@ -3385,6 +3501,7 @@
    "id": "obfuscate",
    "pos": "verb",
    "rank": 19408,
+   "ipa": "ˈɒbfʌskeɪt",
    "sentence": "This will only **obfuscate** the issue.",
    "options": [
     "make it harder to understand",
@@ -3414,6 +3531,7 @@
    "id": "uncouth",
    "pos": "adjective",
    "rank": 19591,
+   "ipa": "ʌnˈkuːθ",
    "sentence": "I found him **uncouth**.",
    "options": [
     "rude and without good manners",
@@ -3443,6 +3561,7 @@
    "id": "cantankerous",
    "pos": "adjective",
    "rank": 21098,
+   "ipa": "kænˈtæŋkərəs",
    "sentence": "He was a **cantankerous** old man.",
    "options": [
     "bad-tempered and always arguing",
@@ -3472,6 +3591,7 @@
    "id": "surreptitious",
    "pos": "adjective",
    "rank": 21611,
+   "ipa": "ˌsʌrəpˈtɪʃəs",
    "sentence": "He took a **surreptitious** look.",
    "options": [
     "quick and secret",

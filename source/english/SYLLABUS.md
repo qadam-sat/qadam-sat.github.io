@@ -207,6 +207,7 @@ Each pull request gets the same checks as before: the build passes, every lesson
 
 `content/vocab-size/items.json` holds 120 words. Each has its `rank` (1 = the most common word in English), a sentence that doesn't give the meaning away, and four meanings with the **right one first** (the page shuffles them). `ru` and `uz` are the same four meanings in Russian and Uzbek, in the same order; the student can switch language on every screen of the test. `tr` (Russian, Uzbek) and `example`, a sentence that makes the meaning clear, are shown after the test for missed words; keep `sentence` neutral, or students can guess from it. A test asks 36 of them, chosen near the student's level, and works out how many words the student probably knows. A second test uses different words where it can.
 
+- `ipa` is the British pronunciation. Recordings are in `../../english/audio/<word>.mp3`, made with `record-words.mjs`; the build stops if a word has none.
 - Ranks count base words (*go, goes, went* = one word). They come from the wordfreq word lists, with names and inflected forms folded in by a script, so they are approximate.
 - `steps` says from how many words each step starts. A2 and B1 follow Milton and Alexiou's vocabulary sizes; B2 to C2 follow Paul Nation's suggested sizes. The other steps are placed between them. Researchers don't agree on exact numbers, so treat a step as a guide.
 - The result never changes a student's course level.

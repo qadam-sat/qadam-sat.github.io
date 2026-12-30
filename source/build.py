@@ -226,6 +226,10 @@ def ge_vocab_size(src, dst):
         assert isinstance(it.get('sentence'), str) and '**' + it['id'] + '**' in it['sentence'], iw + ': "sentence" must contain the word in **bold**'
         assert isinstance(it.get('tr'), list) and len(it['tr']) == 2 and all(isinstance(x, str) and x for x in it['tr']), iw + ': "tr" needs the Russian and the Uzbek translation'
         assert isinstance(it.get('example'), str) and '**' in it['example'], iw + ': needs an "example" with the word in **bold**'
+        assert isinstance(it.get('ipa'), str) and it['ipa'], iw + ': needs "ipa", how to say it'
+        mp3 = os.path.join(root, 'english', 'audio', it['id'] + '.mp3')
+        assert os.path.exists(mp3), iw + ': has no recording (see english/record-words.mjs)'
+        it['au'] = hashlib.md5(open(mp3, 'rb').read()).hexdigest()[:8]  # the recording's version, for its address
         for k in long1:
             o = it.get(k)
             assert isinstance(o, list) and len(o) == 4 and len(set(o)) == 4 and all(isinstance(x, str) and x for x in o), iw + ': "' + k + '" needs 4 different meanings, the right one first'

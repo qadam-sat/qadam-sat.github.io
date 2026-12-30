@@ -113,8 +113,10 @@ textarea.field{min-height:200px;resize:vertical;font-family:var(--f-read);font-s
 .eroster tr.click{cursor:pointer}.eroster tr.click:hover td,.eroster tr.click:focus td{background:var(--sunk)}
 .eroster tr.det td{white-space:normal;background:var(--sunk)}
 /* how many words: twelve steps */
-.vsword{margin:0;font-family:var(--f-disp);font-size:34px;font-weight:800;line-height:1.1}.vsword small{font-family:var(--f-ui);font-size:15px;font-weight:600;color:var(--muted);margin-left:8px}
+.vsword{margin:0;font-family:var(--f-disp);font-size:32px;font-weight:800;line-height:1.1}.vsrow{display:flex;align-items:center;gap:12px}.vsrow small{font-size:15px;color:var(--muted)}
 .vlang{display:flex;flex-wrap:wrap;gap:8px}.vlang>b{width:100%;font-size:15px}.vlang .btn{flex:1 1 0;padding-left:6px;padding-right:6px;text-transform:none;letter-spacing:0}
+.vsay{display:flex;align-items:center;gap:10px;font-size:17px;color:var(--muted)}.wlist .vsay{margin:6px 0 2px;font-size:15px}
+.saybtn{flex:none;width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:var(--surface);color:var(--cobalt);display:grid;place-items:center;cursor:pointer}.saybtn svg{width:22px;height:22px}.saybtn.bad{color:var(--muted);opacity:.6}
 .wlist .vtr{font-size:17px;font-weight:700;color:var(--cobalt);display:flex;flex-wrap:wrap;gap:2px 14px}.vtr small{font-size:11px;letter-spacing:.04em;color:var(--muted)}
 .vsteps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px;width:100%}
 .vsteps li{display:grid;grid-template-columns:44px minmax(0,1fr) 72px;gap:8px;align-items:center;font-size:14px;color:var(--muted)}
@@ -162,6 +164,7 @@ const I = {
   cls:'<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.8-3.4 3.2-5 6-5s5.2 1.6 6 5"/><path d="M16 5.2a3 3 0 0 1 0 5.6M18 15c1.6.6 2.6 2.2 3 5"/></g></svg>',
   cards:'<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="6" y="3" width="13" height="16" rx="2"/><path d="M3.5 7v12.5A1.5 1.5 0 0 0 5 21h10"/></g></svg>',
   steps:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M3 20h4.5v-5H12v-5h4.5V5H21"/></svg>',
+  sound:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 9v6h4l5 4.5v-15L7 9z"/><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M15.5 8.8a4.5 4.5 0 0 1 0 6.4M18.3 6a8.5 8.5 0 0 1 0 12"/></svg>',
   play:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13l10.5-6.5z"/></svg>',
 };
 const APP_VERSION=/*VERSION*/'0', CHANGES=/*CHANGES*/[];
@@ -243,7 +246,7 @@ function checkPlace(p){
 }
 function checkVsize(p){
   if(!p||!Array.isArray(p.items)||p.items.length<p.questions||!Array.isArray(p.steps)||!p.steps.length) return 'the word test file is broken';
-  for(const it of p.items){ if(!it.id||!(it.rank>0)||!it.sentence||['options','ru','uz'].some(k=>!Array.isArray(it[k])||it[k].length!==4)||!it.example||!Array.isArray(it.tr)) return 'the word test has a broken word: '+it.id; }
+  for(const it of p.items){ if(!it.id||!(it.rank>0)||!it.sentence||['options','ru','uz'].some(k=>!Array.isArray(it[k])||it[k].length!==4)||!it.example||!it.ipa||!Array.isArray(it.tr)) return 'the word test has a broken word: '+it.id; }
   return '';
 }
 const FCACHE={};
@@ -754,7 +757,7 @@ const VLANGS=[['en','English'],['ru','Русский'],['uz','O‘zbekcha']];
 let VLANG='en';
 try{ const k=localStorage.getItem('qadam-vlang')||(navigator.language||'').slice(0,2).toLowerCase(); if(VLANGS.some(l=>l[0]===k)) VLANG=k; }catch(e){}
 const VTX={
- en:{test:'Word test', title:'How many English words do you know?', lang:'Show meanings in',
+ en:{listen:'Listen',nosound:'Could not play it. Check your connection.',test:'Word test', title:'How many English words do you know?', lang:'Show meanings in',
   rules:n=>[n+' words. Choose what each one means.','The words get rarer or more common depending on your answers.',"If you don't know a word, tap **I don't know**. Guessing makes your result less true."],
   time:"It takes about 5 minutes. At the end you'll see your word count and your step:", start:'Start', ask:'What does the word mean?', dk:"I don't know", next:'Next', finish:'Finish',
   kbd:['choose','next'], pos:{}, quit:'Leave the test? Your answers will not count.', stay:'Keep going', leave:'Leave',
@@ -762,7 +765,7 @@ const VTX={
   range:(a,b)=>`The real number is probably between ${a} and ${b}.`, last:n=>`Last time it was ${n}.`, up:(s,n)=>`Next step: **${s}**, from ${n} words.`, you:'You',
   note:'This is only about words you understand when you read. Grammar, listening, speaking and writing count too, so your level in the course does not change.', sets:l=>`To learn more words, try the ${l} word sets on the Words tab.`,
   learn:'Words to learn', missed:'The ones you missed, most common first.', go:'Go to my words'},
- ru:{test:'Тест на словарный запас', title:'Сколько английских слов ты знаешь?', lang:'Значения слов на языке',
+ ru:{listen:'Послушать',nosound:'Не удалось включить. Проверь интернет.',test:'Тест на словарный запас', title:'Сколько английских слов ты знаешь?', lang:'Значения слов на языке',
   rules:n=>[n+' слов. Выбери, что значит каждое из них.','Слова становятся реже или проще в зависимости от твоих ответов.','Если не знаешь слово, нажми **Не знаю**. Если угадывать, результат будет неточным.'],
   time:'Это займёт около 5 минут. В конце ты увидишь, сколько слов знаешь, и свою ступень:', start:'Начать', ask:'Что значит это слово?', dk:'Не знаю', next:'Дальше', finish:'Закончить',
   kbd:['выбрать','дальше'], pos:{noun:'существительное',verb:'глагол',adjective:'прилагательное'}, quit:'Выйти из теста? Твои ответы не сохранятся.', stay:'Продолжить', leave:'Выйти',
@@ -770,7 +773,7 @@ const VTX={
   range:(a,b)=>`Настоящее число, скорее всего, от ${a} до ${b}.`, last:n=>`В прошлый раз было ${n}.`, up:(s,n)=>`Следующая ступень: **${s}**, от ${n} слов.`, you:'Ты',
   note:'Это только слова, которые ты понимаешь при чтении. Грамматика, аудирование, устная и письменная речь тоже важны, поэтому твой уровень в курсе не меняется.', sets:l=>`Чтобы выучить больше слов, открой наборы слов ${l} на вкладке Words.`,
   learn:'Слова, которые стоит выучить', missed:'Слова, которые ты пока не знаешь. Сначала самые частые.', go:'К моим словам'},
- uz:{test:'So‘z boyligi testi', title:'Nechta inglizcha so‘zni bilasiz?', lang:'So‘zlarning ma’nosi qaysi tilda',
+ uz:{listen:'Tinglash',nosound:'Ijro etib bo‘lmadi. Internetni tekshiring.',test:'So‘z boyligi testi', title:'Nechta inglizcha so‘zni bilasiz?', lang:'So‘zlarning ma’nosi qaysi tilda',
   rules:n=>[n+' ta so‘z. Har birining ma’nosini tanlang.','Javoblaringizga qarab so‘zlar qiyinlashadi yoki osonlashadi.','So‘zni bilmasangiz, **Bilmayman** tugmasini bosing. Taxmin qilsangiz, natija noto‘g‘ri chiqadi.'],
   time:'Test taxminan 5 daqiqa davom etadi. Oxirida nechta so‘z bilishingizni va pog‘onangizni ko‘rasiz:', start:'Boshlash', ask:'Bu so‘z nimani anglatadi?', dk:'Bilmayman', next:'Keyingisi', finish:'Tugatish',
   kbd:['tanlash','keyingisi'], pos:{noun:'ot',verb:'fe’l',adjective:'sifat'}, quit:'Testdan chiqasizmi? Javoblaringiz saqlanmaydi.', stay:'Davom etish', leave:'Chiqish',
@@ -785,6 +788,14 @@ const vlangs=big=>`<div class="vlang" role="group" aria-label="${vt().lang}">${b
 function wireVlangs(again){ LS.querySelectorAll('[data-vl]').forEach(b=>b.onclick=()=>{ VLANG=b.dataset.vl; try{ localStorage.setItem('qadam-vlang',VLANG); }catch(e){} again(); LS.querySelector(`[data-vl="${VLANG}"]`).focus({preventScroll:true}); }); }
 // The word's translation: in the chosen language, or in both when the meanings are in English
 const vtr=w=>`<p class="vtr">${[['ru','RU'],['uz','UZ']].map(([k,l],i)=>VLANG===k||VLANG==='en'?`<span lang="${k}">${VLANG==='en'?`<small>${l}</small> `:''}${esc(w.tr[i])}</span>`:'').join('')}</p>`;
+// Pronunciation: British spelling of the sounds, and a recording (english/audio/<word>.mp3) loaded whole before it plays
+const SAY=typeof Audio!=='undefined'?new Audio():null, SAYGOT={}; let SAYRUN=0;
+function sayLoad(w){ return SAYGOT[w.id]||(SAYGOT[w.id]=fetch('audio/'+encodeURIComponent(w.id)+'.mp3?v='+w.au).then(r=>{ if(!r.ok) throw new Error('HTTP '+r.status); return r.blob(); }).then(b=>URL.createObjectURL(b)).catch(e=>{ delete SAYGOT[w.id]; throw e; })); }
+const saybtn=w=>`<button class="saybtn" data-say="${esc(w.id)}" aria-label="${esc(vt().listen+': '+w.id)}">${I.sound}</button>`;
+const vsay=w=>`<span class="vsay">${saybtn(w)}<span lang="en-fonipa">/${esc(w.ipa)}/</span></span>`;
+function wireSay(ws){ LS.querySelectorAll('[data-say]').forEach(b=>{ const w=ws.find(x=>x.id===b.dataset.say);
+  b.onclick=()=>{ if(!SAY) return; const run=++SAYRUN; SAY.pause(); b.classList.remove('bad');
+    sayLoad(w).then(u=>{ if(run!==SAYRUN) return; SAY.src=u; return SAY.play(); }).catch(()=>{ if(run===SAYRUN){ b.classList.add('bad'); b.title=vt().nosound; } }); }; }); }
 async function openVsize(){
   if(!VS) return;
   sheet('Word test');
@@ -809,9 +820,10 @@ function drawVsizeDone(){ const X=vt();
   <p style="margin:0">${v.top?X.max:X.range(vfmt(v.lo),vfmt(v.hi))}${old?' '+X.last(vfmt(old)):''}${nx?' '+inl(X.up(nx[0],vfmt(nx[1]))):''}</p>
   ${vsteps(i)}
   <p class="muted" style="margin:0;font-size:14px">${X.note}${set?' '+X.sets(S.level):''}</p>
-  ${missed.length?`<h2 style="font-size:20px">${X.learn}</h2><p class="muted" style="margin:0">${X.missed}</p>${vlangs()}<div class="wlist">${missed.map(it=>`<div><b lang="en">${esc(it.id)}</b><em>${esc(vpos(it.w.pos))}</em>${vtr(it.w)}<p>${esc(vmeans(it.w)[0])}</p><i lang="en">${inl(it.w.example)}</i></div>`).join('')}</div>`:''}</div></div>
+  ${missed.length?`<h2 style="font-size:20px">${X.learn}</h2><p class="muted" style="margin:0">${X.missed}</p>${vlangs()}<div class="wlist">${missed.map(it=>`<div><b lang="en">${esc(it.id)}</b><em>${esc(vpos(it.w.pos))}</em>${vsay(it.w)}${vtr(it.w)}<p>${esc(vmeans(it.w)[0])}</p><i lang="en">${inl(it.w.example)}</i></div>`).join('')}</div>`:''}</div></div>
   <div class="ft"><div class="in"><button class="btn" id="dBack">${X.go}</button></div></div>`;
   $('lsX').onclick=()=>closeLesson(); $('dBack').onclick=()=>{ TAB='words'; closeLesson(); scrollTo(0,0); }; $('dBack').focus();
+  wireSay(missed.map(it=>it.w));
   wireVlangs(()=>{ const y=LS.querySelector('.bd').scrollTop; drawVsizeDone(); LS.querySelector('.bd').scrollTop=y; });
 }
 const NEAR=[0,1,-1,2,-2,3,-3,4,-4];
@@ -880,11 +892,11 @@ function draw(first){
   } else {
     const it=s.it, pass=passageHtml(s); split=pass.includes('<details class="psg" open>'); body+=split?`<div class="qsplit"><div class="qpass">${pass}</div><div class="qans">`:pass;
     if(it.type==='mcq'){
-      if(it.w) body+=vlangs()+`<p class="vsword"><span lang="en">${esc(it.id)}</span><small>${esc(vpos(it.w.pos))}</small></p>`;
+      if(it.w) body+=vlangs()+`<div class="vsrow">${saybtn(it.w)}<div><p class="vsword" lang="en">${esc(it.id)}</p><small><span lang="en-fonipa">/${esc(it.w.ipa)}/</span> · ${esc(vpos(it.w.pos))}</small></div></div>`;
       body+=`<p class="qtext"${it.w?' lang="en"':''}>${blanks(inl(it.prompt))}</p><div class="choices" role="group" aria-label="Answers">${L.cur.order.map((oi,k)=>{
         const sel=L.cur.sel===oi, cls=fb?(oi===it.answer?' right':sel?' wrong':''):'';
         return `<button class="choice${cls}" data-o="${oi}" aria-pressed="${sel}"${fb?' disabled':''}><span class="letter">${'ABCDE'[k]}</span><span>${esc(it.options[oi])}</span></button>`; }).join('')}</div>`;
-      foot=fb?'':`${it.w?`<button class="btn ghost" id="dk">${X.dk}</button>`:''}<button class="btn" id="go"${L.cur.sel==null?' disabled':''}>${btn}</button>`;
+      foot=fb?'':`<button class="btn" id="go"${L.cur.sel==null?' disabled':''}>${btn}</button>`; if(it.w) foot=`<div class="two" style="width:100%"><button class="btn ghost" id="dk">${X.dk}</button>${foot}</div>`;
     } else if(it.type==='tfng'){
       body+=`<p class="inst">True, false or not given?</p><p class="qtext">${inl(it.prompt)}</p><div class="choices" role="group" aria-label="Answers">${TFNG.map(([v,l],k)=>{
         const sel=L.cur.sel===v, cls=fb?(v===it.answer?' right':sel?' wrong':''):'';
@@ -934,6 +946,7 @@ function wire(first){
   if(L.quit){ $('qNo').onclick=()=>{ L.quit=false; draw(); }; $('qYes').onclick=()=>closeLesson(); $('qNo').focus(); return; }
   const go=$('go'), sk=$('skip');
   if(sk) sk.onclick=next;
+  if(it&&it.w){ wireSay([it.w]); if(first&&SAY) sayLoad(it.w).catch(()=>{}); }
   wireVlangs(()=>{ if(it&&it.w) it.options=vmeans(it.w); draw(false); });
   const dk=$('dk'); if(dk) dk.onclick=()=>{ L.cur.sel=null; check(); };
   if(go) go.onclick=()=>{ if(!it||L.phase==='fb') next(); else check(); };
