@@ -28,7 +28,7 @@ Versions before 2.1 were numbered afterwards from the project history.
 
 - In reading questions the longest choice was right 63% of the time (406 of 649). Now it is 28%, close to 22 to 33% in real and official questions.
 - Data questions went from 69% to 28%, and note (synthesis) questions from 66% to 18%.
-- Same passages, questions and explanations; only the wording of choices changed. Scores and progress are not affected.
+- Only the wording of choices changed, apart from two lines added to one poem and small fixes to a few explanations. Scores and progress are not affected.
 - Students may find these questions harder than before, so accuracy can dip for a while.
 
 ## 2.24.0 (2026-12-29)
