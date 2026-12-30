@@ -1,0 +1,1461 @@
+{
+ "id": "vocab-size",
+ "questions": 36,
+ "max": 15000,
+ "steps": [
+  {"id": "A1", "words": 500},
+  {"id": "A1+", "words": 1000},
+  {"id": "A2", "words": 1500},
+  {"id": "A2+", "words": 2000},
+  {"id": "B1", "words": 2750},
+  {"id": "B1+", "words": 3250},
+  {"id": "B2", "words": 4000},
+  {"id": "B2+", "words": 5000},
+  {"id": "C1", "words": 6000},
+  {"id": "C1+", "words": 7500},
+  {"id": "C2", "words": 9000},
+  {"id": "C2+", "words": 12000}
+ ],
+ "items": [
+  {
+   "id": "friend",
+   "pos": "noun",
+   "rank": 171,
+   "sentence": "She is my **friend**.",
+   "options": [
+    "a person you know and like",
+    "a person who helps sick people",
+    "the sister of your mother or father",
+    "a person who sells things"
+   ]
+  },
+  {
+   "id": "money",
+   "pos": "noun",
+   "rank": 201,
+   "sentence": "I need some **money**.",
+   "options": [
+    "what you use to pay for things",
+    "time to sleep",
+    "help from a teacher",
+    "a warm and quiet place to live"
+   ]
+  },
+  {
+   "id": "night",
+   "pos": "noun",
+   "rank": 203,
+   "sentence": "It was a long **night**.",
+   "options": [
+    "the time when it is dark",
+    "a line of people",
+    "a trip by car",
+    "the first day of the week"
+   ]
+  },
+  {
+   "id": "small",
+   "pos": "adjective",
+   "rank": 231,
+   "sentence": "It is **small**.",
+   "options": [
+    "not big",
+    "not new",
+    "not cheap",
+    "not clean"
+   ]
+  },
+  {
+   "id": "early",
+   "pos": "adjective",
+   "rank": 249,
+   "sentence": "He was **early**.",
+   "options": [
+    "before the usual time",
+    "very happy",
+    "not at home",
+    "ready to help other people"
+   ]
+  },
+  {
+   "id": "water",
+   "pos": "noun",
+   "rank": 260,
+   "sentence": "There is some **water** here.",
+   "options": [
+    "what you drink when you are thirsty",
+    "what you wear on your feet",
+    "what you read at school",
+    "what you sit on"
+   ]
+  },
+  {
+   "id": "write",
+   "pos": "verb",
+   "rank": 261,
+   "sentence": "Please **write** it.",
+   "options": [
+    "put words on paper",
+    "say it again and again",
+    "give it back to your friend",
+    "close it with a key"
+   ]
+  },
+  {
+   "id": "buy",
+   "pos": "verb",
+   "rank": 270,
+   "sentence": "I want to **buy** it.",
+   "options": [
+    "give money and get something",
+    "make something with your hands",
+    "look for something",
+    "put something in a box"
+   ]
+  },
+  {
+   "id": "sell",
+   "pos": "verb",
+   "rank": 377,
+   "sentence": "They **sell** old books.",
+   "options": [
+    "give something to someone for money",
+    "keep something for a long time",
+    "repair something that is old or broken",
+    "learn from something"
+   ]
+  },
+  {
+   "id": "eat",
+   "pos": "verb",
+   "rank": 398,
+   "sentence": "They **eat** at six.",
+   "options": [
+    "put food in your mouth",
+    "go to bed",
+    "come back home",
+    "begin work at the office"
+   ]
+  },
+  {
+   "id": "forget",
+   "pos": "verb",
+   "rank": 529,
+   "sentence": "Don't **forget** her name.",
+   "options": [
+    "stop having something in your mind",
+    "write something in the wrong way",
+    "say something too loudly",
+    "change something for a new one"
+   ]
+  },
+  {
+   "id": "choose",
+   "pos": "verb",
+   "rank": 552,
+   "sentence": "You can **choose** now.",
+   "options": [
+    "decide which one you want",
+    "go away from here for a short time",
+    "speak to everyone",
+    "put your things down"
+   ]
+  },
+  {
+   "id": "wife",
+   "pos": "noun",
+   "rank": 553,
+   "sentence": "I met his **wife**.",
+   "options": [
+    "the woman he is married to",
+    "his brother's daughter",
+    "the woman he works for",
+    "the woman who lives next door"
+   ]
+  },
+  {
+   "id": "door",
+   "pos": "noun",
+   "rank": 645,
+   "sentence": "Look at the **door**.",
+   "options": [
+    "the part you open to go into a room",
+    "the part of a house you walk on",
+    "a picture on the wall",
+    "a light in the street outside the house"
+   ]
+  },
+  {
+   "id": "clean",
+   "pos": "adjective",
+   "rank": 715,
+   "sentence": "The room is **clean**.",
+   "options": [
+    "not dirty",
+    "not warm",
+    "full of people",
+    "easy to find"
+   ]
+  },
+  {
+   "id": "dream",
+   "pos": "noun",
+   "rank": 724,
+   "sentence": "I had a strange **dream**.",
+   "options": [
+    "pictures and stories in your mind while you sleep",
+    "a meal with many people",
+    "a letter from someone you don't know",
+    "a pain in your head"
+   ]
+  },
+  {
+   "id": "tree",
+   "pos": "noun",
+   "rank": 842,
+   "sentence": "We stopped near a **tree**.",
+   "options": [
+    "a tall plant with leaves",
+    "a small shop",
+    "a place where two roads meet",
+    "a house for animals"
+   ]
+  },
+  {
+   "id": "reveal",
+   "pos": "verb",
+   "rank": 965,
+   "sentence": "He didn't **reveal** the name.",
+   "options": [
+    "let people know something secret",
+    "remember something from the past",
+    "write something in large letters",
+    "like the sound of something"
+   ]
+  },
+  {
+   "id": "heavy",
+   "pos": "adjective",
+   "rank": 985,
+   "sentence": "This one is **heavy**.",
+   "options": [
+    "difficult to lift",
+    "made of glass",
+    "very old and not used now",
+    "not good to eat"
+   ]
+  },
+  {
+   "id": "earn",
+   "pos": "verb",
+   "rank": 1126,
+   "sentence": "How much does she **earn**?",
+   "options": [
+    "get money for work",
+    "give away to others",
+    "carry at one time",
+    "remember from school"
+   ]
+  },
+  {
+   "id": "winter",
+   "pos": "noun",
+   "rank": 1169,
+   "sentence": "I don't like **winter**.",
+   "options": [
+    "the coldest part of the year",
+    "food with a lot of salt",
+    "the last hour of the day",
+    "long journeys by car or by bus"
+   ]
+  },
+  {
+   "id": "weather",
+   "pos": "noun",
+   "rank": 1229,
+   "sentence": "What was the **weather** like?",
+   "options": [
+    "sun, rain, wind or snow",
+    "food in a restaurant",
+    "the way to get to a place",
+    "the story in a film"
+   ]
+  },
+  {
+   "id": "sick",
+   "pos": "adjective",
+   "rank": 1233,
+   "sentence": "Two of the children were **sick**.",
+   "options": [
+    "not well",
+    "not polite",
+    "not at school before today",
+    "not afraid"
+   ]
+  },
+  {
+   "id": "advice",
+   "pos": "noun",
+   "rank": 1238,
+   "sentence": "She gave me some **advice**.",
+   "options": [
+    "words to help you decide what to do",
+    "food to take on a journey",
+    "money for your work",
+    "things you no longer need"
+   ]
+  },
+  {
+   "id": "bridge",
+   "pos": "noun",
+   "rank": 1279,
+   "sentence": "Wait for me at the **bridge**.",
+   "options": [
+    "something you use to cross a river",
+    "a building where trains stop",
+    "a table in a restaurant",
+    "the back door of a house"
+   ]
+  },
+  {
+   "id": "invite",
+   "pos": "verb",
+   "rank": 1393,
+   "sentence": "We should **invite** them.",
+   "options": [
+    "ask someone to come",
+    "tell someone to stop",
+    "wait for someone",
+    "say sorry to someone"
+   ]
+  },
+  {
+   "id": "threat",
+   "pos": "noun",
+   "rank": 1534,
+   "sentence": "It was a serious **threat**.",
+   "options": [
+    "a sign that something bad may happen",
+    "a talk between two leaders",
+    "a payment made each month",
+    "a promise between good friends"
+   ]
+  },
+  {
+   "id": "ancient",
+   "pos": "adjective",
+   "rank": 1726,
+   "sentence": "The city is **ancient**.",
+   "options": [
+    "very old, from long ago",
+    "very large, with many people",
+    "near the sea or a river",
+    "famous for its food"
+   ]
+  },
+  {
+   "id": "quiet",
+   "pos": "adjective",
+   "rank": 1759,
+   "sentence": "It is very **quiet** here.",
+   "options": [
+    "with little or no noise",
+    "with a lot of light",
+    "with many cars",
+    "with nothing to eat"
+   ]
+  },
+  {
+   "id": "kitchen",
+   "pos": "noun",
+   "rank": 1771,
+   "sentence": "He is in the **kitchen**.",
+   "options": [
+    "the room where you cook",
+    "the place where you leave a car",
+    "the room where you wash your body",
+    "the place where you grow flowers"
+   ]
+  },
+  {
+   "id": "repair",
+   "pos": "verb",
+   "rank": 1772,
+   "sentence": "He can **repair** it.",
+   "options": [
+    "make something broken work again",
+    "find something that is lost",
+    "sell something for more money",
+    "move something to a different place in the room"
+   ]
+  },
+  {
+   "id": "angry",
+   "pos": "adjective",
+   "rank": 1794,
+   "sentence": "My father was **angry**.",
+   "options": [
+    "feeling that you want to shout at someone",
+    "feeling that you need sleep",
+    "feeling that you want food",
+    "feeling that something good will happen"
+   ]
+  },
+  {
+   "id": "empty",
+   "pos": "adjective",
+   "rank": 1894,
+   "sentence": "The bottle was **empty**.",
+   "options": [
+    "with nothing inside",
+    "with no top",
+    "broken into small parts",
+    "too hot to hold in your hand"
+   ]
+  },
+  {
+   "id": "neighbour",
+   "pos": "noun",
+   "rank": 2081,
+   "sentence": "I spoke to our **neighbour**.",
+   "options": [
+    "a person who lives near you",
+    "a person who teaches you",
+    "a person who is travelling with you",
+    "a person you work for"
+   ]
+  },
+  {
+   "id": "pursue",
+   "pos": "verb",
+   "rank": 2145,
+   "sentence": "She wants to **pursue** it.",
+   "options": [
+    "try to reach or achieve something",
+    "say that something is false",
+    "buy something for less money",
+    "explain something to a child"
+   ]
+  },
+  {
+   "id": "narrow",
+   "pos": "adjective",
+   "rank": 2333,
+   "sentence": "The road is **narrow**.",
+   "options": [
+    "not wide",
+    "not safe at night",
+    "not straight",
+    "not finished yet"
+   ]
+  },
+  {
+   "id": "butter",
+   "pos": "noun",
+   "rank": 2673,
+   "sentence": "Is there any **butter**?",
+   "options": [
+    "a yellow food made from milk",
+    "a hot drink made with leaves",
+    "a small sweet cake",
+    "a sweet red sauce made from fruit"
+   ]
+  },
+  {
+   "id": "sweep",
+   "pos": "verb",
+   "rank": 2686,
+   "sentence": "I have to **sweep** the floor.",
+   "options": [
+    "clean it with a brush",
+    "cover it with wood",
+    "paint it a different colour",
+    "check that it is flat"
+   ]
+  },
+  {
+   "id": "fold",
+   "pos": "verb",
+   "rank": 2749,
+   "sentence": "You should **fold** it first.",
+   "options": [
+    "bend one part over another",
+    "make it wet",
+    "measure how long it is",
+    "carefully take off the outside part"
+   ]
+  },
+  {
+   "id": "borrow",
+   "pos": "verb",
+   "rank": 2824,
+   "sentence": "Can I **borrow** this?",
+   "options": [
+    "take something and give it back later",
+    "cut something into parts",
+    "look at something very closely for a long time",
+    "pay for something today"
+   ]
+  },
+  {
+   "id": "lend",
+   "pos": "verb",
+   "rank": 2887,
+   "sentence": "He didn't **lend** it to me.",
+   "options": [
+    "let someone use something for a time",
+    "show how something works",
+    "explain why something happened",
+    "send something to another person by post"
+   ]
+  },
+  {
+   "id": "grateful",
+   "pos": "adjective",
+   "rank": 2996,
+   "sentence": "We are very **grateful**.",
+   "options": [
+    "feeling thanks",
+    "full of food",
+    "ready to leave",
+    "feeling that something is unfair"
+   ]
+  },
+  {
+   "id": "throat",
+   "pos": "noun",
+   "rank": 3001,
+   "sentence": "There is something wrong with my **throat**.",
+   "options": [
+    "the part inside your neck where food goes down",
+    "the part of your leg that bends",
+    "the part of a car that turns the wheels",
+    "the small screen on a machine"
+   ]
+  },
+  {
+   "id": "harvest",
+   "pos": "noun",
+   "rank": 3302,
+   "sentence": "It was a good **harvest**.",
+   "options": [
+    "crops gathered from the fields",
+    "a plan to save money",
+    "a party for a new baby",
+    "a long talk between leaders"
+   ]
+  },
+  {
+   "id": "lazy",
+   "pos": "adjective",
+   "rank": 3403,
+   "sentence": "My cousin is **lazy**.",
+   "options": [
+    "not wanting to work",
+    "not wanting to spend money",
+    "often ill",
+    "quick to get angry"
+   ]
+  },
+  {
+   "id": "jealous",
+   "pos": "adjective",
+   "rank": 3467,
+   "sentence": "Her sister was **jealous**.",
+   "options": [
+    "unhappy because someone has what you want",
+    "pleased to be alone",
+    "too tired to think clearly",
+    "careful not to make mistakes"
+   ]
+  },
+  {
+   "id": "blanket",
+   "pos": "noun",
+   "rank": 3535,
+   "sentence": "Give her a **blanket**.",
+   "options": [
+    "a thick cover that keeps you warm",
+    "a paper with no writing on it",
+    "a hot drink for a cold day",
+    "a card with a picture on the front"
+   ]
+  },
+  {
+   "id": "hurry",
+   "pos": "verb",
+   "rank": 3639,
+   "sentence": "You don't have to **hurry**.",
+   "options": [
+    "do something quickly",
+    "answer a question",
+    "carry something heavy",
+    "tell the truth"
+   ]
+  },
+  {
+   "id": "beard",
+   "pos": "noun",
+   "rank": 3664,
+   "sentence": "He has a **beard**.",
+   "options": [
+    "hair on the lower part of a man's face",
+    "a large boat with a sail",
+    "a stick that helps someone walk",
+    "a room at the top of a house"
+   ]
+  },
+  {
+   "id": "generous",
+   "pos": "adjective",
+   "rank": 3671,
+   "sentence": "He is a **generous** man.",
+   "options": [
+    "happy to give to others",
+    "well known in his town",
+    "older than he looks",
+    "easily made afraid"
+   ]
+  },
+  {
+   "id": "swallow",
+   "pos": "verb",
+   "rank": 3696,
+   "sentence": "It was hard to **swallow**.",
+   "options": [
+    "make food go down from your mouth",
+    "keep your eyes open when you are tired",
+    "stand on one leg",
+    "breathe through your nose"
+   ]
+  },
+  {
+   "id": "deadline",
+   "pos": "noun",
+   "rank": 3704,
+   "sentence": "What is the **deadline**?",
+   "options": [
+    "the latest time to finish something",
+    "the end of a road",
+    "a mark that shows a mistake in your work",
+    "the lowest price"
+   ]
+  },
+  {
+   "id": "sibling",
+   "pos": "noun",
+   "rank": 3764,
+   "sentence": "Do you have a **sibling**?",
+   "options": [
+    "a brother or sister",
+    "a person who shares your room",
+    "a paper that proves who you are",
+    "a pet that lives indoors"
+   ]
+  },
+  {
+   "id": "shy",
+   "pos": "adjective",
+   "rank": 3810,
+   "sentence": "He is a **shy** boy.",
+   "options": [
+    "nervous about talking to people",
+    "good at making things",
+    "always telling jokes to his friends",
+    "bigger than others of his age"
+   ]
+  },
+  {
+   "id": "whisper",
+   "pos": "verb",
+   "rank": 3875,
+   "sentence": "Why did you **whisper**?",
+   "options": [
+    "speak very quietly",
+    "walk without shoes",
+    "leave without saying goodbye",
+    "look at someone for a long time"
+   ]
+  },
+  {
+   "id": "thief",
+   "pos": "noun",
+   "rank": 3919,
+   "sentence": "They saw the **thief**.",
+   "options": [
+    "a person who steals",
+    "a person who leads a group",
+    "a person who guards a building",
+    "a person who climbs mountains"
+   ]
+  },
+  {
+   "id": "plead",
+   "pos": "verb",
+   "rank": 3935,
+   "sentence": "I heard her **plead** with them.",
+   "options": [
+    "ask in a strong and emotional way",
+    "laugh in a loud and unkind way",
+    "agree without thinking",
+    "sing the same tune"
+   ]
+  },
+  {
+   "id": "ankle",
+   "pos": "noun",
+   "rank": 4265,
+   "sentence": "She touched her **ankle**.",
+   "options": [
+    "the part between the foot and the leg",
+    "the part between the hand and the lower arm",
+    "the bone at the back of the neck",
+    "the thin skin over the eye"
+   ]
+  },
+  {
+   "id": "ladder",
+   "pos": "noun",
+   "rank": 4273,
+   "sentence": "He asked for a **ladder**.",
+   "options": [
+    "two long poles with steps for climbing",
+    "a belt that holds up trousers",
+    "a large spoon for soup",
+    "a thick rope for tying boats"
+   ]
+  },
+  {
+   "id": "pillow",
+   "pos": "noun",
+   "rank": 4309,
+   "sentence": "Where is my **pillow**?",
+   "options": [
+    "something soft for your head in bed",
+    "a small bag for money",
+    "a long coat for winter",
+    "a list of things you must do today"
+   ]
+  },
+  {
+   "id": "nephew",
+   "pos": "noun",
+   "rank": 4345,
+   "sentence": "This is my **nephew**.",
+   "options": [
+    "your brother's or sister's son",
+    "the father of your husband or wife",
+    "a boy you teach",
+    "a friend from childhood"
+   ]
+  },
+  {
+   "id": "thrive",
+   "pos": "verb",
+   "rank": 4410,
+   "sentence": "These plants **thrive** here.",
+   "options": [
+    "grow very well",
+    "die quickly",
+    "cost a lot",
+    "need extra light"
+   ]
+  },
+  {
+   "id": "shortage",
+   "pos": "noun",
+   "rank": 4520,
+   "sentence": "There is a **shortage** of teachers.",
+   "options": [
+    "not enough of something",
+    "a meeting of people who do the same job",
+    "a list of names",
+    "a sudden increase"
+   ]
+  },
+  {
+   "id": "stumble",
+   "pos": "verb",
+   "rank": 4695,
+   "sentence": "I saw him **stumble**.",
+   "options": [
+    "almost fall while walking",
+    "speak to himself",
+    "hide behind something",
+    "pick something up from the ground"
+   ]
+  },
+  {
+   "id": "conceal",
+   "pos": "verb",
+   "rank": 4762,
+   "sentence": "He tried to **conceal** it.",
+   "options": [
+    "hide something",
+    "win something",
+    "heat something slowly",
+    "copy something exactly"
+   ]
+  },
+  {
+   "id": "spoon",
+   "pos": "noun",
+   "rank": 4860,
+   "sentence": "I need a **spoon**.",
+   "options": [
+    "a tool you use to eat soup",
+    "a tool you use to cut paper",
+    "something you put on a bed",
+    "something you hold over your head in the rain"
+   ]
+  },
+  {
+   "id": "envelope",
+   "pos": "noun",
+   "rank": 5000,
+   "sentence": "Where did you put the **envelope**?",
+   "options": [
+    "a paper cover for a letter",
+    "a metal box for tools",
+    "a small machine that adds numbers",
+    "a round hat with no edge"
+   ]
+  },
+  {
+   "id": "thorough",
+   "pos": "adjective",
+   "rank": 5038,
+   "sentence": "It was a **thorough** check.",
+   "options": [
+    "careful and complete",
+    "quick and simple, done in minutes",
+    "secret and illegal",
+    "done by a machine"
+   ]
+  },
+  {
+   "id": "drought",
+   "pos": "noun",
+   "rank": 5147,
+   "sentence": "The **drought** lasted two years.",
+   "options": [
+    "a long time without rain",
+    "an argument between countries",
+    "a time when prices fall",
+    "an illness that spreads quickly between people"
+   ]
+  },
+  {
+   "id": "blunt",
+   "pos": "adjective",
+   "rank": 5243,
+   "sentence": "The knife is **blunt**.",
+   "options": [
+    "not sharp",
+    "not yours",
+    "bent at the end",
+    "made for the left hand"
+   ]
+  },
+  {
+   "id": "abolish",
+   "pos": "verb",
+   "rank": 5246,
+   "sentence": "They voted to **abolish** it.",
+   "options": [
+    "officially end a law or system",
+    "build something again in a different place",
+    "pay for something together",
+    "keep something secret"
+   ]
+  },
+  {
+   "id": "rubbish",
+   "pos": "noun",
+   "rank": 5662,
+   "sentence": "Who left this **rubbish** here?",
+   "options": [
+    "things that people throw away",
+    "a vehicle with two wheels",
+    "a short message on a piece of paper",
+    "tools for the garden"
+   ]
+  },
+  {
+   "id": "weep",
+   "pos": "verb",
+   "rank": 5722,
+   "sentence": "He began to **weep**.",
+   "options": [
+    "cry",
+    "dig",
+    "shake with cold",
+    "clap his hands"
+   ]
+  },
+  {
+   "id": "fragile",
+   "pos": "adjective",
+   "rank": 5731,
+   "sentence": "Be careful, it's **fragile**.",
+   "options": [
+    "easy to break",
+    "very hot",
+    "likely to bite",
+    "covered in fresh paint"
+   ]
+  },
+  {
+   "id": "commute",
+   "pos": "verb",
+   "rank": 5891,
+   "sentence": "I **commute** by train.",
+   "options": [
+    "travel to work regularly",
+    "send large boxes to customers",
+    "meet new people",
+    "go on holiday"
+   ]
+  },
+  {
+   "id": "reluctant",
+   "pos": "adjective",
+   "rank": 6083,
+   "sentence": "She was **reluctant** to speak.",
+   "options": [
+    "not really wanting to do it",
+    "the first person to do it",
+    "allowed by law to do it",
+    "proud to be asked to do it"
+   ]
+  },
+  {
+   "id": "stubborn",
+   "pos": "adjective",
+   "rank": 6461,
+   "sentence": "My uncle is **stubborn**.",
+   "options": [
+    "refusing to change his mind",
+    "spending too much money",
+    "unable to hear what people say",
+    "kind to strangers"
+   ]
+  },
+  {
+   "id": "greedy",
+   "pos": "adjective",
+   "rank": 6532,
+   "sentence": "He has always been **greedy**.",
+   "options": [
+    "wanting more than he needs",
+    "afraid of being alone",
+    "pale and thin",
+    "quick to forgive other people"
+   ]
+  },
+  {
+   "id": "ripe",
+   "pos": "adjective",
+   "rank": 7175,
+   "sentence": "These are not **ripe**.",
+   "options": [
+    "ready to be picked and eaten",
+    "the same on both sides",
+    "allowed on planes",
+    "made by hand"
+   ]
+  },
+  {
+   "id": "obsolete",
+   "pos": "adjective",
+   "rank": 7359,
+   "sentence": "This machine is **obsolete**.",
+   "options": [
+    "no longer used because there is something newer",
+    "working without any noise",
+    "too expensive for most people to buy or to repair",
+    "safe for children to use"
+   ]
+  },
+  {
+   "id": "deter",
+   "pos": "verb",
+   "rank": 7384,
+   "sentence": "This will **deter** visitors.",
+   "options": [
+    "make people less likely to do something",
+    "give people useful facts about what they will see",
+    "divide people into groups",
+    "make people laugh"
+   ]
+  },
+  {
+   "id": "scarce",
+   "pos": "adjective",
+   "rank": 7565,
+   "sentence": "Fresh fruit was **scarce**.",
+   "options": [
+    "hard to find because there was little of it",
+    "cheap because there was a lot of it",
+    "too old to eat safely, so people threw it away",
+    "brought in from other countries"
+   ]
+  },
+  {
+   "id": "limp",
+   "pos": "verb",
+   "rank": 7620,
+   "sentence": "I noticed him **limp**.",
+   "options": [
+    "walk with difficulty because of a hurt leg",
+    "breathe heavily after running up a long hill",
+    "look quickly at his watch",
+    "speak without moving his lips"
+   ]
+  },
+  {
+   "id": "wary",
+   "pos": "adjective",
+   "rank": 8046,
+   "sentence": "They were **wary** of him.",
+   "options": [
+    "careful because he might be a danger",
+    "proud of what he had done",
+    "tired of listening to him",
+    "related to him because of a marriage"
+   ]
+  },
+  {
+   "id": "mend",
+   "pos": "verb",
+   "rank": 8157,
+   "sentence": "Can you **mend** this?",
+   "options": [
+    "fix something that is damaged",
+    "weigh something",
+    "translate something",
+    "hold something still"
+   ]
+  },
+  {
+   "id": "nausea",
+   "pos": "noun",
+   "rank": 8325,
+   "sentence": "She complained of **nausea**.",
+   "options": [
+    "a feeling that you are going to be sick",
+    "a loud noise from next door",
+    "a sharp pain in the lower part of the back",
+    "treatment that is not fair"
+   ]
+  },
+  {
+   "id": "tedious",
+   "pos": "adjective",
+   "rank": 8721,
+   "sentence": "The journey was **tedious**.",
+   "options": [
+    "long and boring",
+    "full of danger",
+    "shorter than planned",
+    "free of charge"
+   ]
+  },
+  {
+   "id": "yawn",
+   "pos": "verb",
+   "rank": 8983,
+   "sentence": "The boy started to **yawn**.",
+   "options": [
+    "open his mouth wide because he was tired",
+    "cry loudly for help",
+    "run in circles until he fell on the ground",
+    "pull his friend's hair"
+   ]
+  },
+  {
+   "id": "grumpy",
+   "pos": "adjective",
+   "rank": 8997,
+   "sentence": "Why are you so **grumpy** today?",
+   "options": [
+    "in a bad mood",
+    "dressed in your best clothes",
+    "full of energy",
+    "late for everything"
+   ]
+  },
+  {
+   "id": "clumsy",
+   "pos": "adjective",
+   "rank": 9282,
+   "sentence": "I've always been **clumsy**.",
+   "options": [
+    "often dropping things or falling over",
+    "sleeping less than other people",
+    "good at remembering people's names and faces",
+    "interested in how things work"
+   ]
+  },
+  {
+   "id": "dizzy",
+   "pos": "adjective",
+   "rank": 9400,
+   "sentence": "I suddenly felt **dizzy**.",
+   "options": [
+    "as if everything was turning around me",
+    "as if someone was watching me",
+    "sure that I had forgotten something important",
+    "too hot under my clothes"
+   ]
+  },
+  {
+   "id": "mundane",
+   "pos": "adjective",
+   "rank": 9416,
+   "sentence": "It was a **mundane** task.",
+   "options": [
+    "ordinary and not interesting",
+    "dangerous but well paid",
+    "planned long before",
+    "needing two people"
+   ]
+  },
+  {
+   "id": "itch",
+   "pos": "verb",
+   "rank": 9534,
+   "sentence": "My arm began to **itch**.",
+   "options": [
+    "have a feeling that made me want to scratch it",
+    "grow bigger and turn red",
+    "bend the wrong way when I tried to lift something",
+    "lose all feeling"
+   ]
+  },
+  {
+   "id": "futile",
+   "pos": "adjective",
+   "rank": 9815,
+   "sentence": "Their efforts were **futile**.",
+   "options": [
+    "having no chance of success",
+    "paid for by the government every year",
+    "repeated every year",
+    "praised by everyone"
+   ]
+  },
+  {
+   "id": "haste",
+   "pos": "noun",
+   "rank": 10013,
+   "sentence": "She left in **haste**.",
+   "options": [
+    "with great speed",
+    "with deep sadness",
+    "with a group of friends",
+    "with no money"
+   ]
+  },
+  {
+   "id": "plummet",
+   "pos": "verb",
+   "rank": 10186,
+   "sentence": "Prices may **plummet**.",
+   "options": [
+    "fall suddenly and by a lot",
+    "stay the same for years",
+    "be decided by the state",
+    "rise a little each month"
+   ]
+  },
+  {
+   "id": "pristine",
+   "pos": "adjective",
+   "rank": 10456,
+   "sentence": "The car was in **pristine** condition.",
+   "options": [
+    "as clean and perfect as when it was new",
+    "too damaged to be repaired",
+    "changed by its owner so that it could go much faster",
+    "not legal to drive"
+   ]
+  },
+  {
+   "id": "scorn",
+   "pos": "noun",
+   "rank": 10535,
+   "sentence": "He looked at us with **scorn**.",
+   "options": [
+    "a feeling that someone deserves no respect",
+    "a wish to know more",
+    "a hope that things will soon get better for everyone",
+    "surprise mixed with joy"
+   ]
+  },
+  {
+   "id": "serene",
+   "pos": "adjective",
+   "rank": 11097,
+   "sentence": "The lake looked **serene**.",
+   "options": [
+    "calm and peaceful",
+    "deep and very cold",
+    "dirty and full of weeds",
+    "larger than on the map"
+   ]
+  },
+  {
+   "id": "meticulous",
+   "pos": "adjective",
+   "rank": 11427,
+   "sentence": "He is **meticulous** in his work.",
+   "options": [
+    "giving great attention to every detail",
+    "always finishing after everyone else",
+    "working only for the money",
+    "depending on other people's ideas"
+   ]
+  },
+  {
+   "id": "bask",
+   "pos": "verb",
+   "rank": 11466,
+   "sentence": "We watched them **bask** on the rocks.",
+   "options": [
+    "lie and enjoy the warmth of the sun",
+    "hunt for food together in a large group",
+    "fight over a small space",
+    "jump from one to another"
+   ]
+  },
+  {
+   "id": "squander",
+   "pos": "verb",
+   "rank": 11698,
+   "sentence": "Don't **squander** it.",
+   "options": [
+    "waste something in a foolish way",
+    "talk about it to strangers",
+    "press it until it breaks",
+    "store it in a cold and damp place"
+   ]
+  },
+  {
+   "id": "eloquent",
+   "pos": "adjective",
+   "rank": 11737,
+   "sentence": "She is an **eloquent** speaker.",
+   "options": [
+    "using language clearly and beautifully",
+    "speaking too quickly to follow",
+    "using words from many languages at once",
+    "nervous in front of a crowd"
+   ]
+  },
+  {
+   "id": "quell",
+   "pos": "verb",
+   "rank": 12061,
+   "sentence": "The army was sent to **quell** the riot.",
+   "options": [
+    "put an end to it by force",
+    "report on it from a distance",
+    "take part in it secretly",
+    "find out who began it"
+   ]
+  },
+  {
+   "id": "lenient",
+   "pos": "adjective",
+   "rank": 12621,
+   "sentence": "The judge was **lenient**.",
+   "options": [
+    "giving a lighter punishment than expected",
+    "asking the same thing many times",
+    "new to the job",
+    "speaking for a very long time"
+   ]
+  },
+  {
+   "id": "frugal",
+   "pos": "adjective",
+   "rank": 12817,
+   "sentence": "My grandparents were **frugal**.",
+   "options": [
+    "careful to spend very little",
+    "often away from home",
+    "respected by the whole village",
+    "strict about religion"
+   ]
+  },
+  {
+   "id": "gullible",
+   "pos": "adjective",
+   "rank": 12947,
+   "sentence": "He is rather **gullible**.",
+   "options": [
+    "too ready to believe what people say",
+    "too weak to lift things",
+    "unwilling to share things",
+    "unlikely to arrive on time for anything"
+   ]
+  },
+  {
+   "id": "procrastinate",
+   "pos": "verb",
+   "rank": 13511,
+   "sentence": "I often **procrastinate**.",
+   "options": [
+    "delay doing something I should do",
+    "dream about the same place",
+    "argue about small things",
+    "buy things I don't need"
+   ]
+  },
+  {
+   "id": "evasive",
+   "pos": "adjective",
+   "rank": 13659,
+   "sentence": "His answer was **evasive**.",
+   "options": [
+    "avoiding the question",
+    "better than expected",
+    "too long to remember",
+    "the same as mine"
+   ]
+  },
+  {
+   "id": "placate",
+   "pos": "verb",
+   "rank": 14944,
+   "sentence": "She tried to **placate** him.",
+   "options": [
+    "make him less angry",
+    "take his place",
+    "beat him in a race",
+    "warn him of danger"
+   ]
+  },
+  {
+   "id": "dearth",
+   "pos": "noun",
+   "rank": 15108,
+   "sentence": "There is a **dearth** of good books on this.",
+   "options": [
+    "too small a number",
+    "a very wide choice",
+    "a complete list",
+    "a rising demand"
+   ]
+  },
+  {
+   "id": "quibble",
+   "pos": "verb",
+   "rank": 15567,
+   "sentence": "Let's not **quibble** about it.",
+   "options": [
+    "argue over something unimportant",
+    "boast to other people",
+    "feel guilty for a long time",
+    "make a guess"
+   ]
+  },
+  {
+   "id": "drowsy",
+   "pos": "adjective",
+   "rank": 16283,
+   "sentence": "The medicine made me **drowsy**.",
+   "options": [
+    "sleepy",
+    "thirsty",
+    "red in the face",
+    "unable to taste food"
+   ]
+  },
+  {
+   "id": "ladle",
+   "pos": "noun",
+   "rank": 17037,
+   "sentence": "Pass me the **ladle**.",
+   "options": [
+    "a large deep spoon with a long handle",
+    "a small knife for fruit",
+    "a cloth for drying dishes",
+    "a wooden board for cutting bread"
+   ]
+  },
+  {
+   "id": "serendipity",
+   "pos": "noun",
+   "rank": 17225,
+   "sentence": "It was pure **serendipity**.",
+   "options": [
+    "a happy discovery made by chance",
+    "a punishment that someone really deserved",
+    "music without any words",
+    "a mistake repeated many times"
+   ]
+  },
+  {
+   "id": "wistful",
+   "pos": "adjective",
+   "rank": 17539,
+   "sentence": "She gave a **wistful** smile.",
+   "options": [
+    "a little sad, thinking of something she couldn't have",
+    "false, because she wanted to hide what she had just done",
+    "wide, because she had won",
+    "shy, because she didn't know us"
+   ]
+  },
+  {
+   "id": "obfuscate",
+   "pos": "verb",
+   "rank": 19408,
+   "sentence": "This will only **obfuscate** the issue.",
+   "options": [
+    "make it harder to understand",
+    "bring it to an end",
+    "show it to more people",
+    "make it cheaper to solve"
+   ]
+  },
+  {
+   "id": "uncouth",
+   "pos": "adjective",
+   "rank": 19591,
+   "sentence": "I found him **uncouth**.",
+   "options": [
+    "rude and without good manners",
+    "thin and in poor health",
+    "too young for the job",
+    "unwilling to talk about himself"
+   ]
+  },
+  {
+   "id": "cantankerous",
+   "pos": "adjective",
+   "rank": 21098,
+   "sentence": "He was a **cantankerous** old man.",
+   "options": [
+    "bad-tempered and always arguing",
+    "rich but not willing to show it",
+    "unable to walk without help",
+    "full of amusing stories"
+   ]
+  },
+  {
+   "id": "surreptitious",
+   "pos": "adjective",
+   "rank": 21611,
+   "sentence": "He took a **surreptitious** look.",
+   "options": [
+    "quick and secret",
+    "long and angry",
+    "sad and final",
+    "clear and direct"
+   ]
+  }
+ ]
+}

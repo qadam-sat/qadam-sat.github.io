@@ -4876,7 +4876,7 @@ const I = {
 const EXAM=window.QADAM_EXAM==='ielts'?'ielts':'sat', XN=EXAM==='ielts'?'IELTS':'SAT';
 const IE=EXAM==='ielts', MOCK_ON=!IE;
 /* App version and release notes: filled in by build.py from CHANGELOG.md (newest first: [version, date, [bullets]]). */
-const APP_VERSION="2.24.1", CHANGES=[["2.24.1", "2026-12-30", ["**Fairer answer choices in 343 questions.** In many reading, data and note-taking questions, the longest choice was usually the right one. Now length tells you nothing, just like on the real SAT, so read every choice."]], ["2.24.0", "2026-12-29", ["**128 more IELTS practice questions**, 8 for each topic, most of them Hard. Level challenges now repeat fewer questions, and the daily challenge uses the new ones from 15 January."]]];
+const APP_VERSION="2.25.0", CHANGES=[["2.25.0", "2026-12-30", ["**How many English words do you know?** A new 5-minute test in Qadam English. It estimates your word count and shows your step, from A1 to C2+. You also get a list of the words you missed."]], ["2.24.1", "2026-12-30", ["**Fairer answer choices in 343 questions.** In many reading, data and note-taking questions, the longest choice was usually the right one. Now length tells you nothing, just like on the real SAT, so read every choice."]]];
 const vShort=v=>String(v).replace(/\.0$/,'');
 const COURSE_URL={sat:EXAM==='ielts'?'../?sat':'./', ielts:EXAM==='ielts'?'./':'ielts/', english:EXAM==='ielts'?'../english/':'english/'};
 function courseSeg(){ return `<nav class="course" aria-label="Course">${[['sat','SAT'],['ielts','IELTS'],['english','English']].map(([k,l])=>`<a href="${COURSE_URL[k]}"${k===EXAM?' aria-current="page"':''}>${l}</a>`).join('')}</nav>`; }

@@ -112,6 +112,14 @@ textarea.field{min-height:200px;resize:vertical;font-family:var(--f-read);font-s
 .eroster td{padding:9px 8px;border-bottom:1px solid var(--line);white-space:nowrap;vertical-align:middle}
 .eroster tr.click{cursor:pointer}.eroster tr.click:hover td,.eroster tr.click:focus td{background:var(--sunk)}
 .eroster tr.det td{white-space:normal;background:var(--sunk)}
+/* how many words: twelve steps */
+.vword{margin:0;font-family:var(--f-disp);font-size:34px;font-weight:800;line-height:1.1}.vword small{font-family:var(--f-ui);font-size:15px;font-weight:600;color:var(--muted);margin-left:8px}
+.vsteps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px;width:100%}
+.vsteps li{display:grid;grid-template-columns:44px minmax(0,1fr) 72px;gap:8px;align-items:center;font-size:14px;color:var(--muted)}
+.vsteps b{font-family:var(--f-disp);font-size:16px}.vsteps span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.vsteps i{display:flex;align-items:center;justify-content:flex-end;height:22px;border-radius:6px;background:var(--sunk);font-style:normal}
+.vsteps .on i{background:var(--tone)}.vsteps .on b{color:var(--tone)}
+.vsteps .me{color:var(--ink);font-weight:800}.vsteps .me i{height:30px;padding-right:8px;color:var(--on);font-size:13px;font-weight:800}
 select.field{width:auto;padding:8px 10px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 </style>
@@ -151,6 +159,7 @@ const I = {
   flag:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 21V3.5h11.5l-2 4 2 4H7V21z"/></svg>',
   cls:'<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.8-3.4 3.2-5 6-5s5.2 1.6 6 5"/><path d="M16 5.2a3 3 0 0 1 0 5.6M18 15c1.6.6 2.6 2.2 3 5"/></g></svg>',
   cards:'<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="6" y="3" width="13" height="16" rx="2"/><path d="M3.5 7v12.5A1.5 1.5 0 0 0 5 21h10"/></g></svg>',
+  steps:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M3 20h4.5v-5H12v-5h4.5V5H21"/></svg>',
   play:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13l10.5-6.5z"/></svg>',
 };
 const APP_VERSION=/*VERSION*/'0', CHANGES=/*CHANGES*/[];
@@ -179,7 +188,7 @@ const LEVELS=GE_INDEX, LV=Object.fromEntries(LEVELS.map(l=>[l.id,l]));
 const levelIdx=lv=>LEVELS.findIndex(l=>l.id===lv);
 // The exit test of the top level has nowhere to move up to: it is the course's final test.
 const lastLv=lv=>levelIdx(lv)===LEVELS.length-1, exitName=lv=>lastLv(lv)?'Final test':'Level exit test', exitGoal=lv=>lastLv(lv)?'complete the course':'move up a level';
-const PL=GE_PLACE, DAY=864e5;
+const PL=GE_PLACE, VS=GE_VSIZE, DAY=864e5;
 const fmtDate=t=>new Date(t).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
 const AUTO=new Set(['mcq','gapfill','transform','match','order','tfng']); // marked automatically in this version
 const TYPES=new Set(['mcq','gapfill','match','order','transform','tfng','reading','writing','listening','speaking']);
@@ -230,6 +239,11 @@ function checkPlace(p){
   for(const r of p.reading){ if(!LV[r.level]) return 'placement text '+r.id+' has no level'; const e=checkItem(Object.assign({},r,{type:'reading',tags:['reading'],prompt:r.title||'Reading'}),'placement',ids,true); if(e) return e; }
   return '';
 }
+function checkVsize(p){
+  if(!p||!Array.isArray(p.items)||p.items.length<p.questions||!Array.isArray(p.steps)||!p.steps.length) return 'the word test file is broken';
+  for(const it of p.items){ if(!it.id||!(it.rank>0)||!it.sentence||!Array.isArray(it.options)||it.options.length!==4) return 'the word test has a broken word: '+it.id; }
+  return '';
+}
 const FCACHE={};
 async function loadFile(meta,check){
   if(FCACHE[meta.file]) return FCACHE[meta.file];
@@ -250,7 +264,7 @@ function tagName(t,src){
 
 /* ---------- state ---------- */
 const KEY='qadam-english-v1'+(window.QADAM_UID?'-'+window.QADAM_UID:'');
-function fresh(){ return {v:1, level:'A2', placement:null, started:dkey(), lastDay:'', lessons:{}, units:{}, levels:{}, items:{}, tags:{}, subs:[], levelSet:null, cards:{}, vday:null, sets:{}, updatedAt:0}; }
+function fresh(){ return {v:1, level:'A2', placement:null, started:dkey(), lastDay:'', lessons:{}, units:{}, levels:{}, items:{}, tags:{}, subs:[], levelSet:null, cards:{}, vday:null, sets:{}, vsize:null, updatedAt:0}; }
 let S=fresh();
 try{ const raw=localStorage.getItem(KEY); if(raw) S=Object.assign(fresh(),JSON.parse(raw)); }catch(e){}
 if(!LV[S.level]) S.level='A2';
@@ -265,7 +279,8 @@ let DB=null, USER=null, UID=null, OWNER=false, SYNC='local', writing=false, agai
 let LOADED=false;
 const progKey=s=>s?[Object.values(s.lessons||{}).filter(x=>x&&x.done).length, Object.keys(s.items||{}).length, Object.keys(s.cards||{}).length, s.updatedAt||0]:[-1];
 const ahead=(a,b)=>{ const x=progKey(a), y=progKey(b); for(let i=0;i<x.length;i++){ if((x[i]||0)!==(y[i]||0)) return (x[i]||0)>(y[i]||0); } return false; };
-function mergeIn(base,o){ if(!o) return base; ['lessons','units','levels','items','tags','cards','sets'].forEach(k=>{ if(o[k]&&typeof o[k]==='object'&&!Array.isArray(o[k])) base[k]=Object.assign({},o[k],base[k]||{}); }); return base; }
+function mergeIn(base,o){ if(!o) return base; ['lessons','units','levels','items','tags','cards','sets'].forEach(k=>{ if(o[k]&&typeof o[k]==='object'&&!Array.isArray(o[k])) base[k]=Object.assign({},o[k],base[k]||{}); });
+  if(o.vsize&&(!base.vsize||o.vsize.at>base.vsize.at)) base.vsize=o.vsize; return base; }
 function saveLocal(){ try{ localStorage.setItem(KEY,JSON.stringify(S)); }catch(e){} }
 function save(){ S.updatedAt=Date.now(); S.lastDay=dkey(); saveLocal(); push(); }
 function summary(){
@@ -373,7 +388,15 @@ function render(){ renderTop(); renderNav(); if(TAB==='me') vMe(); else if(TAB==
 // A level with no units yet and nothing below to practise: offer the first level above that has units.
 const fallbackLevel=()=>{ const i=levelIdx(S.level); if(LEVELS.slice(0,i+1).some(l=>l.units.length)) return null; const n=LEVELS.slice(i+1).find(l=>l.units.length); return n?n.id:null; };
 const levelFrom=()=>{ const l=S.levelSet||{}; return l.by==='self'?'You chose to start here': l.by==='placement'&&S.placement?'From your placement test on '+fmtDate(S.placement.at):l.by==='teacher'?'Set by your teacher':l.by==='exit'?'You moved up by passing the level exit test':''; };
-function wirePlace(){ const g=$('plGo'); if(g) g.onclick=openPlacement; const k=$('plSkip'); if(k) k.onclick=()=>{ S.levelSet={by:'default',at:Date.now()}; save(); render(); }; }
+// "How many English words do you know?": the card on Learn (until it's been taken) and on Words
+const vround=n=>n<1000?Math.round(n/50)*50:n<5000?Math.round(n/100)*100:Math.round(n/500)*500;
+const vfmt=n=>n.toLocaleString('en-US');
+const vstep=n=>{ let i=-1; VS.steps.forEach((x,k)=>{ if(n>=x[1]) i=k; }); return i; };
+const vname=i=>i<0?'First words':VS.steps[i][0];
+const vabout=v=>v.top?vfmt(v.size)+'+':'about '+vfmt(v.size);
+function vsCard(){ if(!VS) return ''; const v=S.vsize;
+  return `<button class="cont" data-vs style="--tone:var(--jade);--toned:var(--jade-d)"><span class="ci">${I.steps}</span><span class="ct"><small>${v?'Your word count · '+fmtDate(v.at):'Word test'}</small><b>${v?vabout(v).replace(/^a/,'A')+' words · '+esc(vname(vstep(v.size))):'How many English words do you know?'}</b><span>${v?'Take it again to see how far you have climbed':VS.n+' quick questions, about 5 minutes'}</span></span><span class="cgo">${I.play}</span></button>`; }
+function wirePlace(){ view.querySelectorAll('[data-vs]').forEach(b=>b.onclick=openVsize); const g=$('plGo'); if(g) g.onclick=openPlacement; const k=$('plSkip'); if(k) k.onclick=()=>{ S.levelSet={by:'default',at:Date.now()}; save(); render(); }; }
 const small=svg=>svg.replace('<svg','<svg style="width:16px;height:16px;vertical-align:-3px"');
 
 // The lessons and test of one unit, as buttons (used on Learn and on the path map)
@@ -411,6 +434,7 @@ function vHome(){
   const nd=dueToday(), dk=deckStats();
   if(nd) h+=`<button class="cont" id="goWords" style="--tone:var(--cobalt);--toned:var(--cobalt-d)"><span class="ci">${I.cards}</span><span class="ct"><small>Words to review today</small><b>${nd} word${nd===1?'':'s'}</b><span>About ${Math.max(1,Math.round(nd/6))} minute${Math.round(nd/6)>1?'s':''} · Keep them fresh</span></span><span class="cgo">${I.play}</span></button>`;
   else if(dk.n) h+=`<div class="card row" style="gap:10px;align-items:center"><span class="pill good">Words</span><p style="margin:0">Words to review today: 0. ${reviewedToday()?'Well done!':'Come back tomorrow.'}</p></div>`;
+  if(!S.vsize) h+=vsCard();
   h+='</div><div class="pcol">';
   const ui=nx&&nx.u?nx.ui:Math.max(0,lv.units.findIndex((u,i)=>!unitOpen(lv.id,i+1)));
   if(lv.units[ui]){ const u=lv.units[ui];
@@ -470,7 +494,7 @@ function vMe(){
 // Words: the student's deck, words to review today, and every word they have met, by level and unit.
 function vWords(){
   const ds=deckStats(), nd=dueToday(), lvs=LEVELS.filter(l=>Object.keys(S.cards||{}).some(k=>cardLevel(k)===l.id)).map(l=>l.id);
-  let h=`<div class="wrap stack"><h1 style="font-size:28px">Words</h1><p class="muted" style="margin:0">Every word from the lessons and word sets you finish comes here. Review a few each day and they'll stay with you.</p>`;
+  let h=`<div class="wrap stack"><h1 style="font-size:28px">Words</h1><p class="muted" style="margin:0">Every word from the lessons and word sets you finish comes here. Review a few each day and they'll stay with you.</p>${vsCard()}`;
   if(!ds.n) h+=`<div class="card"><h2>No words yet</h2><p class="muted" style="margin:6px 0 0">Finish a lesson or a word set and its words will appear here, ready to review.</p></div>`;
   else {
     h+=nd?`<button class="cont" id="goWords" style="--tone:var(--cobalt);--toned:var(--cobalt-d)"><span class="ci">${I.cards}</span><span class="ct"><small>Words to review today</small><b>${nd} word${nd===1?'':'s'}</b><span>See the word, remember the meaning, then say how well you knew it</span></span><span class="cgo">${I.play}</span></button>`
@@ -494,7 +518,7 @@ function vWords(){
       h+=`</details>`; });
   }
   view.innerHTML=h+`</div>`;
-  const gw=$('goWords'); if(gw) gw.onclick=()=>openReview();
+  const gw=$('goWords'); if(gw) gw.onclick=()=>openReview(); wirePlace();
   view.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>openSet(b.dataset.slv,b.dataset.set));
   const need=lvs.filter(l=>!WORDS[l]); if(need.length) loadWords(need).then(()=>{ if(TAB==='words'&&LS.hidden) vWords(); }).catch(()=>{});
 }
@@ -604,6 +628,7 @@ function stuDetail(d){
   return `<div class="stu" style="padding:4px 2px 8px">
     <p class="muted">Level from: ${by}${pl?` · placement ${esc(pl.level)} on ${fmtDate(pl.at)}`:''}</p>
     ${pl&&pl.per?`<p>${LEVELS.filter(l=>pl.per[l.id]).map(l=>`${l.id} ${pc(pl.per[l.id].ok/pl.per[l.id].n)} (${pl.per[l.id].n})`).join(' · ')}</p>`:''}
+    ${st.vsize&&VS?`<p>Word test: <b>${vabout(st.vsize)} words</b> (${esc(vname(vstep(st.vsize.size)))}) on ${fmtDate(st.vsize.at)}</p>`:''}
     ${(()=>{ const ls2=stuLessons(st); return ls2.length?`<p><b>Lessons</b></p><ul class="plist">${ls2.slice(0,12).map(x=>`<li>${x.lv?esc(x.lv)+' · ':''}${esc(x.u)}${x.u?': ':''}<b>${esc(x.t)}</b> · best ${pc(x.best||0)}${x.attempts>1?' ('+x.attempts+' tries)':''}${x.done?(x.at?' · passed '+esc(agoDay(x.at)):' · passed'):' · not passed yet'}</li>`).join('')}</ul>${ls2.length>12?`<p class="muted">and ${ls2.length-12} more</p>`:''}`:'<p class="muted">No lessons yet.</p>'; })()}
     ${sm.pendingWriting?`<p class="muted">${sm.pendingWriting} writing to check</p>`:''}
     ${w?`<details><summary>Placement writing (${w.words} words)</summary><p>${esc(w.text)}</p></details>`:''}
@@ -640,7 +665,7 @@ async function setLevel(uid,lv,msg){
 /* ---------- player: lessons and tests ---------- */
 // Lessons: Review → Input → Language focus → Practice → Output → Check, one screen per activity, feedback after each answer.
 // Tests (unit and level exit): the same screens with no feedback until the end.
-const KIND={review:'Review · from an earlier lesson',input:'Read',focus:'Language focus',practice:'Practice',output:'Your turn: write',check:'Check',test:'Unit test',exit:'Level exit test',final:'Final test',words:'Word set',pintro:'Placement test',place:'Placement test',pwrite:'Optional: writing sample'};
+const KIND={review:'Review · from an earlier lesson',input:'Read',focus:'Language focus',practice:'Practice',output:'Your turn: write',check:'Check',test:'Unit test',exit:'Level exit test',final:'Final test',words:'Word set',pintro:'Placement test',place:'Placement test',pwrite:'Optional: writing sample',vintro:'Word test',vq:'What does the word mean?'};
 let L=null;
 // One step per question; a reading item becomes one step per question, each showing the text.
 const expand=(items,k)=>items.flatMap(it=>it.type==='reading'?it.questions.map(q=>({k,it:q,passage:it})):[{k,it}]);
@@ -697,6 +722,59 @@ async function openPlacement(){
      steps:[{k:'pintro'}],key:'placement',i:0,got:0,tot:0,tagRes:{},log:[],phase:'ask',quit:false,done:false};
   enter();
 }
+/* ---------- word test: how many English words do you know? ----------
+   Every word in vocab-size/items.json has a rank: 1 is the most common word in English, 10,000 is rare. People know most
+   common words and few rare ones, so the chance of knowing a word falls as its rank grows. VT is the rank where that chance is
+   one half, VSP how sharply it falls. After each answer we work out how likely every (VT, VSP) pair is, then choose the next
+   word near the current VT. The result adds up the chance of knowing each word, from the 1st to the 20,000th.
+   Lucky guesses: someone who doesn't know a word still gets it right VG of the time, so one right answer never counts fully.
+   Someone who knows it slips VM of the time. "I don't know" counts the same as a wrong answer. */
+const VG=0.25, VM=0.03, VSP=[0.2,0.35,0.5,0.7], VT=Array.from({length:61},(_,i)=>Math.log(40)+i*(Math.log(40000)-Math.log(40))/60);
+const vknow=(t,sp,rank)=>1/(1+Math.exp((Math.log(rank)-t)/sp));
+let VGRID=null;
+function vgrid(){ if(VGRID) return VGRID; VGRID=[];
+  VT.forEach(t=>VSP.forEach(sp=>{ let n=0; for(let r=10;r<20000;r+=20) n+=20*vknow(t,sp,r); VGRID.push({t,sp,n,p0:Math.exp(-0.5*((t-Math.log(2000))/1.4)**2)}); }));
+  return VGRID; }
+// log: [[rank, right?], …] -> the most likely number of words, a range that holds 80% of the chance, and the rank to ask next
+function vestimate(log){
+  const g=vgrid().map(c=>({c,p:log.reduce((p,[r,ok])=>{ const k=vknow(c.t,c.sp,r), y=k*(1-VM)+(1-k)*VG; return p*(ok?y:1-y); },c.p0)}));
+  const sum=g.reduce((a,x)=>a+x.p,0), t=g.reduce((a,x)=>a+x.p*x.c.t,0)/sum;
+  const byN=g.slice().sort((a,b)=>a.c.n-b.c.n), q=f=>{ let a=0; for(const x of byN){ a+=x.p/sum; if(a>=f) return x.c.n; } return byN[byN.length-1].c.n; };
+  return {size:Math.exp(g.reduce((a,x)=>a+x.p*Math.log(x.c.n),0)/sum), lo:q(0.1), hi:q(0.9), t};
+}
+function vpick(items,used,seen,t){ // one of the 4 unused words nearest to a point close to the student's level; words from the last try come last
+  const at=t+(Math.random()-0.5)*1.6, left=items.filter(x=>!used.has(x.id)), fresh=left.filter(x=>!seen.has(x.id));
+  const d=x=>Math.abs(Math.log(x.rank)-at), near=a=>a.slice().sort((a,b)=>d(a)-d(b)).slice(0,4), a=near(fresh), pool=a.length&&d(a[0])<0.7?a:near(left);
+  return pool[Math.floor(Math.random()*pool.length)];
+}
+async function openVsize(){
+  if(!VS) return;
+  sheet('Word test');
+  let p; try{ p=await loadFile(VS,checkVsize); }catch(e){ loadFail(e,openVsize); return; }
+  if(LS.hidden) return;
+  L={mode:'vsize',src:p,V:{log:[],used:new Set(),seen:new Set((S.vsize||{}).seen||[]),est:vestimate([]),total:p.questions},
+     steps:[{k:'vintro'}],key:'vsize',i:0,got:0,tot:0,tagRes:{},log:[],phase:'ask',quit:false,done:false};
+  enter();
+}
+function vsizeNext(){ const V=L.V;
+  if(V.log.length>=V.total){ finish(); return; }
+  const w=vpick(L.src.items,V.used,V.seen,V.est.t); V.used.add(w.id);
+  L.steps.push({k:'vq',it:{id:w.id,type:'mcq',tags:['words'],prompt:w.sentence,options:w.options,answer:0,w}}); L.i++; enter();
+}
+// The twelve steps, top one first. at: the step to mark (-1 below the first one, null for none)
+const vsteps=(at,size)=>`<ol class="vsteps" reversed>${VS.steps.map(([id,n],i)=>`<li class="${at!=null&&i<=at?'on':''}${i===at?' me':''}" style="${tone(LV[id.slice(0,2)]?id.slice(0,2):'C1')}"${i===at?' aria-current="step"':''}><b>${id}</b><i style="width:${Math.round(14+86*(i+1)/VS.steps.length)}%">${i===at?'You':''}</i><span>${vfmt(n)}+</span></li>`).reverse().join('')}</ol>`;
+function drawVsizeDone(){
+  const v=S.vsize, i=vstep(v.size), nx=VS.steps[i+1], old=L.oldSize, missed=L.log.filter(x=>!x.res.ok).map(x=>x.it).sort((a,b)=>a.w.rank-b.w.rank);
+  const set=LV[S.level].sets;
+  LS.innerHTML=`<div class="hd"><button class="x" id="lsX" aria-label="Close">${I.x}</button><div class="prog"><i style="width:100%"></i></div></div>
+  <div class="bd"><div class="in"><div class="done-hero" style="${tone(i<0?'A1':LV[vname(i).slice(0,2)]?vname(i).slice(0,2):'C1')}"><p class="steplbl">You know ${v.top?'at least':'about'}</p><h1 style="color:var(--tone);font-size:52px;line-height:1">${vfmt(v.size)}</h1><p style="margin:0;font-weight:800">English words · ${i<0?'your first words':esc(vname(i))+' vocabulary'}</p></div>
+  <p style="margin:0">${v.top?'That is the most this test can measure.':`The real number is probably between ${vfmt(v.lo)} and ${vfmt(v.hi)}.`}${old?` Last time it was ${vfmt(old)}.`:''}${nx?` Next step: <b>${esc(nx[0])}</b>, from ${vfmt(nx[1])} words.`:''}</p>
+  ${vsteps(i)}
+  <p class="muted" style="margin:0;font-size:14px">This is only about words you understand when you read. Grammar, listening, speaking and writing count too, so your level in the course does not change.${set?` To learn more words, try the ${S.level} word sets on the Words tab.`:''}</p>
+  ${missed.length?`<h2 style="font-size:20px">Words to learn</h2><p class="muted" style="margin:0">The ones you missed, most common first.</p><div class="wlist">${missed.map(it=>`<div><b>${esc(it.id)}</b><em>${esc(it.w.pos)}</em><p>${esc(it.options[0])}</p><i>${inl(it.prompt)}</i></div>`).join('')}</div>`:''}</div></div>
+  <div class="ft"><div class="in"><button class="btn" id="dBack">Go to my words</button></div></div>`;
+  $('lsX').onclick=()=>closeLesson(); $('dBack').onclick=()=>{ TAB='words'; closeLesson(); scrollTo(0,0); }; $('dBack').focus();
+}
 const NEAR=[0,1,-1,2,-2,3,-3,4,-4];
 function pickCore(){ const P=L.P;
   for(const d of NEAR){ const lv=LEVELS[P.lv+d]; if(!lv) continue; const c=L.src.items.filter(x=>x.level===lv.id&&!P.used.has(x.id)); if(c.length){ const x=c[Math.floor(Math.random()*c.length)]; P.used.add(x.id); return x; } }
@@ -734,16 +812,19 @@ function passageHtml(s){
 }
 function draw(first){
   if(L.done) return drawDone();
-  const s=L.steps[L.i], place=L.mode==='place', test=isTest();
-  const pct=Math.round(100*(place?Math.min(L.i/(L.P.total+1),1):L.i/L.steps.length));
-  const pill=place?(s.k==='pintro'?'':s.k==='pwrite'?'Last step':`${L.i} / ${L.P.total}`):test?`${L.i+1} / ${L.steps.length}`:'';
+  const s=L.steps[L.i], place=L.mode==='place', vs=L.mode==='vsize', test=isTest();
+  const pct=Math.round(100*(place?Math.min(L.i/(L.P.total+1),1):vs?Math.max(0,L.i-1)/L.V.total:L.i/L.steps.length));
+  const pill=place?(s.k==='pintro'?'':s.k==='pwrite'?'Last step':`${L.i} / ${L.P.total}`):vs?(L.i?`${L.i} / ${L.V.total}`:''):test?`${L.i+1} / ${L.steps.length}`:'';
   const hd=`<div class="hd"><button class="x" id="lsX" aria-label="Leave">${I.x}</button><div class="prog" role="progressbar" aria-label="Progress" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct}%"></i></div>${pill?`<span class="pill" style="font-size:14px">${pill}</span>`:''}</div>`;
   let body=`<p class="steplbl">${KIND[s.k]}</p>`, foot='', ftc='', split=false;
-  const lesson=L.lesson, u=L.u, fb=L.phase==='fb', btn=test?(L.i===L.steps.length-1?'Finish':'Next'):'Check';
+  const lesson=L.lesson, u=L.u, fb=L.phase==='fb', btn=test?((vs?L.i===L.V.total:L.i===L.steps.length-1)?'Finish':'Next'):'Check';
   if(s.k==='pintro'){
     const p=L.src;
     body+=`<h2 style="font-size:26px">Find your level</h2><ul class="plist"><li>${p.core} grammar and vocabulary questions, then ${p.texts} short texts to read.</li><li>The questions get harder or easier depending on your answers, so don't worry if some are very hard.</li><li>You'll see your result at the end, not after each question.</li><li>If you don't know an answer, choose the one you think is best.</li>${p.writing?'<li>At the end you can write a short text about yourself for your teacher. This is optional.</li>':''}</ul><p class="muted" style="margin:0">It takes about 20–25 minutes. You can take it again after ${PL.retake_days} days.</p>`;
     foot=`<button class="btn" id="go">Start the test</button>`;
+  } else if(s.k==='vintro'){
+    body+=`<h2 style="font-size:26px">How many English words do you know?</h2><ul class="plist"><li>${VS.n} words. Choose what each one means.</li><li>The words get rarer or more common depending on your answers.</li><li>If you don't know a word, tap <b>I don't know</b>. Guessing makes your result less true.</li></ul><p class="muted" style="margin:0">It takes about 5 minutes. At the end you'll see your word count and your step:</p>${vsteps(null)}`;
+    foot=`<button class="btn" id="go">Start</button>`;
   } else if(s.k==='input'){
     body+=`<h2 style="font-size:24px">${esc(lesson.input.title||lesson.title)}</h2><div class="passage">${md(lesson.input.text_md)}</div><p class="muted" style="margin:0;font-size:14px">Words in <b>bold</b> are new. You'll see them in a moment.</p>`;
     foot=`<button class="btn" id="go">Continue</button>`;
@@ -760,10 +841,11 @@ function draw(first){
   } else {
     const it=s.it, pass=passageHtml(s); split=pass.includes('<details class="psg" open>'); body+=split?`<div class="qsplit"><div class="qpass">${pass}</div><div class="qans">`:pass;
     if(it.type==='mcq'){
+      if(it.w) body+=`<p class="vword">${esc(it.id)}<small>${esc(it.w.pos)}</small></p>`;
       body+=`<p class="qtext">${blanks(inl(it.prompt))}</p><div class="choices" role="group" aria-label="Answers">${L.cur.order.map((oi,k)=>{
         const sel=L.cur.sel===oi, cls=fb?(oi===it.answer?' right':sel?' wrong':''):'';
         return `<button class="choice${cls}" data-o="${oi}" aria-pressed="${sel}"${fb?' disabled':''}><span class="letter">${'ABCDE'[k]}</span><span>${esc(it.options[oi])}</span></button>`; }).join('')}</div>`;
-      foot=fb?'':`<button class="btn" id="go"${L.cur.sel==null?' disabled':''}>${btn}</button>`;
+      foot=fb?'':`${it.w?'<button class="btn ghost" id="dk">I don\'t know</button>':''}<button class="btn" id="go"${L.cur.sel==null?' disabled':''}>${btn}</button>`;
     } else if(it.type==='tfng'){
       body+=`<p class="inst">True, false or not given?</p><p class="qtext">${inl(it.prompt)}</p><div class="choices" role="group" aria-label="Answers">${TFNG.map(([v,l],k)=>{
         const sel=L.cur.sel===v, cls=fb?(v===it.answer?' right':sel?' wrong':''):'';
@@ -813,6 +895,7 @@ function wire(first){
   if(L.quit){ $('qNo').onclick=()=>{ L.quit=false; draw(); }; $('qYes').onclick=()=>closeLesson(); $('qNo').focus(); return; }
   const go=$('go'), sk=$('skip');
   if(sk) sk.onclick=next;
+  const dk=$('dk'); if(dk) dk.onclick=()=>{ L.cur.sel=null; check(); };
   if(go) go.onclick=()=>{ if(!it||L.phase==='fb') next(); else check(); };
   if(first){ const bd=LS.querySelector('.bd'); if(bd) bd.scrollTop=0; }
   if(!it||L.phase==='fb'){ if(go&&L.phase==='fb') go.focus(); return; }
@@ -834,6 +917,7 @@ function wire(first){
     ta.oninput=()=>{ L.cur.val=ta.value; const n=words(ta.value), ok=n>=it.min_words&&n<=it.max_words; wc.textContent=n+' word'+(n===1?'':'s')+(n>it.max_words?' · too long':''); wc.className='wc'+(ok?' ok':n>it.max_words?' over':''); go.disabled=!ok; }; }
 }
 function record(s,it,credit,resp){
+  if(L.mode==='vsize'){ L.V.log.push([it.w.rank,credit===1]); L.V.est=vestimate(L.V.log); L.got+=credit; L.tot++; return; }
   if(L.mode==='place'){ const P=L.P, r=P.per[it.level]||(P.per[it.level]={n:0,ok:0}); r.n++; r.ok+=credit; L.got+=credit; L.tot++;
     if(s.passage){ P.cur.n++; P.cur.ok+=credit; }
     else { P.coreDone++;
@@ -848,7 +932,7 @@ function record(s,it,credit,resp){
 }
 function check(){
   const s=L.steps[L.i], it=s.it; let res, resp='';
-  if(it.type==='mcq'){ const ok=L.cur.sel===it.answer; res={ok,ans:ok?'':'Answer: '+esc(it.options[it.answer])}; resp=it.options[L.cur.sel]; record(s,it,ok?1:0,resp); }
+  if(it.type==='mcq'){ const ok=L.cur.sel===it.answer; res={ok,ans:ok?'':'Answer: '+esc(it.options[it.answer])}; resp=L.cur.sel==null?'':it.options[L.cur.sel]; record(s,it,ok?1:0,resp); }
   else if(it.type==='tfng'){ const ok=L.cur.sel===it.answer, nm=v=>TFNG.find(t=>t[0]===v)[1]; res={ok,ans:ok?'':'Answer: '+nm(it.answer)}; resp=nm(L.cur.sel); record(s,it,ok?1:0,resp); }
   else if(it.type==='gapfill'||it.type==='transform'){ const v=L.cur.val||'', ok=it.answers.some(a=>norm(a)===norm(v));
     res={ok,ans:ok?(it.answers.length>1?'Also correct: '+it.answers.filter(a=>norm(a)!==norm(v)).map(esc).join(' · '):''):'Answer: '+esc(it.answers[0])}; resp=v; record(s,it,ok?1:0,v); }
@@ -866,10 +950,14 @@ function check(){
   if(isTest()){ next(); return; }  // tests: no feedback until the end
   L.phase='fb'; draw(false);
 }
-function next(){ L.quit=false; if(L.i<L.steps.length-1){ L.i++; enter(); } else if(L.mode==='place') placeNext(); else finish(); }
+function next(){ L.quit=false; if(L.i<L.steps.length-1){ L.i++; enter(); } else if(L.mode==='place') placeNext(); else if(L.mode==='vsize') vsizeNext(); else finish(); }
 function finish(){
   const score=L.tot?L.got/L.tot:1, sc=Math.round(score*100)/100;
-  if(L.mode==='place'){
+  if(L.mode==='vsize'){
+    const e=L.V.est, old=S.vsize, top=e.size>=L.src.max, size=Math.min(L.src.max,vround(e.size));
+    L.oldSize=old?old.size:0;
+    S.vsize={at:Date.now(), size, lo:Math.min(size,vround(e.lo)), hi:Math.max(size,vround(e.hi)), top, seen:[...L.V.used], hist:((old&&old.hist)||[]).concat({at:Date.now(),size}).slice(-20)};
+  } else if(L.mode==='place'){
     let res=LEVELS[0].id; LEVELS.forEach(l=>{ const r=L.P.per[l.id]; if(r&&r.n>=L.src.min_items&&r.ok/r.n>=L.src.pass) res=l.id; });
     const old=S.placement||{};
     S.placement={level:res, at:Date.now(), per:L.P.per, score:sc, attempts:(old.attempts||0)+1, wrote:!!L.P.sent};
@@ -911,6 +999,7 @@ function drawPlaceDone(){
 }
 function drawDone(){
   if(L.mode==='place') return drawPlaceDone();
+  if(L.mode==='vsize') return drawVsizeDone();
   if(L.mode==='set') return drawSetDone();
   if(L.mode!=='lesson') return drawTestDone();
   const pct=Math.round(100*L.score), passed=L.score>=0.7, nx=nextStep();
