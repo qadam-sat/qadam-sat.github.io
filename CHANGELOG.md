@@ -20,6 +20,17 @@ A version with no student bullets (for example a quiet fix) does not pop up "Wha
 
 Versions before 2.1 were numbered afterwards from the project history.
 
+## 2.24.1 (2026-12-30)
+
+- **Fairer answer choices in 343 questions.** In many reading, data and note-taking questions, the longest choice was usually the right one. Now length tells you nothing, just like on the real SAT, so read every choice.
+
+### Teacher
+
+- In reading questions the longest choice was right 63% of the time (406 of 649). Now it is 28%, close to 22 to 33% in real and official questions.
+- Data questions went from 69% to 28%, and note (synthesis) questions from 66% to 18%.
+- Only the wording of choices changed, apart from two lines added to one poem and small fixes to a few explanations. Scores and progress are not affected.
+- Students may find these questions harder than before, so accuracy can dip for a while.
+
 ## 2.24.0 (2026-12-29)
 
 - **128 more IELTS practice questions**, 8 for each topic, most of them Hard. Level challenges now repeat fewer questions, and the daily challenge uses the new ones from 15 January.
